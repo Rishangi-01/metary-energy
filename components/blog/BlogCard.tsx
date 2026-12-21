@@ -1,22 +1,24 @@
 
 "use client";
 
+import { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
 
 import {
   ArrowUpRight,
-  CalendarDays,
-  UserRound,
   ArrowRight,
-  Newspaper,
+  ChevronLeft,
+  ChevronRight,
 } from "lucide-react";
 
 import { projectContentData } from "@/data";
 
 const blogPosts = projectContentData["blog/BlogCard"].blogPosts;
 const content = projectContentData.uiCopy.blogCard;
+
+const POSTS_PER_PAGE = 6;
 
 const containerVariants = {
   hidden: {},
@@ -45,12 +47,37 @@ const cardVariants = {
 export default function BlogCard() {
   const shouldReduceMotion = useReducedMotion();
 
+  const [currentPage, setCurrentPage] = useState(1);
+
+  const totalPages = Math.ceil(blogPosts.length / POSTS_PER_PAGE);
+
+  const startIndex = (currentPage - 1) * POSTS_PER_PAGE;
+
+  const currentPosts = blogPosts.slice(
+    startIndex,
+    startIndex + POSTS_PER_PAGE
+  );
+
+  const handlePageChange = (page: number) => {
+    if (page < 1 || page > totalPages) return;
+
+    setCurrentPage(page);
+
+    document.getElementById("blog")?.scrollIntoView({
+      behavior: shouldReduceMotion ? "instant" : "smooth",
+      block: "start",
+    });
+  };
+
+  useEffect(() => {
+    setCurrentPage(1);
+  }, []);
+
   return (
     <section
       id="blog"
       className="relative w-full overflow-hidden border-t-2 border-[#fcca03] bg-white py-8 sm:py-10 lg:py-12"
     >
-
       {/* BACKGROUND DECORATIONS */}
 
       <div className="pointer-events-none absolute -left-32 top-20 h-72 w-72 rounded-full bg-[#fcca03]/[0.06] blur-[100px]" />
@@ -68,14 +95,9 @@ export default function BlogCard() {
           variants={cardVariants}
           className="mx-auto mb-12 flex max-w-[650px] flex-col items-center text-center sm:mb-14"
         >
-
           <div className="relative px-8 py-3">
 
-            {/* TOP LEFT CORNER */}
-
             <span className="absolute left-0 top-0 h-[26px] w-[26px] border-l border-t border-[#fcca03]" />
-
-            {/* BOTTOM RIGHT CORNER */}
 
             <span className="absolute bottom-0 right-0 h-[26px] w-[26px] border-b border-r border-[#fcca03]" />
 
@@ -97,16 +119,15 @@ export default function BlogCard() {
         {/* BLOG GRID */}
 
         <motion.div
+          key={currentPage}
           variants={containerVariants}
           initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, amount: 0.1 }}
+          animate="visible"
           className="grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8"
         >
-
-          {blogPosts.map((post, index) => (
+          {currentPosts.map((post, index) => (
             <motion.article
-              key={index}
+              key={post.id ?? index}
               variants={cardVariants}
               whileHover={
                 shouldReduceMotion
@@ -126,13 +147,10 @@ export default function BlogCard() {
                 aria-label={`Read ${post.title}`}
                 className="relative block aspect-[16/10] overflow-hidden bg-[#eeeeee]"
               >
-
                 <motion.div
                   className="absolute inset-0"
                   whileHover={
-                    shouldReduceMotion
-                      ? {}
-                      : { scale: 1.09 }
+                    shouldReduceMotion ? {} : { scale: 1.09 }
                   }
                   transition={{ duration: 0.7 }}
                 >
@@ -145,23 +163,15 @@ export default function BlogCard() {
                   />
                 </motion.div>
 
-                {/* IMAGE OVERLAY */}
-
                 <div className="absolute inset-0 bg-black/0 transition-all duration-500 group-hover:bg-black/15" />
-
-                {/* CATEGORY BADGE */}
 
                 <span className="absolute left-4 top-4 z-10 bg-[#fcca03] px-3 py-2 text-[9px] font-extrabold uppercase tracking-[1px] text-[#303030]">
                   {post.category}
                 </span>
 
-                {/* BLOG NUMBER */}
-
                 <span className="absolute bottom-0 right-0 z-10 flex h-12 w-12 items-center justify-center bg-[#303030] text-[12px] font-bold text-white transition-colors duration-300 group-hover:bg-[#fcca03] group-hover:text-[#303030]">
                   {post.id}
                 </span>
-
-                {/* IMAGE CORNER */}
 
                 <span className="absolute bottom-0 left-0 z-10 h-8 w-8 border-b-2 border-l-2 border-[#fcca03] opacity-0 transition-all duration-500 group-hover:opacity-100" />
 
@@ -171,21 +181,15 @@ export default function BlogCard() {
 
               <div className="relative flex flex-1 flex-col px-5 pb-6 pt-6 sm:px-6">
 
-                {/* BLOG TITLE */}
-
                 <Link href={post.href}>
                   <h3 className="text-[16px] font-extrabold leading-[1.5] text-[#303030] transition-colors duration-300 group-hover:text-[#b38d00] sm:text-[17px]">
                     {post.title}
                   </h3>
                 </Link>
 
-                {/* DESCRIPTION */}
-
                 <p className="mt-3 text-[12px] leading-[1.9] text-[#929292] sm:text-[13px]">
                   {post.description}
                 </p>
-
-                {/* READ MORE */}
 
                 <div className="mt-auto pt-6">
 
@@ -208,16 +212,93 @@ export default function BlogCard() {
 
                 </div>
 
-                {/* BOTTOM CORNER DECORATION */}
-
                 <span className="absolute bottom-0 right-0 h-6 w-6 border-b border-r border-[#fcca03] transition-all duration-500 group-hover:h-10 group-hover:w-10" />
 
               </div>
 
             </motion.article>
           ))}
-
         </motion.div>
+
+        {/* PAGINATION */}
+
+        {totalPages > 1 && (
+          <div className="mt-12 flex flex-col items-center gap-5 sm:mt-16">
+
+            {/* PAGE INFORMATION */}
+
+            <p className="text-[11px] font-semibold uppercase tracking-[2px] text-[#999999]">
+              Showing{" "}
+              <span className="text-[#303030]">
+                {startIndex + 1} -{" "}
+                {Math.min(startIndex + POSTS_PER_PAGE, blogPosts.length)}
+              </span>{" "}
+              of{" "}
+              <span className="text-[#303030]">
+                {blogPosts.length}
+              </span>{" "}
+              Articles
+            </p>
+
+            {/* PAGINATION BUTTONS */}
+
+            <div className="flex flex-wrap items-center justify-center gap-2">
+
+              {/* PREVIOUS */}
+
+              <button
+                type="button"
+                onClick={() => handlePageChange(currentPage - 1)}
+                disabled={currentPage === 1}
+                aria-label="Previous page"
+                className="flex h-11 w-11 items-center justify-center border border-[#eeeeee] bg-white text-[#303030] transition-all duration-300 hover:border-[#fcca03] hover:bg-[#fcca03] disabled:cursor-not-allowed disabled:opacity-30"
+              >
+                <ChevronLeft size={18} />
+              </button>
+
+              {/* PAGE NUMBERS */}
+
+              {Array.from({ length: totalPages }, (_, index) => index + 1).map(
+                (page) => (
+                  <button
+                    key={page}
+                    type="button"
+                    onClick={() => handlePageChange(page)}
+                    aria-label={`Go to page ${page}`}
+                    aria-current={currentPage === page ? "page" : undefined}
+                    className={`flex h-11 min-w-11 items-center justify-center border px-3 text-[12px] font-bold transition-all duration-300 ${
+                      currentPage === page
+                        ? "border-[#fcca03] bg-[#fcca03] text-[#303030]"
+                        : "border-[#eeeeee] bg-white text-[#777777] hover:border-[#fcca03] hover:text-[#303030]"
+                    }`}
+                  >
+                    {page}
+                  </button>
+                )
+              )}
+
+              {/* NEXT */}
+
+              <button
+                type="button"
+                onClick={() => handlePageChange(currentPage + 1)}
+                disabled={currentPage === totalPages}
+                aria-label="Next page"
+                className="flex h-11 w-11 items-center justify-center border border-[#eeeeee] bg-white text-[#303030] transition-all duration-300 hover:border-[#fcca03] hover:bg-[#fcca03] disabled:cursor-not-allowed disabled:opacity-30"
+              >
+                <ChevronRight size={18} />
+              </button>
+
+            </div>
+
+            {/* CURRENT PAGE */}
+
+            <span className="text-[10px] font-bold uppercase tracking-[2px] text-[#aaaaaa]">
+              Page {currentPage} of {totalPages}
+            </span>
+
+          </div>
+        )}
 
       </div>
     </section>

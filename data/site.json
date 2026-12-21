@@ -218,13 +218,7 @@
               "icon": "truck"
             }
           ],
-          "sizes": [
-            "5",
-            "6",
-            "7",
-            "8",
-            "9"
-          ],
+          "sizes": ["5", "6", "7", "8", "9"],
           "initialSize": "7",
           "images": [
             {
@@ -322,10 +316,7 @@
             "id": 1,
             "name": "Eternal Industrial Ring",
             "category": "Rings",
-            "materials": [
-              "Gold",
-              "Diamond"
-            ],
+            "materials": ["Gold", "Diamond"],
             "price": 3499,
             "image": "/images/our-story/product3.webp"
           },
@@ -333,10 +324,7 @@
             "id": 2,
             "name": "Golden Bloom Necklace",
             "category": "Necklaces",
-            "materials": [
-              "Gold",
-              "Diamond"
-            ],
+            "materials": ["Gold", "Diamond"],
             "price": 4999,
             "image": "/images/our-story/product4.webp",
             "badge": "Bestseller"
@@ -345,10 +333,7 @@
             "id": 3,
             "name": "Pearl Drop Earrings",
             "category": "Earrings",
-            "materials": [
-              "Gold",
-              "Silver"
-            ],
+            "materials": ["Gold", "Silver"],
             "price": 2199,
             "image": "/images/our-story/product5.webp"
           },
@@ -356,9 +341,7 @@
             "id": 4,
             "name": "Royal Bangle",
             "category": "Bracelets",
-            "materials": [
-              "Gold"
-            ],
+            "materials": ["Gold"],
             "price": 1499,
             "image": "/images/about/banner1.webp"
           },
@@ -366,11 +349,7 @@
             "id": 5,
             "name": "Solitaire Ring",
             "category": "Rings",
-            "materials": [
-              "Gold",
-              "Diamond",
-              "Platinum"
-            ],
+            "materials": ["Gold", "Diamond", "Platinum"],
             "price": 3299,
             "image": "/images/our-story/product2.webp"
           },
@@ -378,10 +357,7 @@
             "id": 6,
             "name": "Celestial Earrings",
             "category": "Earrings",
-            "materials": [
-              "Gold",
-              "Diamond"
-            ],
+            "materials": ["Gold", "Diamond"],
             "price": 3299,
             "image": "/images/home/banner4.webp"
           },
@@ -389,9 +365,7 @@
             "id": 7,
             "name": "Golden Halo Ring",
             "category": "Rings",
-            "materials": [
-              "Gold"
-            ],
+            "materials": ["Gold"],
             "price": 2599,
             "image": "/images/our-story/product4.webp"
           },
@@ -399,9 +373,7 @@
             "id": 8,
             "name": "Classic Gold Chain",
             "category": "Necklaces",
-            "materials": [
-              "Gold"
-            ],
+            "materials": ["Gold"],
             "price": 1899,
             "image": "/images/our-story/product5.webp"
           },
@@ -409,26 +381,13 @@
             "id": 9,
             "name": "Golden Charm Bracelet",
             "category": "Bracelets",
-            "materials": [
-              "Gold",
-              "Diamond"
-            ],
+            "materials": ["Gold", "Diamond"],
             "price": 2899,
             "image": "/images/home/banner4.webp"
           }
         ],
-        "categories": [
-          "Rings",
-          "Necklaces",
-          "Earrings",
-          "Bracelets"
-        ],
-        "materials": [
-          "Gold",
-          "Diamond",
-          "Platinum",
-          "Silver"
-        ],
+        "categories": ["Rings", "Necklaces", "Earrings", "Bracelets"],
+        "materials": ["Gold", "Diamond", "Platinum", "Silver"],
         "pageSize": 6,
         "minimumPrice": 0,
         "maxPrice": 50000,
@@ -849,7 +808,7 @@
               },
               "phone": {
                 "label": "Phone Number *",
-                "placeholder": "+91 98765 43210"
+                "placeholder": "+10 000000000"
               },
               "interest": {
                 "label": "Consultation Type *",
@@ -995,21 +954,14 @@
               "contactLabel": "Contact Us",
               "contactHref": "/get-a-quote",
               "ariaLabel": "Mobile navigation",
-              "phoneLabel": "+91 98765 43210",
+              "phoneLabel": "+10 000000000",
               "phoneHref": "tel:+919876543210",
-              "emailLabel": "hello@renvospa.com",
-              "emailHref": "mailto:hello@renvospa.com"
+              "emailLabel": "info@XYZ.com",
+              "emailHref": "mailto:info@XYZ.com"
             },
-            "addressLines": [
-              "1116 15th St, Sacramento,",
-              "California"
-            ],
-            "emails": [
-              "energy@example.com"
-            ],
-            "phones": [
-              "0800 123 4567"
-            ],
+            "addressLines": ["742 Evergreen Terrace (or 123 Main St), Springfield, IL (Illinois), 62704, United States"],
+            "emails": ["info@XYZ.com"],
+            "phones": ["+10 000000000"],
             "callLabel": "Call Us",
             "bannerImage": "/images/banner.webp",
             "bannerImageAlt": "Wind turbines and renewable energy landscape",
@@ -1574,10 +1526,7 @@
             "slides": [
               {
                 "eyebrow": "ENERGY AS CLEAN AS THE WIND",
-                "title": [
-                  "CLEAN, SAFE,",
-                  "RENEWABLE."
-                ],
+                "title": ["CLEAN, SAFE,", "RENEWABLE."],
                 "text": "Powering a sustainable tomorrow with innovative renewable energy solutions. Together, let's create a cleaner, greener and brighter future.",
                 "button": "Discover Now",
                 "target": "#about",
@@ -1586,10 +1535,7 @@
               },
               {
                 "eyebrow": "POWERING A BETTER TOMORROW",
-                "title": [
-                  "ENERGY FOR",
-                  "THE FUTURE."
-                ],
+                "title": ["ENERGY FOR", "THE FUTURE."],
                 "text": "Driving progress through advanced energy technologies and responsible solutions for a sustainable world.",
                 "button": "Explore More",
                 "target": "#services",
@@ -1598,10 +1544,7 @@
               },
               {
                 "eyebrow": "INNOVATION MEETS SUSTAINABILITY",
-                "title": [
-                  "BUILD A",
-                  "GREENER WORLD."
-                ],
+                "title": ["BUILD A", "GREENER WORLD."],
                 "text": "Delivering smarter energy solutions that help industries grow while protecting our planet for generations.",
                 "button": "Our Solutions",
                 "target": "#solutions",
@@ -1610,10 +1553,7 @@
               },
               {
                 "eyebrow": "A NEW ERA OF CLEAN POWER",
-                "title": [
-                  "POWERING",
-                  "POSSIBILITIES."
-                ],
+                "title": ["POWERING", "POSSIBILITIES."],
                 "text": "Transforming the energy landscape with reliable, efficient and environmentally responsible technologies.",
                 "button": "Get Started",
                 "target": "#contact",
@@ -1668,11 +1608,7 @@
             "heroTitle": "About Us",
             "homeSection": {
               "eyebrow": "About Our Company",
-              "title": [
-                "Clean Energy",
-                "Future",
-                ""
-              ]
+              "title": ["Clean Energy", "Future", ""]
             },
             "eyebrow": "About Our Company",
             "title": "Clean Energy",
@@ -1705,10 +1641,7 @@
             "homeText": "We are committed to creating a cleaner and more sustainable future through innovative solar energy solutions. Our mission is to make renewable energy accessible, affordable, and reliable for every home and business.",
             "experience": {
               "value": "15+",
-              "label": [
-                "Years",
-                "Experience"
-              ]
+              "label": ["Years", "Experience"]
             },
             "points": [
               {
@@ -1739,10 +1672,7 @@
             ],
             "mission": {
               "eyebrow": "About RENVO",
-              "title": [
-                "Our",
-                "Wellness"
-              ],
+              "title": ["Our", "Wellness"],
               "button": {
                 "label": "Our Story",
                 "href": "/about"
@@ -1858,10 +1788,7 @@
             "items": [
               {
                 "icon": "factory",
-                "title": [
-                  "COMMERCIAL",
-                  "EQUIPMENT"
-                ],
+                "title": ["COMMERCIAL", "EQUIPMENT"],
                 "text": [
                   "Delivering reliable commercial equipment",
                   "and advanced solutions",
@@ -1870,10 +1797,7 @@
               },
               {
                 "icon": "battery",
-                "title": [
-                  "HOME",
-                  "APPLIANCE"
-                ],
+                "title": ["HOME", "APPLIANCE"],
                 "text": [
                   "Providing innovative, efficient",
                   "and energy-saving solutions",
@@ -1882,10 +1806,7 @@
               },
               {
                 "icon": "globe",
-                "title": [
-                  "MILITARY",
-                  "PRODUCTS"
-                ],
+                "title": ["MILITARY", "PRODUCTS"],
                 "text": [
                   "Offering dependable equipment",
                   "and specialized power solutions",
@@ -1894,10 +1815,7 @@
               },
               {
                 "icon": "wind",
-                "title": [
-                  "INNOVATIONS AND",
-                  "RESEARCH"
-                ],
+                "title": ["INNOVATIONS AND", "RESEARCH"],
                 "text": [
                   "Driving progress through continuous",
                   "research, innovation and",
@@ -1934,10 +1852,7 @@
               "couples"
             ],
             "treatmentCardCount": 6,
-            "treatmentHeading": [
-              "Our Services",
-              "Wellness"
-            ],
+            "treatmentHeading": ["Our Services", "Wellness"],
             "items": [
               {
                 "slug": "commercial-equipment",
@@ -1946,10 +1861,7 @@
                 "icon": "factory",
                 "homeIcon": "factory",
                 "text": "Delivering advanced commercial equipment and reliable energy solutions to power modern industries.",
-                "lines": [
-                  "COMMERCIAL EQUIPMENT",
-                  ""
-                ],
+                "lines": ["COMMERCIAL EQUIPMENT", ""],
                 "homeText": [
                   "Delivering advanced commercial equipment and reliable energy solutions to power modern industries.",
                   "",
@@ -1975,10 +1887,7 @@
                 "icon": "battery",
                 "homeIcon": "battery",
                 "text": "Providing efficient, innovative and energy-saving solutions designed for modern homes and everyday living.",
-                "lines": [
-                  "HOME APPLIANCE",
-                  ""
-                ],
+                "lines": ["HOME APPLIANCE", ""],
                 "homeText": [
                   "Providing efficient, innovative and energy-saving solutions designed for modern homes and everyday living.",
                   "",
@@ -2004,10 +1913,7 @@
                 "icon": "globe",
                 "homeIcon": "globe",
                 "text": "Specialized equipment and dependable power solutions engineered for demanding environments.",
-                "lines": [
-                  "MILITARY PRODUCTS",
-                  ""
-                ],
+                "lines": ["MILITARY PRODUCTS", ""],
                 "homeText": [
                   "Specialized equipment and dependable power solutions engineered for demanding environments.",
                   "",
@@ -2033,10 +1939,7 @@
                 "icon": "factory",
                 "homeIcon": "factory",
                 "text": "Offering advanced industrial technologies and dependable solutions to improve productivity and operational efficiency.",
-                "lines": [
-                  "INDUSTRIAL SOLUTIONS",
-                  ""
-                ],
+                "lines": ["INDUSTRIAL SOLUTIONS", ""],
                 "homeText": [
                   "Offering advanced industrial technologies and dependable solutions to improve productivity and operational efficiency.",
                   "",
@@ -2062,10 +1965,7 @@
                 "icon": "globe",
                 "homeIcon": "globe",
                 "text": "Delivering sustainable and innovative energy solutions that support a cleaner, greener and more energy-efficient future.",
-                "lines": [
-                  "RENEWABLE ENERGY",
-                  ""
-                ],
+                "lines": ["RENEWABLE ENERGY", ""],
                 "homeText": [
                   "Delivering sustainable and innovative energy solutions that support a cleaner, greener and more energy-efficient future.",
                   "",
@@ -2091,10 +1991,7 @@
                 "icon": "battery",
                 "homeIcon": "battery",
                 "text": "Providing intelligent power management systems designed to optimize energy consumption and ensure reliable performance.",
-                "lines": [
-                  "POWER MANAGEMENT",
-                  ""
-                ],
+                "lines": ["POWER MANAGEMENT", ""],
                 "homeText": [
                   "Providing intelligent power management systems designed to optimize energy consumption and ensure reliable performance.",
                   "",
@@ -2235,26 +2132,17 @@
               {
                 "icon": "check-circle",
                 "title": "Care that feels personal",
-                "text": [
-                  "A welcoming experience",
-                  "shaped around your needs."
-                ]
+                "text": ["A welcoming experience", "shaped around your needs."]
               },
               {
                 "icon": "check-circle",
                 "title": "Room to reset",
-                "text": [
-                  "A calm space to pause,",
-                  "breathe and feel renewed."
-                ]
+                "text": ["A calm space to pause,", "breathe and feel renewed."]
               },
               {
                 "icon": "check-circle",
                 "title": "Holistic Approach",
-                "text": [
-                  "Beauty & Wellness",
-                  "World-Class Care"
-                ]
+                "text": ["Beauty & Wellness", "World-Class Care"]
               }
             ],
             "whyEyebrow": "Our Services",
@@ -2306,10 +2194,7 @@
                 "title": "INITIAL CONSULTATION",
                 "subtitle": "Understanding Your Needs",
                 "description": "We begin by understanding your requirements, project goals and energy needs to identify the most suitable solutions.",
-                "features": [
-                  "Requirement discussion",
-                  "Project understanding"
-                ],
+                "features": ["Requirement discussion", "Project understanding"],
                 "text": [
                   "We begin by understanding your requirements, project goals and energy needs to identify the most suitable solutions.",
                   "",
@@ -2323,10 +2208,7 @@
                 "title": "RESEARCH & ANALYSIS",
                 "subtitle": "Finding The Right Solution",
                 "description": "Our experts carefully analyze your requirements, evaluate available technologies and identify the best possible approach.",
-                "features": [
-                  "Technical evaluation",
-                  "Solution research"
-                ],
+                "features": ["Technical evaluation", "Solution research"],
                 "text": [
                   "Our experts carefully analyze your requirements, evaluate available technologies and identify the best possible approach.",
                   "",
@@ -2339,10 +2221,7 @@
                 "title": "PLANNING & DESIGN",
                 "subtitle": "Creating A Clear Roadmap",
                 "description": "We develop a detailed project plan with appropriate designs, resources and timelines to ensure smooth execution.",
-                "features": [
-                  "Project planning",
-                  "Custom solutions"
-                ],
+                "features": ["Project planning", "Custom solutions"],
                 "text": [
                   "We develop a detailed project plan with appropriate designs, resources and timelines to ensure smooth execution.",
                   "",
@@ -2355,10 +2234,7 @@
                 "title": "IMPLEMENTATION",
                 "subtitle": "Turning Ideas Into Reality",
                 "description": "Our experienced professionals implement the proposed solutions using reliable technology and industry best practices.",
-                "features": [
-                  "Expert execution",
-                  "Quality standards"
-                ],
+                "features": ["Expert execution", "Quality standards"],
                 "text": [
                   "Our experienced professionals implement the proposed solutions using reliable technology and industry best practices.",
                   "",
@@ -2371,10 +2247,7 @@
                 "title": "TESTING & DELIVERY",
                 "subtitle": "Ensuring Quality",
                 "description": "We conduct essential quality checks and performance evaluations to ensure the completed solution meets project expectations.",
-                "features": [
-                  "Quality inspection",
-                  "Final delivery"
-                ],
+                "features": ["Quality inspection", "Final delivery"],
                 "text": [
                   "We conduct essential quality checks and performance evaluations to ensure the completed solution meets project expectations.",
                   "",
@@ -2387,10 +2260,7 @@
                 "title": "SUPPORT & MAINTENANCE",
                 "subtitle": "Building Long-Term Trust",
                 "description": "Our commitment continues beyond delivery with dependable support, guidance and maintenance whenever required.",
-                "features": [
-                  "Technical assistance",
-                  "Ongoing support"
-                ],
+                "features": ["Technical assistance", "Ongoing support"],
                 "text": [
                   "Our commitment continues beyond delivery with dependable support, guidance and maintenance whenever required.",
                   "",
@@ -2484,6 +2354,42 @@
                 "image": "/images/team-3.webp",
                 "imageAlt": "RAYMOND CUMMINGS",
                 "quote": "Working with this team has been a great experience. Their innovative thinking, responsive support and quality of service make them stand out."
+              },
+              {
+                "name": "CHRISTOPHER MORGAN",
+                "city": "",
+                "treatment": "Operations Director",
+                "rating": 5,
+                "image": "/images/team-2.webp",
+                "imageAlt": "CHRISTOPHER MORGAN",
+                "quote": "Their expertise and attention to detail exceeded our expectations. The entire process was smooth, professional and focused on delivering the best results."
+              },
+              {
+                "name": "SOPHIA BENNETT",
+                "city": "",
+                "treatment": "Managing Director",
+                "rating": 5,
+                "image": "/images/team-3.webp",
+                "imageAlt": "SOPHIA BENNETT",
+                "quote": "We are extremely satisfied with their services. Their commitment to innovation, efficiency and customer satisfaction makes them a trusted business partner."
+              },
+              {
+                "name": "ANTHONY MITCHELL",
+                "city": "",
+                "treatment": "Project Manager",
+                "rating": 5,
+                "image": "/images/team-1.webp",
+                "imageAlt": "ANTHONY MITCHELL",
+                "quote": "From planning to execution, their team demonstrated outstanding professionalism. Their reliable solutions and timely support made a real difference to our project."
+              },
+              {
+                "name": "OLIVIA HARRISON",
+                "city": "",
+                "treatment": "Business Consultant",
+                "rating": 5,
+                "image": "/images/team-2.webp",
+                "imageAlt": "OLIVIA HARRISON",
+                "quote": "A highly professional team with a strong focus on quality and sustainability. Their proactive communication and technical knowledge made collaboration effortless."
               }
             ]
           }
@@ -2493,10 +2399,7 @@
         "variants": {
           "InsuranceCta1": {
             "eyebrow": "Let's Work Together",
-            "title": [
-              "Get a Quote for",
-              "Your Next Project."
-            ],
+            "title": ["Get a Quote for", "Your Next Project."],
             "text": "Have a project in mind? Tell us what you need, and our experts will help you find the right energy and industrial solutions for your business.",
             "image": "/images/hero.webp",
             "button": {
@@ -2853,33 +2756,24 @@
         "variants": {
           "InsuranceEnquirePage1": {
             "eyebrow": "Schedule a Visit",
-            "title": [
-              "Book Your",
-              "Appointment"
-            ],
+            "title": ["Book Your", "Appointment"],
             "highlight": "With Care.",
             "text": "Every journey is personal. Take the first step toward understanding your industrial and reproductive health with compassionate, professional guidance.",
             "points": [
               {
                 "icon": "heart",
                 "title": "Personal Care",
-                "text": [
-                  "Guidance tailored to your needs."
-                ]
+                "text": ["Guidance tailored to your needs."]
               },
               {
                 "icon": "shield-check",
                 "title": "Trusted Support",
-                "text": [
-                  "Professional, respectful care."
-                ]
+                "text": ["Professional, respectful care."]
               },
               {
                 "icon": "calendar",
                 "title": "Schedule a Visit",
-                "text": [
-                  "Complete the form to request your visit."
-                ]
+                "text": ["Complete the form to request your visit."]
               }
             ],
             "formTitle": "Let's Get",
@@ -2892,10 +2786,7 @@
         "variants": {
           "InsuranceContactPage1": {
             "eyebrow": "Get In Touch",
-            "title": [
-              "Contact",
-              "Us"
-            ],
+            "title": ["Contact", "Us"],
             "highlight": "",
             "text": "Have a question about our services or projects? Reach out to our team and we will respond to your enquiry.",
             "cards": [
@@ -2909,14 +2800,14 @@
               {
                 "icon": "mail",
                 "symbol": "email",
-                "title": "energy@example.com",
-                "href": "mailto:energy@example.com",
+                "title": "info@XYZ.com",
+                "href": "mailto:info@XYZ.com",
                 "field": "email"
               },
               {
                 "icon": "phone",
                 "symbol": "phone",
-                "title": "0800 123 4567",
+                "title": "+10 000000000",
                 "href": "tel:08001234567",
                 "field": "phone"
               }
@@ -2946,9 +2837,9 @@
               "mobileEyebrow": "Get In Touch",
               "requiredMarker": "*",
               "emailLabel": "Email Concierge",
-              "emailValue": "hello@renvospa.com",
+              "emailValue": "info@XYZ.com",
               "phoneLabel": "Call Us Directly",
-              "phoneValue": "+91 98765 43210",
+              "phoneValue": "+10 000000000",
               "backgroundImage": "/images/appointment-bg.webp",
               "backgroundImageAlt": "",
               "fields": {
@@ -3034,30 +2925,22 @@
               {
                 "icon": "heart",
                 "title": "Personal Care",
-                "text": [
-                  "Guidance tailored to your needs."
-                ]
+                "text": ["Guidance tailored to your needs."]
               },
               {
                 "icon": "shield-check",
                 "title": "Trusted Support",
-                "text": [
-                  "Professional, respectful care."
-                ]
+                "text": ["Professional, respectful care."]
               },
               {
                 "icon": "monitor-check",
                 "title": "Advanced Technology",
-                "text": [
-                  "For better care."
-                ]
+                "text": ["For better care."]
               },
               {
                 "icon": "users-round",
                 "title": "Personalized Approach",
-                "text": [
-                  "Because you are unique."
-                ]
+                "text": ["Because you are unique."]
               }
             ]
           }
@@ -3250,15 +3133,15 @@
               },
               {
                 "title": "Phone",
-                "value": "0800 123 4567\n0800 123 4566",
-                "href": "tel:08001234567",
+                "value": "+10 000000000",
+                "href": "tel:+10000000000",
                 "icon": "phone",
                 "symbol": "phone"
               },
               {
                 "title": "Email",
-                "value": "energy@example.com\nsupport@example.com",
-                "href": "mailto:energy@example.com",
+                "value": "info@XYZ.com",
+                "href": "mailto:info@XYZ.com",
                 "icon": "mail",
                 "symbol": "email"
               }
@@ -3315,12 +3198,12 @@
                 "description": "Leads Metary Specialists with a focus on quality, innovation and dependable energy solutions.",
                 "image": "/images/team-1.webp",
                 "imageAlt": "John Anderson",
-                "href": "mailto:john@example.com",
+                "href": "mailto:info@XYZ.com",
                 "linkLabel": "Email John Anderson",
                 "social": {
                   "linkedin": "https://linkedin.com",
                   "instagram": "https://instagram.com",
-                  "email": "john@example.com"
+                  "email": "info@XYZ.com"
                 }
               },
               {
@@ -3330,12 +3213,12 @@
                 "description": "Oversees technical planning and the delivery of reliable industrial and energy systems.",
                 "image": "/images/team-2.webp",
                 "imageAlt": "Michael Williams",
-                "href": "mailto:michael@example.com",
+                "href": "mailto:info@XYZ.com",
                 "linkLabel": "Email Michael Williams",
                 "social": {
                   "linkedin": "https://linkedin.com",
                   "instagram": "https://instagram.com",
-                  "email": "michael@example.com"
+                  "email": "info@XYZ.com"
                 }
               },
               {
@@ -3345,12 +3228,12 @@
                 "description": "Coordinates project operations and ensures consistent service and customer support.",
                 "image": "/images/team-3.webp",
                 "imageAlt": "Sarah Johnson",
-                "href": "mailto:sarah@example.com",
+                "href": "mailto:info@XYZ.com",
                 "linkLabel": "Email Sarah Johnson",
                 "social": {
                   "linkedin": "https://linkedin.com",
                   "instagram": "https://instagram.com",
-                  "email": "sarah@example.com"
+                  "email": "info@XYZ.com"
                 }
               },
               {
@@ -3360,12 +3243,87 @@
                 "description": "",
                 "image": "/images/team-2.webp",
                 "imageAlt": "David Miller",
-                "href": "mailto:david@example.com",
+                "href": "mailto:info@XYZ.com",
                 "linkLabel": "Email David Miller",
                 "social": {
                   "linkedin": "https://linkedin.com",
                   "instagram": "https://instagram.com",
-                  "email": "david@example.com"
+                  "email": "info@XYZ.com"
+                }
+              },
+              {
+                "id": "05",
+                "name": "JAMES THOMAS",
+                "role": "Engineering Manager",
+                "description": "Leads engineering teams and oversees the development of efficient, innovative and dependable energy solutions.",
+                "image": "/images/team-3.webp",
+                "imageAlt": "James Thomas",
+                "href": "mailto:info@XYZ.com",
+                "linkLabel": "Email James Thomas",
+                "social": {
+                  "linkedin": "https://linkedin.com",
+                  "instagram": "https://instagram.com",
+                  "email": "info@XYZ.com"
+                }
+              },
+              {
+                "id": "06",
+                "name": "EMILY DAVIS",
+                "role": "Finance Director",
+                "description": "Manages financial planning, budgeting and business performance to support sustainable company growth.",
+                "image": "/images/team-1.webp",
+                "imageAlt": "Emily Davis",
+                "href": "mailto:info@XYZ.com",
+                "linkLabel": "Email Emily Davis",
+                "social": {
+                  "linkedin": "https://linkedin.com",
+                  "instagram": "https://instagram.com",
+                  "email": "info@XYZ.com"
+                }
+              },
+              {
+                "id": "07",
+                "name": "ROBERT BROWN",
+                "role": "Sales & Marketing Manager",
+                "description": "Develops business relationships and drives market growth through strategic sales and customer-focused solutions.",
+                "image": "/images/team-2.webp",
+                "imageAlt": "Robert Brown",
+                "href": "mailto:info@XYZ.com",
+                "linkLabel": "Email Robert Brown",
+                "social": {
+                  "linkedin": "https://linkedin.com",
+                  "instagram": "https://instagram.com",
+                  "email": "info@XYZ.com"
+                }
+              },
+              {
+                "id": "08",
+                "name": "OLIVIA MARTIN",
+                "role": "Quality Assurance Manager",
+                "description": "Ensures high-quality standards, regulatory compliance and continuous improvement across all company projects.",
+                "image": "/images/team-3.webp",
+                "imageAlt": "Olivia Martin",
+                "href": "mailto:info@XYZ.com",
+                "linkLabel": "Email Olivia Martin",
+                "social": {
+                  "linkedin": "https://linkedin.com",
+                  "instagram": "https://instagram.com",
+                  "email": "info@XYZ.com"
+                }
+              },
+              {
+                "id": "08",
+                "name": "OLIMA MARTIN",
+                "role": "Quality Assurance Manager",
+                "description": "Ensures high-quality standards, regulatory compliance and continuous improvement across all company projects.",
+                "image": "/images/team-3.webp",
+                "imageAlt": "Olima Martin",
+                "href": "mailto:info@XYZ.com",
+                "linkLabel": "Email Olima Martin",
+                "social": {
+                  "linkedin": "https://linkedin.com",
+                  "instagram": "https://instagram.com",
+                  "email": "info@XYZ.com"
                 }
               }
             ]
@@ -3375,13 +3333,8 @@
       "Gallery": {
         "variants": {
           "InsuranceGallery1": {
-            "title": [
-              "Our Gallery"
-            ],
-            "heading": [
-              "Moments of Pure",
-              "Serenity"
-            ],
+            "title": ["Our Gallery"],
+            "heading": ["Moments of Pure", "Serenity"],
             "items": [
               {
                 "src": "/images/facial.webp",
@@ -3616,16 +3569,13 @@
       "bookHref": "/contact",
       "topLabel": "Top",
       "locationTitle": "Our Location",
-      "addressLines": [
-        "1116 15th St, Sacramento,",
-        "California"
-      ],
+      "addressLines": ["742 Evergreen Terrace (or 123 Main St), Springfield, IL (Illinois), 62704, United States"],
       "phoneTitle": "Phone Number",
-      "phone": "0800 123 4567",
+      "phone": "+10 000000000",
       "phoneHref": "tel:08001234567",
       "emailTitle": "Email Address",
-      "email": "energy@example.com",
-      "emailHref": "mailto:energy@example.com",
+      "email": "info@XYZ.com",
+      "emailHref": "mailto:info@XYZ.com",
       "hoursTitle": "Opening Hours",
       "hoursLines": [
         "Mon - Sat: 9:00 AM - 8:00 PM",
@@ -4282,13 +4232,7 @@
         "closeLabel": "Close lightbox",
         "reserveLabel": "Reserve This Ritual",
         "reserveHref": "#contact",
-        "categories": [
-          "All",
-          "Rituals",
-          "Sanctuary",
-          "Botanicals",
-          "Suites"
-        ],
+        "categories": ["All", "Rituals", "Sanctuary", "Botanicals", "Suites"],
         "items": [
           {
             "id": "candlelight-massage",
@@ -4513,12 +4457,7 @@
       ]
     },
     "serviceDetail": {
-      "services": [
-        "Facial Scrap",
-        "Sauna Relax",
-        "Stone spa",
-        "Thai Massage"
-      ],
+      "services": ["Facial Scrap", "Sauna Relax", "Stone spa", "Thai Massage"],
       "defaultService": "Stone spa",
       "contactHeading": "Contact With Us",
       "namePlaceholder": "Your Name",
@@ -4692,12 +4631,7 @@
           "description": "Thoughtful shift planning with generous paid time off so you can rest and recharge."
         }
       ],
-      "jobCategories": [
-        "All",
-        "Therapy",
-        "Skincare",
-        "Hospitality"
-      ],
+      "jobCategories": ["All", "Therapy", "Skincare", "Hospitality"],
       "allLabel": "All",
       "currentOpeningsLabel": "Current Openings",
       "openPositionsLabel": "Open Positions",
@@ -4774,21 +4708,13 @@
       "treatmentStepLabel": "1. Select Treatments",
       "guestStepLabel": "2. Number of Guests",
       "durationLabel": "Preferred Duration",
-      "guestOptions": [
-        1,
-        2,
-        4,
-        6
-      ],
+      "guestOptions": [1, 2, 4, 6],
       "durations": [
         "Express (90 Minutes)",
         "Half Day (3 Hours)",
         "Full Day Sanctuary (6 Hours)"
       ],
-      "initialSelections": [
-        "facial",
-        "massage"
-      ],
+      "initialSelections": ["facial", "massage"],
       "defaultDuration": "Half Day (3 Hours)",
       "namePlaceholder": "Your Full Name *",
       "emailPlaceholder": "Email Address *",
@@ -5283,8 +5209,8 @@
       "supportBadge": "Concierge Support",
       "supportTitle": "Still Have Questions?",
       "supportDescription": "Our spa concierge is happy to help you choose the ideal ritual, customize a package, or arrange a private group visit.",
-      "phone": "+91 98765 43210",
-      "email": "hello@renvospa.com",
+      "phone": "+10 000000000",
+      "email": "info@XYZ.com",
       "hours": "Tue – Sun: 9:00 AM – 8:00 PM",
       "contactLabel": "Contact Concierge",
       "contactHref": "/contact",
@@ -5337,13 +5263,7 @@
       ]
     },
     "gallery": {
-      "categories": [
-        "All",
-        "Facials",
-        "Massage",
-        "Wellness",
-        "Aromatherapy"
-      ],
+      "categories": ["All", "Facials", "Massage", "Wellness", "Aromatherapy"],
       "allLabel": "All",
       "eyebrow": "Our Sanctuary",
       "title": "Moments of Pure Serenity",
@@ -5488,13 +5408,13 @@
         {
           "icon": "Phone",
           "title": "Call Us Directly",
-          "line1": "+91 98765 43210",
+          "line1": "+10 000000000",
           "line2": ""
         },
         {
           "icon": "Mail",
           "title": "Email Concierge",
-          "line1": "hello@renvospa.com",
+          "line1": "info@XYZ.com",
           "line2": ""
         },
         {
@@ -6084,9 +6004,7 @@
         "text003": "Vision",
         "text004": "Driven by purpose and guided by innovation, we are committed to building a stronger, smarter, and more sustainable industrial future."
       },
-      "backgroundImages": [
-        "url('/images/industrial-pattern.webp')"
-      ]
+      "backgroundImages": ["url('/images/industrial-pattern.webp')"]
     },
     "components_blog_BlogCards": {
       "blogs": [
@@ -6347,8 +6265,8 @@
         "text009": "We are always looking for passionate, dedicated and talented individuals who want to make a difference. Join our growing team and contribute to innovative industrial solutions.",
         "text010": "Have Questions?",
         "text011": "Get in touch with our team for career-related enquiries and opportunities.",
-        "text012": "mailto:careers@example.com",
-        "text013": "careers@example.com",
+        "text012": "mailto:info@XYZ.com",
+        "text013": "info@XYZ.com",
         "text014": "tel:+910000000000",
         "text015": "+91 00000 00000",
         "text016": "Our Office Location",
@@ -6386,9 +6304,7 @@
         "text048": "PDF, DOC or DOCX (Maximum 5MB)",
         "text049": "Submit Application"
       },
-      "backgroundImages": [
-        "url('/images/why-choose-us-bg.webp')"
-      ]
+      "backgroundImages": ["url('/images/why-choose-us-bg.webp')"]
     },
     "components_certificates_CertificateHero": {
       "strings": {
@@ -6842,11 +6758,7 @@
           "image": "/images/hero.webp",
           "category": "ENERGY AS CLEAN AS THE WIND",
           "tag": "ENERGY SOLUTIONS",
-          "title": [
-            "CLEAN, SAFE,",
-            "RENEWABLE.",
-            ""
-          ],
+          "title": ["CLEAN, SAFE,", "RENEWABLE.", ""],
           "number": "01"
         },
         {
@@ -6854,11 +6766,7 @@
           "image": "/images/hero.webp",
           "category": "POWERING A BETTER TOMORROW",
           "tag": "POWERING A BETTER TOMORROW",
-          "title": [
-            "ENERGY FOR",
-            "THE FUTURE.",
-            ""
-          ],
+          "title": ["ENERGY FOR", "THE FUTURE.", ""],
           "number": "02"
         },
         {
@@ -6866,11 +6774,7 @@
           "image": "/images/hero.webp",
           "category": "INNOVATION MEETS SUSTAINABILITY",
           "tag": "INNOVATION MEETS SUSTAINABILITY",
-          "title": [
-            "BUILD A",
-            "GREENER WORLD.",
-            ""
-          ],
+          "title": ["BUILD A", "GREENER WORLD.", ""],
           "number": "03"
         },
         {
@@ -6878,11 +6782,7 @@
           "image": "/images/hero.webp",
           "category": "A NEW ERA OF CLEAN POWER",
           "tag": "A NEW ERA OF CLEAN POWER",
-          "title": [
-            "POWERING",
-            "POSSIBILITIES.",
-            ""
-          ],
+          "title": ["POWERING", "POSSIBILITIES.", ""],
           "number": "04"
         }
       ],
@@ -6930,9 +6830,7 @@
         "text007": "Explore Industry",
         "text008": "Explore {0}"
       },
-      "backgroundImages": [
-        "url('/images/service-1.webp"
-      ]
+      "backgroundImages": ["url('/images/service-1.webp"]
     },
     "components_home_LatestProjects": {
       "projects": [
@@ -6976,9 +6874,7 @@
         "text008": "View All Projects",
         "text009": "View {0} project"
       },
-      "backgroundImages": [
-        "url('/images/project-bg.webp"
-      ]
+      "backgroundImages": ["url('/images/project-bg.webp"]
     },
     "components_home_Partners": {
       "partners": [
@@ -7076,9 +6972,7 @@
         "text007": "{0} - {1}",
         "text008": "{0} {1}"
       },
-      "backgroundImages": [
-        "url('/images/team-bg.webp"
-      ]
+      "backgroundImages": ["url('/images/team-bg.webp"]
     },
     "components_home_Testimonials": {
       "testimonials": [
@@ -7145,9 +7039,7 @@
         "text011": "{0}-{1}",
         "text012": "Go to testimonial page {0}"
       },
-      "backgroundImages": [
-        "url('/images/testimonials/testimonial-bg.webp')"
-      ]
+      "backgroundImages": ["url('/images/testimonials/testimonial-bg.webp')"]
     },
     "components_home_WhyChooseUs": {
       "features": [
@@ -7291,12 +7183,10 @@
       },
       "contactDescriptions": {
         "address": "1116 15th St, Sacramento, California",
-        "phone": "0800 123 4567",
-        "email": "energy@example.com"
+        "phone": "+10 000000000",
+        "email": "info@XYZ.com"
       },
-      "backgroundImages": [
-        "url('/images/footer-bg.webp')"
-      ]
+      "backgroundImages": ["url('/images/footer-bg.webp')"]
     },
     "components_layout_Navbar": {
       "navItems": [
@@ -7832,9 +7722,7 @@
         "text002": "0",
         "text003": "View {0} project"
       },
-      "backgroundImages": [
-        "url('/images/project-bg.webp"
-      ]
+      "backgroundImages": ["url('/images/project-bg.webp"]
     },
     "components_services_ServiceDetailSec": {
       "serviceContent": {
@@ -8210,9 +8098,7 @@
         "text001": "{0} - {1}",
         "text002": "{0} {1}"
       },
-      "backgroundImages": [
-        "url('/images/team-bg.webp"
-      ]
+      "backgroundImages": ["url('/images/team-bg.webp"]
     },
     "components_terms-and-conditions_TermsConditionSec": {
       "termsData": [
@@ -8550,6 +8436,16 @@
           "description": "Explore practical approaches to improving industrial energy performance through reliable equipment and modern solutions.",
           "image": "/images/about-us.webp",
           "href": "/blog/blog-details"
+        },
+        {
+          "id": "07",
+          "category": "INDUSTRIAL SOLUTIONS",
+          "date": "10 NOVEMBER 2026",
+          "author": "Admin",
+          "title": "Building Efficient Energy Systems for Industries",
+          "description": "Explore practical approaches to improving industrial energy performance through reliable equipment and modern solutions.",
+          "image": "/images/about-us.webp",
+          "href": "/blog/blog-details"
         }
       ]
     },
@@ -8622,27 +8518,18 @@
         {
           "icon": "MapPin",
           "title": "Head Office",
-          "lines": [
-            "1116 15th St, Sacramento,",
-            "California, CA 95814, USA"
-          ],
+          "lines": ["742 Evergreen Terrace (or 123 Main St), Springfield, IL (Illinois), 62704, United States, CA 95814, USA"],
           "small": true
         },
         {
           "icon": "Mail",
           "title": "Email Us",
-          "lines": [
-            "energy@support.com",
-            "energy@info.com"
-          ]
+          "lines": ["info@XYZ.com"]
         },
         {
           "icon": "PhoneCall",
           "title": "Call Us",
-          "lines": [
-            "Support: 0800 123 4567",
-            "Office: 0800 123 4566"
-          ]
+          "lines": ["Support: +10 000000000", "Office: +10 000000000"]
         }
       ]
     },
@@ -9342,7 +9229,7 @@
           "icon": "FaFacebook"
         },
         {
-          "href": "mailto:john@example.com",
+          "href": "mailto:info@XYZ.com",
           "label": "Email",
           "icon": "Mail"
         }

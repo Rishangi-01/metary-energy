@@ -117,7 +117,9 @@ export default function Footer() {
                     whileTap={{ scale: 0.9 }}
                     className="text-[17px] text-white transition-colors duration-300 hover:text-[#fcca03]"
                   >
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center border border-[#fcca03]/30 bg-[#fcca03]/10 text-[#fcca03] transition-all duration-300 group-hover:bg-[#fcca03] group-hover:text-black">
                     <Icon />
+                    </div>
                   </motion.a>
                 );
               })}
@@ -184,11 +186,13 @@ export default function Footer() {
                 rel="noopener noreferrer"
                 className="group flex items-start gap-3"
               >
-                <MapPin
-                  size={19}
-                  strokeWidth={2.8}
-                  className="mt-[2px] shrink-0 text-[#fcca03] transition-transform duration-300 group-hover:-translate-y-1"
-                />
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center border border-[#fcca03]/30 bg-[#fcca03]/10 text-[#fcca03] transition-all duration-300 group-hover:bg-[#fcca03] group-hover:text-black">
+                  <MapPin
+                    size={19}
+                    strokeWidth={2.8}
+                    className="mt-[2px] shrink-0 text-[#fcca03] transition-transform duration-300 group-hover:-translate-y-1"
+                  />
+                </div>
 
                 <span className="text-[14px] leading-[1.7] text-white/55 transition-colors duration-300 group-hover:text-white">
                   {contactDetails[0].value}
@@ -199,15 +203,20 @@ export default function Footer() {
                 href={contactDetails[1].href}
                 className="group flex items-start gap-3"
               >
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center border border-[#fcca03]/30 bg-[#fcca03]/10 text-[#fcca03] transition-all duration-300 group-hover:bg-[#fcca03] group-hover:text-black">
                 <Phone
                   size={18}
                   strokeWidth={2.8}
                   className="mt-[2px] shrink-0 text-[#fcca03] transition-transform duration-300 group-hover:rotate-12"
                 />
+                </div>
 
                 <span className="text-[14px] leading-[1.8] text-white/55 transition-colors duration-300 group-hover:text-white">
                   {contactDetails[1].value.split("\n").map((phone, index) => (
-                    <span key={index}>{phone}{index === 0 && <br />}</span>
+                    <span key={index}>
+                      {phone}
+                      {index === 0 && <br />}
+                    </span>
                   ))}
                 </span>
               </a>
@@ -216,15 +225,20 @@ export default function Footer() {
                 href={contactDetails[2].href}
                 className="group flex items-start gap-3"
               >
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center border border-[#fcca03]/30 bg-[#fcca03]/10 text-[#fcca03] transition-all duration-300 group-hover:bg-[#fcca03] group-hover:text-black">
                 <Mail
                   size={18}
                   strokeWidth={2.8}
                   className="mt-[3px] shrink-0 text-[#fcca03] transition-transform duration-300 group-hover:scale-110"
                 />
+                </div>
 
                 <span className="text-[14px] leading-[1.8] text-white/55 transition-colors duration-300 group-hover:text-white">
                   {contactDetails[2].value.split("\n").map((email, index) => (
-                    <span key={index}>{email}{index === 0 && <br />}</span>
+                    <span key={index}>
+                      {email}
+                      {index === 0 && <br />}
+                    </span>
                   ))}
                 </span>
               </a>
@@ -253,7 +267,9 @@ export default function Footer() {
               className="animate-pulse"
             />
             <span>{siteData.footer.byLabel}</span>
-            <span className="font-semibold text-white">{siteData.footer.designedBy}</span>
+            <span className="font-semibold text-white">
+              {siteData.footer.designedBy}
+            </span>
           </span>
         </motion.div>
       </div>
