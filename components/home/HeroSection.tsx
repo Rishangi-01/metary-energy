@@ -209,22 +209,6 @@ export default function HeroSection() {
         ))}
       </div>
 
-      {/* BOTTOM RIGHT SCROLL TO TOP */}
-      <motion.button
-        initial={{ opacity: 0, y: 15 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ delay: 1 }}
-        onClick={() =>
-          window.scrollTo({
-            top: 0,
-            behavior: "smooth",
-          })
-        }
-        aria-label={siteData.hero.scrollToTopLabel}
-        className="absolute bottom-0 right-0 flex h-10 w-10 items-center justify-center bg-[#fcca03] text-[#303030] transition-all duration-300 hover:bg-white sm:h-12 sm:w-12"
-      >
-        <ChevronUp size={21} />
-      </motion.button>
     </section>
   );
 }

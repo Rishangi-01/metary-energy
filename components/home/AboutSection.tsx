@@ -193,10 +193,10 @@ export default function AboutUs() {
               </motion.div>
             </AnimatePresence>
 
-            {/* Image overlay */}
+        
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
 
-            {/* Image bottom label */}
+       
             <div className="absolute bottom-0 left-0 right-0 flex items-end justify-between p-5 sm:p-7">
               <div>
                 <span className="mb-2 block text-[10px] font-semibold uppercase tracking-[3px] text-[#fcca03] sm:text-xs">
@@ -207,9 +207,9 @@ export default function AboutUs() {
                 </h3>
               </div>
 
-              <span className="flex h-10 w-10 shrink-0 items-center justify-center bg-[#fcca03] text-[#303030]">
+              <a href="/about" className="flex h-10 w-10 shrink-0 items-center justify-center bg-[#fcca03] text-[#303030]">
                 <ArrowUpRight size={21} />
-              </span>
+              </a>
             </div>
 
           </motion.div>

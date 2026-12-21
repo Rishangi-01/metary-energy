@@ -83,37 +83,6 @@ export default function AboutSec() {
               >
                 {siteData.about.homeText}
               </motion.p>
-
-              {/* Button */}
-              <motion.div
-                variants={fadeUp}
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true }}
-                transition={{ delay: 0.35 }}
-                className="mt-9"
-              >
-                <motion.a
-                  href={siteData.about.button.href}
-                  whileHover={
-                    shouldReduceMotion
-                      ? {}
-                      : {
-                          y: -4,
-                          boxShadow: "0px 12px 25px rgba(252,202,3,0.2)",
-                        }
-                  }
-                  whileTap={{ scale: 0.96 }}
-                  className="group inline-flex min-h-[46px] items-center justify-center gap-3 bg-[#fcca03] px-8 py-3 text-sm font-bold text-[#303030] transition-colors duration-300 hover:bg-white"
-                >
-                  {siteData.about.button.label}
-
-                  <ArrowUpRight
-                    size={18}
-                    className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
-                  />
-                </motion.a>
-              </motion.div>
             </div>
 
             {/* Bottom image thumbnails */}
@@ -157,7 +126,7 @@ export default function AboutSec() {
               initial={{ opacity: 0, scale: 0.5 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
-              className="absolute -bottom-4 right-0 hidden h-[34px] w-[34px] border-b-2 border-r-2 border-[#fcca03] lg:block"
+              className="absolute -bottom-4 lg:-right-[17px] hidden h-[34px] w-[34px] border-b-2 border-r-2 border-[#fcca03] lg:block"
             />
 
           </div>
@@ -206,10 +175,6 @@ export default function AboutSec() {
                   {activeImage.title}
                 </h3>
               </div>
-
-              <span className="flex h-10 w-10 shrink-0 items-center justify-center bg-[#fcca03] text-[#303030]">
-                <ArrowUpRight size={21} />
-              </span>
             </div>
 
           </motion.div>
