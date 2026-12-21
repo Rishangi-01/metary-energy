@@ -266,10 +266,14 @@ export default function Footer() {
               stroke="#fcca03"
               className="animate-pulse"
             />
-            <span>{siteData.footer.byLabel}</span>
-            <span className="font-semibold text-white">
+            <a
+              href={siteData.footer.designedByLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="font-semibold text-white"
+            >
               {siteData.footer.designedBy}
-            </span>
+            </a>
           </span>
         </motion.div>
       </div>
