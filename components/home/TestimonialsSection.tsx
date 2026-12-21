@@ -2,10 +2,11 @@
 
 import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
-import { Quote, Star } from "lucide-react";
+import { ArrowUpRight, Quote, Star } from "lucide-react";
 import { siteData } from "@/data";
+import Link from "next/link";
 
-const testimonials = siteData.testimonials.items;
+const testimonials = siteData.testimonials.items.slice(0, 3);
 const testimonialContent = siteData.testimonials;
 
 const containerVariants = {
@@ -43,8 +44,14 @@ export default function TestimonialsSection() {
       {/* BACKGROUND IMAGE */}
       <div className="absolute inset-0 -z-20">
         <Image
-          src={siteData.Insurance.sections.Stats.variants.InsuranceStats1.backgroundImage}
-          alt={siteData.Insurance.sections.Stats.variants.InsuranceStats1.backgroundAlt}
+          src={
+            siteData.Insurance.sections.Stats.variants.InsuranceStats1
+              .backgroundImage
+          }
+          alt={
+            siteData.Insurance.sections.Stats.variants.InsuranceStats1
+              .backgroundAlt
+          }
           fill
           sizes="100vw"
           className="object-cover"
@@ -189,6 +196,25 @@ export default function TestimonialsSection() {
           ))}
         </motion.div>
       </div>
+      <motion.div
+        initial={{ opacity: 0, y: 25 }}
+        whileInView={{ opacity: 1, y: 0 }}
+        viewport={{ once: true }}
+        transition={{ duration: 0.7, delay: 0.2 }}
+        className="mt-12 flex justify-center sm:mt-14"
+      >
+        <Link
+          href={testimonialContent.homeButtonHref}
+          className="group inline-flex min-h-[46px] items-center justify-center gap-3 bg-[#fcca03] px-8 py-3 text-[13px] font-bold text-[#303030] transition-all duration-300 hover:-translate-y-1 hover:bg-[#303030] hover:text-white hover:shadow-[0_10px_25px_rgba(0,0,0,0.15)]"
+        >
+          {testimonialContent.homeButtonLabel}
+
+          <ArrowUpRight
+            size={17}
+            className="transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+          />
+        </Link>
+      </motion.div>
     </section>
   );
 }

@@ -1,4 +1,3 @@
-
 "use client";
 
 import { useState } from "react";
@@ -40,15 +39,13 @@ export default function TestimonialsCard() {
 
   const [currentPage, setCurrentPage] = useState(1);
 
-  const totalPages = Math.ceil(
-    testimonials.length / ITEMS_PER_PAGE
-  );
+  const totalPages = Math.ceil(testimonials.length / ITEMS_PER_PAGE);
 
   const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;
 
   const currentTestimonials = testimonials.slice(
     startIndex,
-    startIndex + ITEMS_PER_PAGE
+    startIndex + ITEMS_PER_PAGE,
   );
 
   const handlePageChange = (page: number) => {
@@ -68,49 +65,7 @@ export default function TestimonialsCard() {
       {/* DECORATIVE AMBIENT LIGHT */}
       <div className="pointer-events-none absolute left-1/2 top-1/2 -z-10 h-[400px] w-[600px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#fcca03]/[0.06] blur-[120px]" />
 
-      <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
-
-        {/* SECTION HEADING */}
-        <motion.div
-          initial={{
-            opacity: 0,
-            y: shouldReduceMotion ? 0 : 30,
-          }}
-          whileInView={{
-            opacity: 1,
-            y: 0,
-          }}
-          viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: shouldReduceMotion ? 0 : 0.8 }}
-          className="mb-20 flex flex-col items-center text-center sm:mb-24"
-        >
-          <div className="relative px-8 py-3">
-            <span className="absolute left-0 top-0 h-[26px] w-[26px] border-l border-t border-[#fcca03]" />
-
-            <span className="absolute bottom-0 right-0 h-[26px] w-[26px] border-b border-r border-[#fcca03]" />
-
-            <p className="mb-1 text-[10px] font-semibold uppercase tracking-[1px] text-[#303030] sm:text-[11px]">
-              {siteData.testimonials.eyebrow}
-            </p>
-
-            <h2 className="text-[26px] font-extrabold uppercase tracking-tight text-[#303030] sm:text-[32px] md:text-[36px]">
-              {`${siteData.testimonials.title} ${siteData.testimonials.highlight}`}
-            </h2>
-
-            <p className="mt-6 max-w-[650px] italic text-[12px] leading-[25px] text-[#888888] sm:mt-9 sm:text-[13px] sm:leading-[27px]">
-              {siteData.testimonials.text}
-            </p>
-          </div>
-
-          <motion.span
-            initial={{ width: 0 }}
-            whileInView={{ width: 48 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8, delay: 0.4 }}
-            className="mt-5 h-[3px] bg-[#fcca03]"
-          />
-        </motion.div>
-
+      <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12 pt-5">
         {/* TESTIMONIAL CARDS */}
         <motion.div
           key={currentPage}
@@ -168,17 +123,9 @@ export default function TestimonialsCard() {
 
               {/* RATING */}
               <div className="mb-3 flex items-center gap-1">
-                {Array.from(
-                  { length: testimonial.rating },
-                  (_, index) => (
-                    <Star
-                      key={index}
-                      size={12}
-                      fill="#FCCA03"
-                      stroke="#FCCA03"
-                    />
-                  )
-                )}
+                {Array.from({ length: testimonial.rating }, (_, index) => (
+                  <Star key={index} size={12} fill="#FCCA03" stroke="#FCCA03" />
+                ))}
               </div>
 
               {/* TESTIMONIAL MESSAGE */}
@@ -205,7 +152,6 @@ export default function TestimonialsCard() {
         {/* PAGINATION */}
         {totalPages > 1 && (
           <div className="mt-16 flex flex-wrap items-center justify-center gap-3">
-
             {/* PREVIOUS BUTTON */}
             <button
               onClick={() => handlePageChange(currentPage - 1)}
@@ -217,26 +163,23 @@ export default function TestimonialsCard() {
             </button>
 
             {/* PAGE NUMBERS */}
-            {Array.from(
-              { length: totalPages },
-              (_, index) => index + 1
-            ).map((page) => (
-              <button
-                key={page}
-                onClick={() => handlePageChange(page)}
-                aria-label={`Go to page ${page}`}
-                aria-current={
-                  currentPage === page ? "page" : undefined
-                }
-                className={`flex h-10 w-10 items-center justify-center border text-[13px] font-bold transition-all duration-300 ${
-                  currentPage === page
-                    ? "border-[#fcca03] bg-[#fcca03] text-[#303030]"
-                    : "border-[#e5e5e5] bg-white text-[#777777] hover:border-[#fcca03] hover:bg-[#fcca03]/10"
-                }`}
-              >
-                {page}
-              </button>
-            ))}
+            {Array.from({ length: totalPages }, (_, index) => index + 1).map(
+              (page) => (
+                <button
+                  key={page}
+                  onClick={() => handlePageChange(page)}
+                  aria-label={`Go to page ${page}`}
+                  aria-current={currentPage === page ? "page" : undefined}
+                  className={`flex h-10 w-10 items-center justify-center border text-[13px] font-bold transition-all duration-300 ${
+                    currentPage === page
+                      ? "border-[#fcca03] bg-[#fcca03] text-[#303030]"
+                      : "border-[#e5e5e5] bg-white text-[#777777] hover:border-[#fcca03] hover:bg-[#fcca03]/10"
+                  }`}
+                >
+                  {page}
+                </button>
+              ),
+            )}
 
             {/* NEXT BUTTON */}
             <button
@@ -254,11 +197,10 @@ export default function TestimonialsCard() {
         {totalPages > 1 && (
           <p className="mt-5 text-center text-[11px] font-medium tracking-wide text-[#999999]">
             Showing {startIndex + 1}–
-            {Math.min(startIndex + ITEMS_PER_PAGE, testimonials.length)}
-            {" "}of {testimonials.length} testimonials
+            {Math.min(startIndex + ITEMS_PER_PAGE, testimonials.length)} of{" "}
+            {testimonials.length} testimonials
           </p>
         )}
-
       </div>
     </section>
   );

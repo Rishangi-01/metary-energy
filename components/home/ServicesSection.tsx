@@ -10,7 +10,7 @@ const services = siteData.plans.items.slice(0, 3).map((service) => ({
   ...service,
   icon: iconByName[service.icon as keyof typeof iconByName],
   description: service.text,
-  href: `/services/${service.slug}`,
+  href: `/services/service-details`,
 }));
 
 const containerVariants = {

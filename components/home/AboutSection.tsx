@@ -157,7 +157,7 @@ export default function AboutUs() {
               initial={{ opacity: 0, scale: 0.5 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
-              className="absolute -bottom-4 right-0 hidden h-[34px] w-[34px] border-b-2 border-r-2 border-[#fcca03] lg:block"
+              className="absolute -bottom-4 right-0 lg:-right-[17px] hidden h-[34px] w-[34px] border-b-2 border-r-2 border-[#fcca03] lg:block"
             />
 
           </div>

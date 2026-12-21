@@ -959,7 +959,9 @@
               "emailLabel": "info@XYZ.com",
               "emailHref": "mailto:info@XYZ.com"
             },
-            "addressLines": ["742 Evergreen Terrace (or 123 Main St), Springfield, IL (Illinois), 62704, United States"],
+            "addressLines": [
+              "742 Evergreen Terrace (or 123 Main St), Springfield, IL (Illinois), 62704, United States"
+            ],
             "emails": ["info@XYZ.com"],
             "phones": ["+10 000000000"],
             "callLabel": "Call Us",
@@ -1529,7 +1531,7 @@
                 "title": ["CLEAN, SAFE,", "RENEWABLE."],
                 "text": "Powering a sustainable tomorrow with innovative renewable energy solutions. Together, let's create a cleaner, greener and brighter future.",
                 "button": "Discover Now",
-                "target": "#about",
+                "target": "/about",
                 "image": "/images/hero.webp",
                 "imageAlt": "Renewable energy facility"
               },
@@ -1538,7 +1540,7 @@
                 "title": ["ENERGY FOR", "THE FUTURE."],
                 "text": "Driving progress through advanced energy technologies and responsible solutions for a sustainable world.",
                 "button": "Explore More",
-                "target": "#services",
+                "target": "/services",
                 "image": "/images/hero.webp",
                 "imageAlt": "Clean energy technology"
               },
@@ -1546,8 +1548,8 @@
                 "eyebrow": "INNOVATION MEETS SUSTAINABILITY",
                 "title": ["BUILD A", "GREENER WORLD."],
                 "text": "Delivering smarter energy solutions that help industries grow while protecting our planet for generations.",
-                "button": "Our Solutions",
-                "target": "#solutions",
+                "button": "Discover Now",
+                "target": "/about",
                 "image": "/images/hero.webp",
                 "imageAlt": "Sustainable energy solutions"
               },
@@ -1556,7 +1558,7 @@
                 "title": ["POWERING", "POSSIBILITIES."],
                 "text": "Transforming the energy landscape with reliable, efficient and environmentally responsible technologies.",
                 "button": "Get Started",
-                "target": "#contact",
+                "target": "/contact",
                 "image": "/images/hero.webp",
                 "imageAlt": "Renewable energy facility"
               }
@@ -2316,6 +2318,8 @@
             "eyebrow": "What People Say",
             "title": "Our",
             "highlight": "Testimonials",
+            "homeButtonHref": "/testimonials",
+            "homeButtonLabel": "View All Testimonials",
             "storyLabel": "A personal story",
             "ratingLabel": "Illustrative five-star rating",
             "previousLabel": "Previous testimonial",
@@ -2793,7 +2797,7 @@
               {
                 "icon": "map",
                 "symbol": "location",
-                "title": "1116 15th St, Sacramento, California",
+                "title": "742 Evergreen Terrace (or 123 Main St), Springfield, IL (Illinois), 62704, United States",
                 "href": "https://maps.google.com/?q=1116+15th+St+Sacramento+California",
                 "field": "address"
               },
@@ -3070,32 +3074,6 @@
             "about": "Sed cursus tortor neque, sit amet dignissim purus pretium vel. Nullam et sodales sem. Fusce elit urna, accumsan id mollis eu, egestas a nunc.",
             "columns": [
               {
-                "title": "Services",
-                "source": "services",
-                "links": [
-                  {
-                    "label": "Innovations and Research",
-                    "href": "/services/innovations"
-                  },
-                  {
-                    "label": "Military Products",
-                    "href": "/services/military-products"
-                  },
-                  {
-                    "label": "Home Appliance",
-                    "href": "/services/home-appliance"
-                  },
-                  {
-                    "label": "Commercial Equipment",
-                    "href": "/services/commercial-equipment"
-                  },
-                  {
-                    "label": "Our Team",
-                    "href": "/team"
-                  }
-                ]
-              },
-              {
                 "title": "Quick Links",
                 "source": "quick-links",
                 "links": [
@@ -3118,6 +3096,32 @@
                   {
                     "label": "Contact Us",
                     "href": "/contact"
+                  },
+                  {
+                    "label": "Our Team",
+                    "href": "/team"
+                  }
+                ]
+              },
+              {
+                "title": "Services",
+                "source": "services",
+                "links": [
+                  {
+                    "label": "Innovations and Research",
+                    "href": "/services/service-details"
+                  },
+                  {
+                    "label": "Military Products",
+                    "href": "/services/service-details"
+                  },
+                  {
+                    "label": "Home Appliance",
+                    "href": "/services/service-details"
+                  },
+                  {
+                    "label": "Commercial Equipment",
+                    "href": "/services/service-details"
                   }
                 ]
               }
@@ -3126,7 +3130,7 @@
             "contactDetails": [
               {
                 "title": "Address",
-                "value": "1116 15th St, Sacramento, California",
+                "value": "742 Evergreen Terrace (or 123 Main St), Springfield, IL (Illinois), 62704, United States",
                 "href": "https://maps.google.com/?q=1116+15th+St+Sacramento+California",
                 "icon": "map",
                 "symbol": "location"
@@ -3569,7 +3573,9 @@
       "bookHref": "/contact",
       "topLabel": "Top",
       "locationTitle": "Our Location",
-      "addressLines": ["742 Evergreen Terrace (or 123 Main St), Springfield, IL (Illinois), 62704, United States"],
+      "addressLines": [
+        "742 Evergreen Terrace (or 123 Main St), Springfield, IL (Illinois), 62704, United States"
+      ],
       "phoneTitle": "Phone Number",
       "phone": "+10 000000000",
       "phoneHref": "tel:08001234567",
@@ -3789,7 +3795,7 @@
             "title": "Hot Stone Therapy",
             "description": "Warm stones are gently placed on key points of the body to relax muscles.",
             "image": "/images/beauty-1.webp",
-            "href": "/services/hot-stone-therapy",
+            "href": "/services/service-details",
             "icon": "Hand"
           },
           {
@@ -3797,7 +3803,7 @@
             "title": "Hot Stone Therapy",
             "description": "Warm stones are gently placed on key points of the body to relax muscles.",
             "image": "/images/beauty-1.webp",
-            "href": "/services/hot-stone-therapy",
+            "href": "/services/service-details",
             "icon": "Hand"
           },
           {
@@ -3805,7 +3811,7 @@
             "title": "Facial Skin Treatment",
             "description": "Revitalize your skin with nourishing facial therapies that cleanse & hydrate.",
             "image": "/images/about-treatment.webp",
-            "href": "/services/facial-treatment",
+            "href": "/services/service-details",
             "icon": "Sparkles"
           },
           {
@@ -3813,7 +3819,7 @@
             "title": "Swedish Massage",
             "description": "Gentle yet effective massage that enhances blood flow, relieves stress.",
             "image": "/images/stone-spa.webp",
-            "href": "/services/swedish-massage",
+            "href": "/services/service-details",
             "icon": "Waves"
           },
           {
@@ -3821,7 +3827,7 @@
             "title": "Deep Tissue Massage",
             "description": "Target tense muscles and improve comfort with therapeutic deep tissue massage.",
             "image": "/images/about-relax.webp",
-            "href": "/services/deep-tissue-massage",
+            "href": "/services/service-details",
             "icon": "Flower2"
           },
           {
@@ -3829,7 +3835,7 @@
             "title": "Engineering",
             "description": "Experience calming essential oils and gentle techniques for complete relaxation.",
             "image": "/images/beauty-1.webp",
-            "href": "/services/aromatherapy",
+            "href": "/services/service-details",
             "icon": "Leaf"
           },
           {
@@ -3837,7 +3843,7 @@
             "title": "Body Wellness",
             "description": "Restore your natural balance with personalized body wellness treatments.",
             "image": "/images/stone-spa.webp",
-            "href": "/services/body-wellness",
+            "href": "/services/service-details",
             "icon": "Heart"
           }
         ]
@@ -4499,27 +4505,27 @@
         "services": [
           {
             "name": "Engineering Massage",
-            "href": "/services/aromatherapy-massage"
+            "href": "/services/service-details"
           },
           {
             "name": "Hot Stone Therapy",
-            "href": "/services/hot-stone-therapy"
+            "href": "/services/service-details"
           },
           {
             "name": "Facial Skin Treatment",
-            "href": "/services/facial-skin-treatment"
+            "href": "/services/service-details"
           },
           {
             "name": "Swedish Massage",
-            "href": "/services/swedish-massage"
+            "href": "/services/service-details"
           },
           {
             "name": "Deep Tissue Massage",
-            "href": "/services/deep-tissue-massage"
+            "href": "/services/service-details"
           },
           {
             "name": "Body Scrub & Detox",
-            "href": "/services/body-scrub-detox"
+            "href": "/services/service-details"
           }
         ],
         "activeService": "Deep Tissue Massage",
@@ -7182,7 +7188,7 @@
         "text024": "Back to top"
       },
       "contactDescriptions": {
-        "address": "1116 15th St, Sacramento, California",
+        "address": "742 Evergreen Terrace (or 123 Main St), Springfield, IL (Illinois), 62704, United States",
         "phone": "+10 000000000",
         "email": "info@XYZ.com"
       },
@@ -8518,7 +8524,9 @@
         {
           "icon": "MapPin",
           "title": "Head Office",
-          "lines": ["742 Evergreen Terrace (or 123 Main St), Springfield, IL (Illinois), 62704, United States, CA 95814, USA"],
+          "lines": [
+            "742 Evergreen Terrace (or 123 Main St), Springfield, IL (Illinois), 62704, United States, CA 95814, USA"
+          ],
           "small": true
         },
         {
@@ -9084,28 +9092,28 @@
           "title": "COMMERCIAL EQUIPMENT",
           "description": "Advanced equipment and dependable energy solutions for modern industries.",
           "image": "/images/blog-1.webp",
-          "href": "/services/commercial-equipment"
+          "href": "/services/service-details"
         },
         {
           "id": "02",
           "title": "HOME APPLIANCE",
           "description": "Efficient and innovative solutions designed for modern homes.",
           "image": "/images/blog-2.webp",
-          "href": "/services/home-appliance"
+          "href": "/services/service-details"
         },
         {
           "id": "03",
           "title": "MILITARY PRODUCTS",
           "description": "Specialized equipment and dependable solutions for demanding environments.",
           "image": "/images/blog-3.webp",
-          "href": "/services/military-products"
+          "href": "/services/service-details"
         },
         {
           "id": "04",
           "title": "INDUSTRIAL SOLUTIONS",
           "description": "Reliable technologies engineered to support industrial operations.",
           "image": "/images/blog-4.webp",
-          "href": "/services/industrial-solutions"
+          "href": "/services/service-details"
         }
       ],
       "features": [
@@ -9197,7 +9205,7 @@
       ]
     },
     "contact/MapSection": {
-      "mapAddress": "1116 15th St, Sacramento, California, CA 95814, USA"
+      "mapAddress": "742 Evergreen Terrace (or 123 Main St), Springfield, IL (Illinois), 62704, United States, CA 95814, USA"
     },
     "team/TeamDetailSec": {
       "image": "/images/team-1.webp",
