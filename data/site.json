@@ -1443,39 +1443,14 @@
               {
                 "label": "About Us",
                 "href": "/about",
-                "dropdown": []
-              },
-              {
-                "label": "Pages",
-                "href": "",
                 "dropdown": [
                   {
                     "name": "Our Team",
                     "href": "/team"
                   },
                   {
-                    "name": "Our Process",
-                    "href": "/our-process"
-                  },
-                  {
-                    "name": "FAQs",
-                    "href": "/faqs"
-                  },
-                  {
-                    "name": "Why Choose Us",
-                    "href": "/why-choose-us"
-                  },
-                  {
                     "name": "Mission & Vision",
                     "href": "/mission-vision"
-                  },
-                  {
-                    "name": "Our Clients",
-                    "href": "/our-clients"
-                  },
-                  {
-                    "name": "Testimonials",
-                    "href": "/testimonials"
                   }
                 ]
               },
@@ -1493,6 +1468,32 @@
                 "label": "Blog",
                 "href": "/blog",
                 "dropdown": []
+              },
+              {
+                "label": "Pages",
+                "href": "",
+                "dropdown": [
+                  {
+                    "name": "Our Process",
+                    "href": "/our-process"
+                  },
+                  {
+                    "name": "FAQs",
+                    "href": "/faqs"
+                  },
+                  {
+                    "name": "Why Choose Us",
+                    "href": "/why-choose-us"
+                  },
+                  {
+                    "name": "Our Clients",
+                    "href": "/our-clients"
+                  },
+                  {
+                    "name": "Testimonials",
+                    "href": "/testimonials"
+                  }
+                ]
               },
               {
                 "label": "Contact",
