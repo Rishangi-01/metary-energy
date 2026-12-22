@@ -53,13 +53,13 @@ export default function MapSection() {
   return (
     <section
       id="location"
-      className="relative w-full overflow-hidden w-full border-t-2 border-[#fcca03] bg-white py-8 sm:py-10 lg:py-12"
+      className="relative w-full overflow-hidden w-full border-t-2 border-[#0d73fc] bg-white py-8 sm:py-12 lg:py-16"
     >
       {/* BACKGROUND DECORATIONS */}
 
-      <div className="pointer-events-none absolute -left-32 top-20 h-72 w-72 rounded-full bg-[#fcca03]/10 blur-[100px]" />
+      <div className="pointer-events-none absolute -left-32 top-20 h-72 w-72 rounded-full bg-[#0d73fc]/10 blur-[100px]" />
 
-      <div className="pointer-events-none absolute -right-32 bottom-0 h-72 w-72 rounded-full bg-[#fcca03]/10 blur-[100px]" />
+      <div className="pointer-events-none absolute -right-32 bottom-0 h-72 w-72 rounded-full bg-[#0d73fc]/10 blur-[100px]" />
 
       <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
         {/* MAP WRAPPER */}
@@ -91,9 +91,9 @@ export default function MapSection() {
 
             {/* MAP CORNER DECORATIONS */}
 
-            <span className="pointer-events-none absolute left-0 top-0 z-10 h-10 w-10 border-l-[3px] border-t-[3px] border-[#fcca03]" />
+            <span className="pointer-events-none absolute left-0 top-0 z-10 h-10 w-10 border-l-[3px] border-t-[3px] border-[#0d73fc]" />
 
-            <span className="pointer-events-none absolute bottom-0 right-0 z-10 h-10 w-10 border-b-[3px] border-r-[3px] border-[#fcca03]" />
+            <span className="pointer-events-none absolute bottom-0 right-0 z-10 h-10 w-10 border-b-[3px] border-r-[3px] border-[#0d73fc]" />
           </div>
 
           {/* FLOATING OFFICE CARD */}
@@ -103,19 +103,19 @@ export default function MapSection() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7, delay: 0.3 }}
-            className="absolute bottom-6 left-5 z-20 w-[calc(100%-40px)] max-w-[360px] border-l-[4px] border-[#fcca03] bg-[#303030] p-5 shadow-[0_15px_40px_rgba(0,0,0,0.2)] sm:bottom-10 sm:left-10 sm:p-7"
+            className="absolute bottom-6 left-5 z-20 w-[calc(100%-40px)] max-w-[360px] border-l-[4px] border-[#0d73fc] bg-[#303030] p-5 shadow-[0_15px_40px_rgba(0,0,0,0.2)] sm:bottom-10 sm:left-10 sm:p-7"
           >
             <div className="flex items-center gap-3">
-              <div className="flex h-11 w-11 shrink-0 items-center justify-center bg-[#fcca03] text-[#303030]">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center bg-[#0d73fc] text-[#303030]">
                 <MapPinned size={22} />
               </div>
 
               <div>
-                <span className="text-[9px] font-bold uppercase tracking-[2px] text-[#fcca03]">
+                <span className="text-[11px] font-bold uppercase tracking-[2px] text-[#0d73fc]">
                   {content.eyebrow}
                 </span>
 
-                <h3 className="mt-1 text-[17px] font-extrabold uppercase text-white">
+                <h3 className="mt-1 text-[17px] font-bold uppercase text-white">
                   {content.officeTitle}
                 </h3>
               </div>
@@ -124,9 +124,9 @@ export default function MapSection() {
             <div className="my-5 h-px bg-white/15" />
 
             <div className="flex items-start gap-3">
-              <MapPin size={18} className="mt-1 shrink-0 text-[#fcca03]" />
+              <MapPin size={18} className="mt-1 shrink-0 text-[#0d73fc]" />
 
-              <p className="text-[12px] leading-6 text-white/70">
+              <p className="text-[15px] leading-6 text-white/70">
                 {mapAddress}
               </p>
             </div>
@@ -135,7 +135,7 @@ export default function MapSection() {
               href={directionsUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group/btn mt-5 inline-flex items-center gap-3 bg-[#fcca03] px-5 py-3 text-[10px] font-extrabold uppercase tracking-[1px] text-[#303030] transition-all duration-300 hover:bg-white"
+              className="group/btn mt-5 inline-flex items-center gap-3 bg-[#0d73fc] px-5 py-3 text-[13px] font-bold uppercase tracking-[1px] text-[#303030] transition-all duration-300 hover:bg-white"
             >
               {content.directions}
               <ArrowUpRight

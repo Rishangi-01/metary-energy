@@ -7,11 +7,17 @@ import {
   BatteryCharging,
   Globe2,
   Wind,
+  ArrowUpRight,
 } from "lucide-react";
-import { projectContentData, siteData } from "@/data";
-const content = projectContentData.uiCopy.whyChooseUs;
+import { siteData } from "@/data";
 
-const iconByName = { factory: Factory, battery: BatteryCharging, globe: Globe2, wind: Wind };
+const iconByName = {
+  factory: Factory,
+  battery: BatteryCharging,
+  globe: Globe2,
+  wind: Wind,
+};
+
 const features = siteData.whyChooseUs.items.map((feature) => ({
   ...feature,
   title: feature.title.join(" "),
@@ -19,10 +25,19 @@ const features = siteData.whyChooseUs.items.map((feature) => ({
   icon: iconByName[feature.icon as keyof typeof iconByName],
 }));
 
-export default function WhyChooseUsSec() {
+export default function WhyChooseUs() {
   const shouldReduceMotion = useReducedMotion();
 
-  const fadeUp = {
+  const containerVariants = {
+    hidden: {},
+    visible: {
+      transition: {
+        staggerChildren: 0.15,
+      },
+    },
+  };
+
+  const itemVariants = {
     hidden: {
       opacity: 0,
       y: shouldReduceMotion ? 0 : 35,
@@ -31,31 +46,7 @@ export default function WhyChooseUsSec() {
       opacity: 1,
       y: 0,
       transition: {
-        duration: shouldReduceMotion ? 0 : 0.75,
-        ease: [0.22, 1, 0.36, 1] as const,
-      },
-    },
-  };
-
-  const containerVariants = {
-    hidden: {},
-    visible: {
-      transition: {
-        staggerChildren: 0.16,
-      },
-    },
-  };
-
-  const itemVariants = {
-    hidden: {
-      opacity: 0,
-      x: shouldReduceMotion ? 0 : 35,
-    },
-    visible: {
-      opacity: 1,
-      x: 0,
-      transition: {
-        duration: shouldReduceMotion ? 0 : 0.7,
+        duration: shouldReduceMotion ? 0 : 0.65,
         ease: [0.22, 1, 0.36, 1] as const,
       },
     },
@@ -64,141 +55,123 @@ export default function WhyChooseUsSec() {
   return (
     <section
       id="why-choose-us"
-      className="relative overflow-hidden bg-white py-8 sm:py-10 lg:py-12"
+      className="relative w-full overflow-hidden bg-[#f8faff] py-14 sm:py-20 lg:py-26"
     >
-      <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
+      {/* Background Decoration */}
+      <div className="pointer-events-none absolute -top-32 -right-32 h-80 w-80 rounded-full bg-blue-100/50 blur-3xl" />
+      <div className="pointer-events-none absolute -bottom-32 -left-32 h-80 w-80 rounded-full bg-blue-100/40 blur-3xl" />
 
-        <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-[0.95fr_1.8fr] lg:gap-12 xl:gap-16">
+      <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
 
-          {/* LEFT CONTENT */}
-          <motion.div
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.3 }}
-            className="relative lg:-mt-20"
-          >
-            {/* HEADING FRAME */}
-            <div className="relative inline-block px-5 py-4">
+        {/* SECTION HEADING */}
+        <motion.div
+          initial={{ opacity: 0, y: shouldReduceMotion ? 0 : 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.3 }}
+          transition={{ duration: shouldReduceMotion ? 0 : 0.7 }}
+          className="mx-auto mb-12 flex max-w-[750px] flex-col items-center text-center sm:mb-16"
+        >
+          <div className="relative px-8 py-3">
+            <span className="absolute left-0 top-0 h-[26px] w-[26px] border-l-2 border-t-2 border-[#0d73fc]" />
 
-              {/* TOP LEFT CORNER */}
-              <motion.span
-                initial={{ height: 0 }}
-                whileInView={{ height: 32 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.7 }}
-                className="absolute left-0 top-0 w-[2px] bg-[#fcca03]"
-              />
+            <span className="absolute bottom-0 right-0 h-[26px] w-[26px] border-b-2 border-r-2 border-[#0d73fc]" />
 
-              <motion.span
-                initial={{ width: 0 }}
-                whileInView={{ width: 30 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.7, delay: 0.2 }}
-                className="absolute left-0 top-0 h-[2px] bg-[#fcca03]"
-              />
+            <h2 className="text-[27px] font-bold uppercase leading-tight tracking-tight text-[#263247] sm:text-[32px] md:text-[36px]">
+              {siteData.whyChooseUs.title}
+            </h2>
 
-              {/* BOTTOM RIGHT CORNER */}
-              <motion.span
-                initial={{ height: 0 }}
-                whileInView={{ height: 32 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.7 }}
-                className="absolute bottom-0 right-0 w-[2px] bg-[#fcca03]"
-              />
+            <p className="mt-6 max-w-[650px] text-[15px] leading-[25px] text-[#8490a0] sm:mt-8 sm:text-[15px] sm:leading-[27px]">
+              {siteData.whyChooseUs.text}
+            </p>
+          </div>
 
-              <motion.span
-                initial={{ width: 0 }}
-                whileInView={{ width: 30 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.7, delay: 0.2 }}
-                className="absolute bottom-0 right-0 h-[2px] bg-[#fcca03]"
-              />
+          <span className="mt-5 h-[3px] w-14 rounded-full bg-[#0d73fc]" />
+        </motion.div>
 
-              <motion.h2
-                variants={fadeUp}
-                className="whitespace-nowrap text-[29px] font-extrabold uppercase leading-tight tracking-[-1px] text-[#303030] sm:text-[36px] lg:text-[34px] xl:text-[38px]"
+        {/* FEATURE CARDS */}
+        <motion.div
+          variants={containerVariants}
+          initial="hidden"
+          whileInView="visible"
+          viewport={{ once: true, amount: 0.15 }}
+          className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:gap-8"
+        >
+          {features.map((feature, index) => {
+            const Icon = feature.icon;
+
+            return (
+              <motion.div
+                key={index}
+                variants={itemVariants}
+                whileHover={
+                  shouldReduceMotion
+                    ? {}
+                    : {
+                        y: -8,
+                        transition: { duration: 0.3 },
+                      }
+                }
+                className="group relative overflow-hidden rounded-xl border border-[#e8edf5] bg-white p-6 shadow-[0_4px_20px_rgba(30,60,100,0.04)] transition-all duration-500 hover:border-blue-200 hover:shadow-[0_18px_45px_rgba(13,115,252,0.12)] sm:p-8"
               >
-                {content.eyebrow}
-              </motion.h2>
+                {/* TOP BLUE HOVER LINE */}
+                <span className="absolute left-0 top-0 h-[3px] w-0 bg-gradient-to-r from-[#0d73fc] to-[#48a5ff] transition-all duration-500 group-hover:w-full" />
 
-              <motion.p
-                variants={fadeUp}
-                className="mt-1 text-[11px] font-medium uppercase tracking-[0.4px] text-[#999999] sm:text-[12px]"
-              >
-                {content.title}
-              </motion.p>
-            </div>
+                {/* Decorative Background Circle */}
+                <div className="pointer-events-none absolute -right-12 -top-12 h-36 w-36 rounded-full bg-[#f5f8ff] transition-all duration-700 group-hover:scale-150 group-hover:bg-blue-50" />
 
-            {/* DESCRIPTION */}
-            <motion.p
-              variants={fadeUp}
-              className="mt-6 max-w-[430px] text-[13px] leading-[25px] text-[#999999] sm:text-[14px] sm:leading-[26px]"
-            >
-              {content.description}
-            </motion.p>
-          </motion.div>
+                <div className="relative z-10">
 
-          {/* RIGHT FEATURES GRID */}
-          <motion.div
-            variants={containerVariants}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.2 }}
-            className="grid grid-cols-1 gap-x-8 gap-y-8 sm:grid-cols-2 sm:gap-x-7 sm:gap-y-9 lg:gap-x-8 xl:gap-x-10"
-          >
-            {features.map((feature, index) => {
-              const Icon = feature.icon;
+                  {/* ICON ROW */}
+                  <div className="mb-7 flex items-center justify-between">
 
-              return (
-                <motion.div
-                  key={index}
-                  variants={itemVariants}
-                  className="group flex items-start gap-4 sm:gap-5"
-                >
-                  {/* ICON BOX */}
-                  <motion.div
-                    whileHover={
-                      shouldReduceMotion
-                        ? {}
-                        : {
-                            y: -5,
-                            rotate: -4,
-                            transition: { duration: 0.3 },
-                          }
-                    }
-                    className="relative flex h-[72px] w-[72px] shrink-0 items-center justify-center overflow-hidden rounded-sm bg-[#f5f5f5] transition-all duration-500 group-hover:bg-[#fcca03] sm:h-[76px] sm:w-[76px]"
-                  >
-                    <Icon
-                      size={37}
-                      strokeWidth={1.35}
-                      className="relative z-10 text-[#303030] transition-transform duration-500 group-hover:scale-110"
-                    />
+                    <motion.div
+                      whileHover={
+                        shouldReduceMotion
+                          ? {}
+                          : {
+                              rotate: -8,
+                              scale: 1.1,
+                            }
+                      }
+                      transition={{ duration: 0.3 }}
+                      className="flex h-[68px] w-[68px] items-center justify-center rounded-xl bg-gradient-to-br from-[#0d73fc] to-[#0754c7] text-white shadow-lg shadow-blue-200/60 transition-shadow duration-500 group-hover:shadow-blue-300/80"
+                    >
+                      <Icon size={32} strokeWidth={1.6} />
+                    </motion.div>
 
-                    {/* HOVER EFFECT */}
-                    <span className="absolute inset-0 translate-y-full bg-[#fcca03] transition-transform duration-500 group-hover:translate-y-0" />
-                  </motion.div>
-
-                  {/* FEATURE CONTENT */}
-                  <div className="flex-1 pt-0.5">
-
-                    <h3 className="text-[14px] font-bold uppercase leading-snug tracking-[-0.2px] text-[#303030] transition-colors duration-300 group-hover:text-[#a47f00] sm:text-[15px]">
-                      {feature.title}
-                    </h3>
-
-                    <p className="mt-2 text-[12px] leading-[23px] text-[#999999] transition-colors duration-300 group-hover:text-[#666666] sm:text-[13px] sm:leading-[24px]">
-                      {feature.description}
-                    </p>
-
-                    {/* SMALL ACCENT LINE */}
-                    <span className="mt-3 block h-[2px] w-0 bg-[#fcca03] transition-all duration-500 group-hover:w-10" />
-
+                    {/* NUMBER */}
+                    <span className="text-[38px] font-bold leading-none text-[#edf1f7] transition-colors duration-500 group-hover:text-blue-100">
+                      {String(index + 1).padStart(2, "0")}
+                    </span>
                   </div>
-                </motion.div>
-              );
-            })}
-          </motion.div>
 
-        </div>
+                  {/* TITLE */}
+                  <h3 className="text-[16px] font-bold uppercase leading-snug tracking-[0.2px] text-[#29364b] transition-colors duration-300 group-hover:text-[#0d73fc] sm:text-[18px]">
+                    {feature.title}
+                  </h3>
+
+                  {/* DESCRIPTION */}
+                  <p className="mt-3 text-[14px] leading-[25px] text-[#8993a3] transition-colors duration-300 group-hover:text-[#64748b] sm:text-[15px] sm:leading-[26px]">
+                    {feature.description}
+                  </p>
+
+                  {/* BOTTOM ACCENT */}
+                  <div className="mt-6 flex items-center justify-between">
+                    <span className="h-[3px] w-10 rounded-full bg-[#0d73fc] transition-all duration-500 group-hover:w-16" />
+
+                    <ArrowUpRight
+                      size={19}
+                      strokeWidth={1.8}
+                      className="text-[#b7c1d0] transition-all duration-300 group-hover:-translate-y-1 group-hover:translate-x-1 group-hover:text-[#0d73fc]"
+                    />
+                  </div>
+
+                </div>
+              </motion.div>
+            );
+          })}
+        </motion.div>
+
       </div>
     </section>
   );

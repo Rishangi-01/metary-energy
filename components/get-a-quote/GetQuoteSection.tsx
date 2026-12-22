@@ -26,7 +26,7 @@ const benefitIcons = { Clock3, ShieldCheck, Headphones };
 const content = projectContentData.uiCopy.quote;
 
 const inputClass =
-  "w-full bg-white/[0.04] border border-white/15 px-4 py-4 text-sm text-white placeholder:text-white/35 outline-none transition-all duration-300 focus:border-[#fcca03] focus:bg-white/[0.07]";
+  "w-full bg-white/[0.04] border border-white/15 px-4 py-4 text-sm text-white placeholder:text-white/35 outline-none transition-all duration-300 focus:border-[#0d73fc] focus:bg-white/[0.07]";
 
 export default function GetQuoteSection() {
   const [formData, setFormData] = useState({
@@ -71,11 +71,11 @@ export default function GetQuoteSection() {
   return (
     <section
       id="get-quote"
-      className="relative overflow-hidden bg-[#FFF] py-8 sm:py-10 lg:py-12 w-full"
+      className="relative overflow-hidden bg-[#FFF] py-8 sm:py-12 lg:py-16 w-full"
     >
       {/* Background decoration */}
-      <div className="pointer-events-none absolute -left-40 top-20 h-80 w-80 rounded-full bg-[#fcca03]/10 blur-[120px]" />
-      <div className="pointer-events-none absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-[#fcca03]/10 blur-[130px]" />
+      <div className="pointer-events-none absolute -left-40 top-20 h-80 w-80 rounded-full bg-[#0d73fc]/10 blur-[120px]" />
+      <div className="pointer-events-none absolute -right-40 bottom-0 h-96 w-96 rounded-full bg-[#0d73fc]/10 blur-[130px]" />
 
       <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
         <div className="grid items-start gap-14 lg:grid-cols-[0.85fr_1.15fr] lg:gap-20">
@@ -88,14 +88,14 @@ export default function GetQuoteSection() {
             transition={{ duration: 0.7 }}
             className="lg:sticky lg:top-28"
           >
-            <span className="mb-6 inline-flex items-center gap-2 border border-[#fcca03]/30 bg-[#fcca03]/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#fcca03]">
+            <span className="mb-6 inline-flex items-center gap-2 border border-[#0d73fc]/30 bg-[#0d73fc]/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-[#0d73fc]">
               <Zap size={15} />
               {content.eyebrow}
             </span>
 
             <h2 className="max-w-xl text-4xl font-bold leading-[1.15] text-[#000] sm:text-5xl lg:text-6xl">
               {content.titleStart}
-              <span className="mt-2 block text-[#fcca03]">
+              <span className="mt-2 block text-[#0d73fc]">
                 {content.titleEnd}
               </span>
             </h2>
@@ -118,7 +118,7 @@ export default function GetQuoteSection() {
                     transition={{ delay: index * 0.12, duration: 0.5 }}
                     className="group flex items-start gap-4"
                   >
-                    <div className="flex h-12 w-12 shrink-0 items-center justify-center border border-[#fcca03]/30 bg-[#fcca03]/10 text-[#fcca03] transition-all duration-300 group-hover:bg-[#fcca03] group-hover:text-black">
+                    <div className="flex h-12 w-12 shrink-0 items-center justify-center border border-[#0d73fc]/30 bg-[#0d73fc]/10 text-[#0d73fc] transition-all duration-300 group-hover:bg-[#0d73fc] group-hover:text-black">
                       <Icon size={21} />
                     </div>
 
@@ -137,7 +137,7 @@ export default function GetQuoteSection() {
 
             {/* Bottom note */}
             <div className="mt-12 flex items-center gap-3 border-t border-white/10 pt-7">
-              <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#fcca03] text-black">
+              <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[#0d73fc] text-[#fff]">
                 <MessageSquare size={18} />
               </div>
               <div>
@@ -161,7 +161,7 @@ export default function GetQuoteSection() {
           >
             <div className="mb-9 flex items-center justify-between gap-4 border-b border-white/10 pb-7">
               <div>
-                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#fcca03]">
+                <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#0d73fc]">
                   {content.inquiryEyebrow}
                 </p>
                 <h3 className="mt-3 text-2xl font-bold text-white sm:text-3xl">
@@ -172,7 +172,7 @@ export default function GetQuoteSection() {
                 </p>
               </div>
 
-              <div className="hidden h-14 w-14 items-center justify-center border border-[#fcca03]/30 bg-[#fcca03]/10 text-[#fcca03] sm:flex">
+              <div className="hidden h-14 w-14 items-center justify-center border border-[#0d73fc]/30 bg-[#0d73fc]/10 text-[#0d73fc] sm:flex">
                 <Zap size={27} />
               </div>
             </div>
@@ -183,7 +183,7 @@ export default function GetQuoteSection() {
                 animate={{ opacity: 1, scale: 1 }}
                 className="flex min-h-[350px] flex-col items-center justify-center text-center"
               >
-                <CheckCircle2 size={55} className="text-[#fcca03]" />
+                <CheckCircle2 size={55} className="text-[#0d73fc]" />
                 <h3 className="mt-5 text-2xl font-bold text-white">
                   {content.thankYou}
                 </h3>
@@ -192,7 +192,7 @@ export default function GetQuoteSection() {
                 </p>
                 <button
                   onClick={() => setSubmitted(false)}
-                  className="mt-7 border border-[#fcca03] px-6 py-3 text-sm font-semibold text-[#fcca03] transition hover:bg-[#fcca03] hover:text-black"
+                  className="mt-7 border border-[#0d73fc] px-6 py-3 text-sm font-semibold text-[#0d73fc] transition hover:bg-[#0d73fc] hover:text-black"
                 >
                   {content.submitAnother}
                 </button>
@@ -204,12 +204,12 @@ export default function GetQuoteSection() {
                   {/* Name */}
                   <div>
                     <label className="mb-2.5 block text-xs font-semibold uppercase tracking-wider text-white/70">
-                      {content.fullName} <span className="text-[#fcca03]">*</span>
+                      {content.fullName} <span className="text-[#0d73fc]">*</span>
                     </label>
                     <div className="relative">
                       <User
                         size={17}
-                        className="absolute left-4 top-1/2 -translate-y-1/2 text-[#fcca03]"
+                        className="absolute left-4 top-1/2 -translate-y-1/2 text-[#0d73fc]"
                       />
                       <input
                         required
@@ -225,12 +225,12 @@ export default function GetQuoteSection() {
                   {/* Email */}
                   <div>
                     <label className="mb-2.5 block text-xs font-semibold uppercase tracking-wider text-white/70">
-                      {content.emailAddress} <span className="text-[#fcca03]">*</span>
+                      {content.emailAddress} <span className="text-[#0d73fc]">*</span>
                     </label>
                     <div className="relative">
                       <Mail
                         size={17}
-                        className="absolute left-4 top-1/2 -translate-y-1/2 text-[#fcca03]"
+                        className="absolute left-4 top-1/2 -translate-y-1/2 text-[#0d73fc]"
                       />
                       <input
                         required
@@ -247,12 +247,12 @@ export default function GetQuoteSection() {
                   {/* Phone */}
                   <div>
                     <label className="mb-2.5 block text-xs font-semibold uppercase tracking-wider text-white/70">
-                      {content.phoneNumber} <span className="text-[#fcca03]">*</span>
+                      {content.phoneNumber} <span className="text-[#0d73fc]">*</span>
                     </label>
                     <div className="relative">
                       <Phone
                         size={17}
-                        className="absolute left-4 top-1/2 -translate-y-1/2 text-[#fcca03]"
+                        className="absolute left-4 top-1/2 -translate-y-1/2 text-[#0d73fc]"
                       />
                       <input
                         required
@@ -274,7 +274,7 @@ export default function GetQuoteSection() {
                     <div className="relative">
                       <Building2
                         size={17}
-                        className="absolute left-4 top-1/2 -translate-y-1/2 text-[#fcca03]"
+                        className="absolute left-4 top-1/2 -translate-y-1/2 text-[#0d73fc]"
                       />
                       <input
                         name="company"
@@ -290,7 +290,7 @@ export default function GetQuoteSection() {
                 {/* Service */}
                 <div>
                   <label className="mb-2.5 block text-xs font-semibold uppercase tracking-wider text-white/70">
-                    {content.serviceRequired} <span className="text-[#fcca03]">*</span>
+                    {content.serviceRequired} <span className="text-[#0d73fc]">*</span>
                   </label>
                   <select
                     required
@@ -318,7 +318,7 @@ export default function GetQuoteSection() {
                 <div>
                   <label className="mb-2.5 block text-xs font-semibold uppercase tracking-wider text-white/70">
                     {content.projectDetails}{" "}
-                    <span className="text-[#fcca03]">*</span>
+                    <span className="text-[#0d73fc]">*</span>
                   </label>
                   <textarea
                     required
@@ -334,7 +334,7 @@ export default function GetQuoteSection() {
                 {/* Submit */}
                 <button
                   type="submit"
-                  className="group flex w-full items-center justify-center gap-3 bg-[#fcca03] px-7 py-4 text-sm font-bold uppercase tracking-wider text-black transition-all duration-300 hover:bg-white"
+                  className="group flex w-full items-center justify-center gap-3 bg-[#0d73fc] px-7 py-4 text-sm font-bold uppercase tracking-wider hover:text-black text-white transition-all duration-300 hover:bg-white"
                 >
                   {content.requestButton}
                   <ArrowUpRight

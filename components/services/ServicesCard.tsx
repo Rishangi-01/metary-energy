@@ -39,12 +39,12 @@ export default function ServicesCard() {
   return (
     <section
       id="services"
-      className="relative w-full overflow-hidden border-t-2 border-[#fcca03] bg-white py-8 sm:py-10 lg:py-12"
+      className="relative w-full overflow-hidden border-t-2 border-[#0d73fc] bg-white py-8 sm:py-12 lg:py-16"
     >
       {/* Background Decorations */}
-      <div className="pointer-events-none absolute -left-32 top-20 h-72 w-72 rounded-full bg-[#fcca03]/[0.07] blur-[100px]" />
+      <div className="pointer-events-none absolute -left-32 top-20 h-72 w-72 rounded-full bg-[#0d73fc]/[0.07] blur-[100px]" />
 
-      <div className="pointer-events-none absolute -right-32 bottom-0 h-72 w-72 rounded-full bg-[#fcca03]/[0.07] blur-[100px]" />
+      <div className="pointer-events-none absolute -right-32 bottom-0 h-72 w-72 rounded-full bg-[#0d73fc]/[0.07] blur-[100px]" />
 
       <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
         {/* Service Cards */}
@@ -69,7 +69,7 @@ export default function ServicesCard() {
                     ease: "easeOut",
                   },
                 }}
-                className="group relative flex min-h-[320px] flex-col items-center justify-center overflow-hidden border border-[#eaeaea] bg-white px-6 py-12 text-center shadow-[0_5px_25px_rgba(0,0,0,0.045)] transition-all duration-500 hover:border-[#fcca03] hover:shadow-[0_20px_50px_rgba(0,0,0,0.11)] sm:min-h-[340px] lg:min-h-[330px] lg:px-7"
+                className="group relative flex min-h-[320px] flex-col items-center justify-center overflow-hidden border border-[#eaeaea] bg-white px-6 py-12 text-center shadow-[0_5px_25px_rgba(0,0,0,0.045)] transition-all duration-500 hover:border-[#0d73fc] hover:shadow-[0_20px_50px_rgba(0,0,0,0.11)] sm:min-h-[340px] lg:min-h-[330px] lg:px-7"
               >
                 {/* Background Image */}
                 <div className="absolute inset-0 overflow-hidden">
@@ -87,16 +87,16 @@ export default function ServicesCard() {
 
 
                 {/* Animated Bottom Border */}
-                <span className="absolute bottom-0 left-0 h-[3px] w-0 bg-[#fcca03] transition-all duration-700 ease-out group-hover:w-full" />
+                <span className="absolute bottom-0 left-0 h-[3px] w-0 bg-[#0d73fc] transition-all duration-700 ease-out group-hover:w-full" />
 
                 {/* Top Left Corner */}
-                <span className="absolute left-4 top-4 h-8 w-8 border-l border-t border-[#303030]/40 transition-all duration-500 group-hover:-left-0 group-hover:-top-0 group-hover:h-12 group-hover:w-12 group-hover:border-[#fcca03]" />
+                <span className="absolute left-4 top-4 h-8 w-8 border-l border-t border-[#303030]/40 transition-all duration-500 group-hover:-left-0 group-hover:-top-0 group-hover:h-12 group-hover:w-12 group-hover:border-[#0d73fc]" />
 
                 {/* Bottom Right Corner */}
-                <span className="absolute bottom-4 right-4 h-8 w-8 border-b border-r border-[#303030]/40 transition-all duration-500 group-hover:-bottom-0 group-hover:-right-0 group-hover:h-12 group-hover:w-12 group-hover:border-[#fcca03]" />
+                <span className="absolute bottom-4 right-4 h-8 w-8 border-b border-r border-[#303030]/40 transition-all duration-500 group-hover:-bottom-0 group-hover:-right-0 group-hover:h-12 group-hover:w-12 group-hover:border-[#0d73fc]" />
 
                 {/* Decorative Number */}
-                <span className="absolute right-6 top-5 select-none text-[48px] font-bold leading-none text-[#303030]/[0.045] transition-all duration-500 group-hover:text-[#fcca03]/25 group-hover:translate-y-1">
+                <span className="absolute right-6 top-5 select-none text-[48px] font-bold leading-none text-[#303030]/[0.045] transition-all duration-500 group-hover:text-[#0d73fc]/25 group-hover:translate-y-1">
                   {service.id}
                 </span>
 
@@ -116,7 +116,7 @@ export default function ServicesCard() {
                       stiffness: 250,
                       damping: 12,
                     }}
-                    className="relative mb-6 flex h-[82px] w-[82px] items-center justify-center border border-[#eeeeee] bg-white text-[#303030] shadow-[0_5px_20px_rgba(0,0,0,0.035)] transition-all duration-500 group-hover:border-[#fcca03] group-hover:bg-[#fcca03] group-hover:text-black group-hover:shadow-[0_8px_25px_rgba(252,202,3,0.25)]"
+                    className="relative mb-6 flex h-[82px] w-[82px] items-center justify-center border border-[#eeeeee] bg-white text-[#303030] shadow-[0_5px_20px_rgba(0,0,0,0.035)] transition-all duration-500 group-hover:border-[#0d73fc] group-hover:bg-[#0d73fc] group-hover:text-black group-hover:shadow-[0_8px_25px_rgba(252,202,3,0.25)]"
                   >
                     <Icon
                       size={43}
@@ -135,16 +135,16 @@ export default function ServicesCard() {
 
                   {/* Animated Underline */}
                   <div className="relative mt-4 h-[2px] w-12 overflow-hidden bg-[#e5e5e5]">
-                    <span className="absolute inset-y-0 left-0 w-full -translate-x-full bg-[#fcca03] transition-transform duration-500 ease-out group-hover:translate-x-0" />
+                    <span className="absolute inset-y-0 left-0 w-full -translate-x-full bg-[#0d73fc] transition-transform duration-500 ease-out group-hover:translate-x-0" />
                   </div>
 
                   {/* Description */}
-                  <p className="mt-5 max-w-[280px] text-[12px] leading-[23px] text-[#929292] transition-colors duration-300 group-hover:text-[#555555] sm:text-[13px]">
+                  <p className="mt-5 max-w-[280px] text-[15px] leading-[23px] text-[#929292] transition-colors duration-300 group-hover:text-[#555555] sm:text-[15px]">
                     {service.description}
                   </p>
 
                   {/* Decorative Arrow */}
-                  <div className="mt-5 flex h-8 w-8 translate-y-2 items-center justify-center rounded-full border border-transparent text-[#303030] opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:border-[#fcca03] group-hover:bg-[#fcca03] group-hover:opacity-100">
+                  <div className="mt-5 flex h-8 w-8 translate-y-2 items-center justify-center rounded-full border border-transparent text-[#fff] opacity-0 transition-all duration-500 group-hover:translate-y-0 group-hover:border-[#0d73fc] group-hover:bg-[#0d73fc] group-hover:opacity-100">
                     <ArrowUpRight size={17} />
                   </div>
                 </Link>

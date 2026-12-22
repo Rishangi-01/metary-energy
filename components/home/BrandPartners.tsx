@@ -18,7 +18,7 @@ export default function BrandPartners() {
   return (
     <section
       id="partners"
-      className="relative overflow-hidden border-y border-[#fcca03]/30 bg-[#303030] py-8 sm:py-10 lg:py-12 w-full"
+      className="relative overflow-hidden border-y border-[#0d73fc]/30 bg-[#303030] py-8 sm:py-12 lg:py-16 w-full"
     >
       <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
 

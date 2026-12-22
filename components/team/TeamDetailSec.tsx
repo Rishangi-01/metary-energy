@@ -22,13 +22,13 @@ export default function TeamDetailSec() {
   return (
     <section
       id="team-details"
-      className="relative w-full overflow-hidden border-t-2 border-[#fcca03] bg-white py-8 sm:py-10 lg:py-12"
+      className="relative w-full overflow-hidden border-t-2 border-[#0d73fc] bg-white py-8 sm:py-12 lg:py-16"
     >
       {/* BACKGROUND DECORATION */}
 
-      <div className="pointer-events-none absolute -right-32 top-10 h-72 w-72 rounded-full bg-[#fcca03]/[0.07] blur-[100px]" />
+      <div className="pointer-events-none absolute -right-32 top-10 h-72 w-72 rounded-full bg-[#0d73fc]/[0.07] blur-[100px]" />
 
-      <div className="pointer-events-none absolute -left-32 bottom-0 h-72 w-72 rounded-full bg-[#fcca03]/[0.05] blur-[100px]" />
+      <div className="pointer-events-none absolute -left-32 bottom-0 h-72 w-72 rounded-full bg-[#0d73fc]/[0.05] blur-[100px]" />
 
       <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
 
@@ -52,7 +52,7 @@ export default function TeamDetailSec() {
 
             {/* YELLOW BACKGROUND FRAME */}
 
-            <div className="absolute -bottom-3 -right-3 h-full w-full bg-[#fcca03] transition-transform duration-500 group-hover:translate-x-1 group-hover:translate-y-1" />
+            <div className="absolute -bottom-3 -right-3 h-full w-full bg-[#0d73fc] transition-transform duration-500 group-hover:translate-x-1 group-hover:translate-y-1" />
 
             {/* IMAGE */}
 
@@ -82,16 +82,16 @@ export default function TeamDetailSec() {
               {/* IMAGE LABEL */}
 
               <div className="absolute bottom-5 left-5 z-10">
-                <span className="text-[10px] font-bold uppercase tracking-[2px] text-[#fcca03]">
+                <span className="text-[13px] font-bold uppercase tracking-[2px] text-[#fff]">
                   {teamContent.imageLabel}
                 </span>
               </div>
 
               {/* CORNER DECORATIONS */}
 
-              <span className="absolute left-4 top-4 h-9 w-9 border-l-2 border-t-2 border-[#fcca03]" />
+              <span className="absolute left-4 top-4 h-9 w-9 border-l-2 border-t-2 border-[#0d73fc]" />
 
-              <span className="absolute bottom-4 right-4 h-9 w-9 border-b-2 border-r-2 border-[#fcca03]" />
+              <span className="absolute bottom-4 right-4 h-9 w-9 border-b-2 border-r-2 border-[#0d73fc]" />
 
             </div>
           </motion.div>
@@ -112,19 +112,19 @@ export default function TeamDetailSec() {
 
             {/* SMALL LABEL */}
 
-            <span className="mb-3 text-[11px] font-bold uppercase tracking-[3px] text-[#b38d00]">
+            <span className="mb-3 text-[13px] font-bold uppercase tracking-[3px] text-[#0d73fc]">
               {teamContent.eyebrow}
             </span>
 
             {/* NAME */}
 
-            <h3 className="text-[27px] font-extrabold uppercase leading-tight tracking-[-0.5px] text-[#303030] sm:text-[34px] lg:text-[39px]">
+            <h3 className="text-[27px] font-bold uppercase leading-tight tracking-[-0.5px] text-[#303030] sm:text-[34px] lg:text-[39px]">
               {teamContent.name}
             </h3>
 
             {/* DESIGNATION */}
 
-            <p className="mt-3 text-[14px] font-semibold uppercase tracking-[1px] text-[#b38d00]">
+            <p className="mt-3 text-[14px] font-semibold uppercase tracking-[1px] text-[#0d73fc]">
               {teamContent.designation}
             </p>
 
@@ -135,7 +135,7 @@ export default function TeamDetailSec() {
               whileInView={{ width: 55 }}
               viewport={{ once: true }}
               transition={{ duration: 0.8, delay: 0.4 }}
-              className="mt-6 block h-[3px] bg-[#fcca03]"
+              className="mt-6 block h-[3px] bg-[#0d73fc]"
             />
 
             {/* DESCRIPTION */}
@@ -144,8 +144,8 @@ export default function TeamDetailSec() {
               <p
                 key={index}
                 className={index === 0
-                  ? "mt-7 text-[13px] leading-[2] text-[#777777] sm:text-[14px]"
-                  : "mt-4 text-[13px] leading-[2] text-[#777777] sm:text-[14px]"}
+                  ? "mt-7 text-[13px] leading-[2] text-[#777777] sm:text-[17px]"
+                  : "mt-4 text-[13px] leading-[2] text-[#777777] sm:text-[17px]"}
               >
                 {paragraph}
               </p>
@@ -153,11 +153,11 @@ export default function TeamDetailSec() {
 
             {/* QUOTE */}
 
-            <div className="mt-7 border-l-[3px] border-[#fcca03] bg-[#fafafa] px-5 py-4">
+            <div className="mt-7 border-l-[3px] border-[#0d73fc] bg-[#fafafa] px-5 py-4">
 
               <Quote
                 size={23}
-                className="mb-2 text-[#d6aa00]"
+                className="mb-2 text-[#0d73fc]"
               />
 
               <p className="text-[13px] italic leading-7 text-[#555555]">
@@ -170,7 +170,7 @@ export default function TeamDetailSec() {
 
             <div className="mt-8 flex flex-wrap items-center gap-3">
 
-              <span className="mr-2 text-[11px] font-bold uppercase tracking-[1.5px] text-[#303030]">
+              <span className="mr-2 text-[13px] font-bold uppercase tracking-[1.5px] text-[#303030]">
                 {teamContent.socialLabel}
               </span>
 
@@ -192,7 +192,7 @@ export default function TeamDetailSec() {
 
               <Link
                 href={routes.contact}
-                className="group inline-flex items-center gap-3 bg-[#303030] px-7 py-3.5 text-[12px] font-bold uppercase tracking-[0.5px] text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#fcca03] hover:text-[#303030]"
+                className="group inline-flex items-center gap-3 bg-[#303030] px-7 py-3.5 text-[15px] font-bold uppercase tracking-[0.5px] text-white transition-all duration-300 hover:-translate-y-1 hover:bg-[#0d73fc] hover:text-[#fff]"
               >
                 {teamContent.cta}
 
@@ -231,7 +231,7 @@ function SocialIcon({
       aria-label={label}
       whileHover={{ y: -4, scale: 1.08 }}
       whileTap={{ scale: 0.95 }}
-      className="flex h-10 w-10 items-center justify-center border border-[#e8e8e8] text-[#303030] transition-all duration-300 hover:border-[#fcca03] hover:bg-[#fcca03]"
+      className="flex h-10 w-10 items-center justify-center border border-[#e8e8e8] text-[#303030] transition-all duration-300 hover:border-[#0d73fc] hover:bg-[#0d73fc] hover:text-[#fff]"
     >
       {children}
     </motion.a>

@@ -33,7 +33,7 @@ export default function AboutUs() {
   return (
     <section
       id="about"
-      className="relative overflow-hidden bg-[#303030] py-8 sm:py-10 lg:py-12 w-full"
+      className="relative overflow-hidden bg-[#303030] py-12 sm:py-20 lg:py-26 w-full"
     >
       <div className="mx-auto w-full max-w-[1600px] px-5 sm:px-8 lg:px-12">
 
@@ -48,7 +48,7 @@ export default function AboutUs() {
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6 }}
-              className="absolute -left-1 -top-3 h-[34px] w-[34px] border-l-2 border-t-2 border-[#fcca03] sm:-left-5 sm:-top-4"
+              className="absolute -left-1 -top-3 h-[34px] w-[34px] border-l-2 border-t-2 border-[#0d73fc] sm:-left-5 sm:-top-4"
             />
 
             <div className="relative z-10">
@@ -60,13 +60,13 @@ export default function AboutUs() {
                 whileInView="visible"
                 viewport={{ once: true, amount: 0.3 }}
               >
-                <span className="mb-4 block text-xs font-bold uppercase tracking-[3px] text-[#fcca03] sm:text-sm">
+                <span className="mb-4 block text-xs font-bold uppercase tracking-[3px] text-[#0d73fc] sm:text-sm">
                   {siteData.about.eyebrow}
                 </span>
 
-                <h2 className="max-w-[650px] text-[30px] font-extrabold uppercase leading-[1.2] tracking-[-0.8px] text-white sm:text-[38px] lg:text-[36px] xl:text-[40px]">
+                <h2 className="max-w-[650px] text-[30px] font-bold uppercase leading-[1.2] tracking-[-0.8px] text-white sm:text-[38px] lg:text-[36px] xl:text-[40px]">
                   {siteData.about.title}{" "}
-                  <span className="text-[#fcca03]">
+                  <span className="text-[#0d73fc]">
                     {siteData.about.highlight}
                   </span>
                 </h2>
@@ -98,13 +98,10 @@ export default function AboutUs() {
                   whileHover={
                     shouldReduceMotion
                       ? {}
-                      : {
-                          y: -4,
-                          boxShadow: "0px 12px 25px rgba(252,202,3,0.2)",
-                        }
+                      : {}
                   }
                   whileTap={{ scale: 0.96 }}
-                  className="group inline-flex min-h-[46px] items-center justify-center gap-3 bg-[#fcca03] px-8 py-3 text-sm font-bold text-[#303030] transition-colors duration-300 hover:bg-white"
+                  className="group inline-flex min-h-[46px] items-center justify-center gap-3 bg-[#0d73fc] px-8 py-3 text-sm font-bold text-[#fff] hover:text-black transition-colors duration-300 hover:bg-white"
                 >
                   {siteData.about.button.label}
 
@@ -133,7 +130,7 @@ export default function AboutUs() {
                   aria-pressed={activeProject === project.id}
                   className={`group relative aspect-[1.55/1] overflow-hidden text-left outline-none ${
                     activeProject === project.id
-                      ? "ring-2 ring-[#fcca03] ring-offset-2 ring-offset-[#303030]"
+                      ? "ring-2 ring-[#0d73fc] ring-offset-2 ring-offset-[#303030]"
                       : ""
                   }`}
                 >
@@ -147,7 +144,7 @@ export default function AboutUs() {
 
                   <div className="absolute inset-0 bg-black/10 transition-colors duration-300 group-hover:bg-black/30" />
 
-                  <div className="absolute bottom-0 left-0 h-1 w-0 bg-[#fcca03] transition-all duration-500 group-hover:w-full" />
+                  <div className="absolute bottom-0 left-0 h-1 w-0 bg-[#0d73fc] transition-all duration-500 group-hover:w-full" />
                 </button>
               ))}
             </motion.div>
@@ -157,7 +154,7 @@ export default function AboutUs() {
               initial={{ opacity: 0, scale: 0.5 }}
               whileInView={{ opacity: 1, scale: 1 }}
               viewport={{ once: true }}
-              className="absolute -bottom-4 right-0 lg:-right-[17px] hidden h-[34px] w-[34px] border-b-2 border-r-2 border-[#fcca03] lg:block"
+              className="absolute -bottom-4 right-0 lg:-right-[17px] hidden h-[34px] w-[34px] border-b-2 border-r-2 border-[#0d73fc] lg:block"
             />
 
           </div>
@@ -199,7 +196,7 @@ export default function AboutUs() {
        
             <div className="absolute bottom-0 left-0 right-0 flex items-end justify-between p-5 sm:p-7">
               <div>
-                <span className="mb-2 block text-[10px] font-semibold uppercase tracking-[3px] text-[#fcca03] sm:text-xs">
+                <span className="mb-2 block text-[13px] font-semibold uppercase tracking-[3px] text-[#fff] sm:text-xs">
                   {siteData.about.homeProjectLabel}
                 </span>
                 <h3 className="text-xl font-bold text-white sm:text-2xl">
@@ -207,7 +204,7 @@ export default function AboutUs() {
                 </h3>
               </div>
 
-              <a href="/about" className="flex h-10 w-10 shrink-0 items-center justify-center bg-[#fcca03] text-[#303030]">
+              <a href="/about" className="flex h-10 w-10 shrink-0 items-center justify-center bg-[#0d73fc] text-[#fff]">
                 <ArrowUpRight size={21} />
               </a>
             </div>

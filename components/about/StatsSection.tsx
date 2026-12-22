@@ -60,13 +60,13 @@ export default function StatsSection() {
     <section
       ref={sectionRef}
       id="stats"
-      className="relative w-full overflow-hidden border-y-2 border-[#fcca03] bg-[#303030] py-8 sm:py-10 lg:py-12"
+      className="relative w-full overflow-hidden border-y-2 border-[#0d73fc] bg-[#303030] py-8 sm:py-12 lg:py-16"
     >
       {/* BACKGROUND DECORATION */}
 
-      <div className="pointer-events-none absolute -left-32 top-0 h-72 w-72 rounded-full bg-[#fcca03]/10 blur-[100px]" />
+      <div className="pointer-events-none absolute -left-32 top-0 h-72 w-72 rounded-full bg-[#0d73fc]/10 blur-[100px]" />
 
-      <div className="pointer-events-none absolute -right-32 bottom-0 h-72 w-72 rounded-full bg-[#fcca03]/10 blur-[100px]" />
+      <div className="pointer-events-none absolute -right-32 bottom-0 h-72 w-72 rounded-full bg-[#0d73fc]/10 blur-[100px]" />
 
       <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
 
@@ -79,19 +79,19 @@ export default function StatsSection() {
           transition={{ duration: 0.7 }}
           className="mb-12 text-center sm:mb-14"
         >
-          <span className="text-[11px] font-bold uppercase tracking-[3px] text-[#fcca03]">
+          <span className="text-[13px] font-bold uppercase tracking-[3px] text-[#0d73fc]">
             {statsContent.heading}
           </span>
 
-          <h2 className="mt-3 text-[27px] font-extrabold uppercase tracking-tight text-white sm:text-[32px] md:text-[36px]">
+          <h2 className="mt-3 text-[27px] font-bold uppercase tracking-tight text-white sm:text-[32px] md:text-[36px]">
             {statsContent.title}
           </h2>
 
-          <p className="mx-auto mt-4 max-w-[550px] text-[12px] leading-7 text-white/55 sm:text-[13px]">
+          <p className="mx-auto mt-4 max-w-[550px] text-[15px] leading-7 text-white/55 sm:text-[15px]">
             {statsContent.text}
           </p>
 
-          <span className="mx-auto mt-5 block h-[3px] w-12 bg-[#fcca03]" />
+          <span className="mx-auto mt-5 block h-[3px] w-12 bg-[#0d73fc]" />
         </motion.div>
 
         {/* STATS GRID */}
@@ -118,14 +118,14 @@ export default function StatsSection() {
                         transition: { duration: 0.3 },
                       }
                 }
-                className="group relative overflow-hidden border border-white/10 bg-white/[0.045] px-5 py-8 text-center transition-all duration-500 hover:border-[#fcca03] hover:bg-white/[0.09] hover:shadow-[0_15px_35px_rgba(0,0,0,0.2)] sm:py-9"
+                className="group relative overflow-hidden border border-white/10 bg-white/[0.045] px-5 py-8 text-center transition-all duration-500 hover:border-[#0d73fc] hover:bg-white/[0.09] hover:shadow-[0_15px_35px_rgba(0,0,0,0.2)] sm:py-9"
               >
 
                 {/* CORNER DECORATIONS */}
 
-                <span className="absolute left-0 top-0 h-6 w-6 border-l border-t border-[#fcca03]/50 transition-all duration-500 group-hover:h-10 group-hover:w-10 group-hover:border-[#fcca03]" />
+                <span className="absolute left-0 top-0 h-6 w-6 border-l border-t border-[#0d73fc]/50 transition-all duration-500 group-hover:h-10 group-hover:w-10 group-hover:border-[#0d73fc]" />
 
-                <span className="absolute bottom-0 right-0 h-6 w-6 border-b border-r border-[#fcca03]/50 transition-all duration-500 group-hover:h-10 group-hover:w-10 group-hover:border-[#fcca03]" />
+                <span className="absolute bottom-0 right-0 h-6 w-6 border-b border-r border-[#0d73fc]/50 transition-all duration-500 group-hover:h-10 group-hover:w-10 group-hover:border-[#0d73fc]" />
 
                 {/* ICON */}
 
@@ -135,7 +135,7 @@ export default function StatsSection() {
                       ? {}
                       : { scale: 1.12, rotate: -6 }
                   }
-                  className="mx-auto flex h-14 w-14 items-center justify-center border border-[#fcca03]/30 bg-[#fcca03]/10 text-[#fcca03] transition-all duration-300 group-hover:bg-[#fcca03] group-hover:text-[#303030]"
+                  className="mx-auto flex h-14 w-14 items-center justify-center border border-[#0d73fc]/30 bg-[#0d73fc]/10 text-[#0d73fc] transition-all duration-300 group-hover:bg-[#0d73fc] group-hover:text-[#303030]"
                 >
                   <Icon size={27} strokeWidth={1.6} />
                 </motion.div>
@@ -153,13 +153,13 @@ export default function StatsSection() {
 
                 {/* TITLE */}
 
-                <h3 className="mt-3 text-[13px] font-bold uppercase tracking-[1px] text-white transition-colors duration-300 group-hover:text-[#fcca03]">
+                <h3 className="mt-3 text-[13px] font-bold uppercase tracking-[1px] text-white transition-colors duration-300 group-hover:text-[#0d73fc]">
                   {stat.title}
                 </h3>
 
                 {/* UNDERLINE */}
 
-                <span className="mx-auto mt-4 block h-[2px] w-8 bg-[#fcca03] transition-all duration-500 group-hover:w-14" />
+                <span className="mx-auto mt-4 block h-[2px] w-8 bg-[#0d73fc] transition-all duration-500 group-hover:w-14" />
 
 
               </motion.div>
@@ -222,9 +222,9 @@ function AnimatedCounter({
   }, [start, value, reducedMotion]);
 
   return (
-    <span className="text-[39px] font-extrabold leading-none tracking-[-2px] text-white sm:text-[43px]">
+    <span className="text-[39px] font-bold leading-none tracking-[-2px] text-white sm:text-[43px]">
       {count.toLocaleString("en-IN")}
-      <span className="ml-1 text-[#fcca03]">{suffix}</span>
+      <span className="ml-1 text-[#0d73fc]">{suffix}</span>
     </span>
   );
 }

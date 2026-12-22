@@ -34,10 +34,10 @@ export default function BlogDetailSec() {
   const shouldReduceMotion = useReducedMotion();
 
   return (
-    <section className="relative w-full border-t-2 border-[#fcca03] bg-white py-8 sm:py-10 lg:py-12">
+    <section className="relative w-full border-t-2 border-[#0d73fc] bg-white py-8 sm:py-12 lg:py-16">
 
       {/* BACKGROUND DECORATIONS */}
-      <div className="pointer-events-none absolute -left-40 top-20 h-80 w-80 rounded-full bg-[#fcca03]/[0.05] blur-[100px]" />
+      <div className="pointer-events-none absolute -left-40 top-20 h-80 w-80 rounded-full bg-[#0d73fc]/[0.05] blur-[100px]" />
 
       <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
 
@@ -57,15 +57,15 @@ export default function BlogDetailSec() {
 
             {/* CATEGORY */}
             <div className="mb-5 flex items-center gap-2">
-              <span className="h-[2px] w-8 bg-[#fcca03]" />
+              <span className="h-[2px] w-8 bg-[#0d73fc]" />
 
-              <span className="text-[11px] font-bold uppercase tracking-[2px] text-[#b38d00]">
+              <span className="text-[13px] font-bold uppercase tracking-[2px] text-[#0d73fc]">
                 {blogData.category}
               </span>
             </div>
 
             {/* BLOG TITLE */}
-            <h1 className="max-w-[800px] text-[27px] font-extrabold leading-[1.3] tracking-[-0.7px] text-[#303030] sm:text-[34px] lg:text-[39px]">
+            <h1 className="max-w-[800px] text-[27px] font-bold leading-[1.3] tracking-[-0.7px] text-[#303030] sm:text-[34px] lg:text-[39px]">
               {blogData.title}
             </h1>
 
@@ -88,12 +88,12 @@ export default function BlogDetailSec() {
 
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/20 to-transparent opacity-0 transition-opacity duration-500 group-hover:opacity-100" />
 
-              <span className="absolute bottom-0 left-0 h-[4px] w-0 bg-[#fcca03] transition-all duration-700 group-hover:w-full" />
+              <span className="absolute bottom-0 left-0 h-[4px] w-0 bg-[#0d73fc] transition-all duration-700 group-hover:w-full" />
             </motion.div>
 
             {/* INTRODUCTION */}
             <div className="mt-8">
-              <p className="border-l-[3px] border-[#fcca03] bg-[#fafafa] px-5 py-5 text-[14px] font-medium leading-[1.9] text-[#555555] sm:px-7">
+              <p className="border-l-[3px] border-[#0d73fc] bg-[#fafafa] px-5 py-5 text-[14px] font-medium leading-[1.9] text-[#555555] sm:px-7">
                 {blogData.introduction}
               </p>
             </div>
@@ -112,7 +112,7 @@ export default function BlogDetailSec() {
 
                   <div className="mb-5 flex items-center gap-3">
 
-                    <span className="flex h-9 w-9 shrink-0 items-center justify-center bg-[#fcca03] text-[12px] font-extrabold text-[#303030]">
+                    <span className="flex h-9 w-9 shrink-0 items-center justify-center bg-[#0d73fc] text-[15px] font-bold text-[#303030]">
                       0{index + 1}
                     </span>
 
@@ -126,7 +126,7 @@ export default function BlogDetailSec() {
                     {section.paragraphs.map((paragraph, index) => (
                       <p
                         key={index}
-                        className="text-[13px] leading-[2] text-[#858585] sm:text-[14px]"
+                        className="text-[13px] leading-[2] text-[#858585] sm:text-[17px]"
                       >
                         {paragraph}
                       </p>
@@ -157,15 +157,15 @@ export default function BlogDetailSec() {
               {/* SIDEBAR HEADING */}
               <div className="mb-7">
 
-                <span className="mb-2 block text-[10px] font-bold uppercase tracking-[2px] text-[#b38d00]">
+                <span className="mb-2 block text-[13px] font-bold uppercase tracking-[2px] text-[#0d73fc]">
                   {content.offerEyebrow}
                 </span>
 
-                <h2 className="text-[21px] font-extrabold uppercase text-[#303030]">
+                <h2 className="text-[21px] font-bold uppercase text-[#303030]">
                   {content.servicesHeading}
                 </h2>
 
-                <span className="mt-3 block h-[3px] w-12 bg-[#fcca03]" />
+                <span className="mt-3 block h-[3px] w-12 bg-[#0d73fc]" />
 
               </div>
 
@@ -207,22 +207,22 @@ export default function BlogDetailSec() {
                           className="object-cover transition-transform duration-500 group-hover:scale-110"
                         />
 
-                        <span className="absolute bottom-0 left-0 h-[3px] w-0 bg-[#fcca03] transition-all duration-500 group-hover:w-full" />
+                        <span className="absolute bottom-0 left-0 h-[3px] w-0 bg-[#0d73fc] transition-all duration-500 group-hover:w-full" />
 
                       </div>
 
                       {/* SERVICE CONTENT */}
                       <div className="min-w-0 flex-1">
 
-                        <h3 className="text-[13px] font-bold leading-snug text-[#303030] transition-colors duration-300 group-hover:text-[#b38d00]">
+                        <h3 className="text-[13px] font-bold leading-snug text-[#303030] transition-colors duration-300 group-hover:text-[#0d73fc]">
                           {service.title}
                         </h3>
 
-                        <p className="mt-2 line-clamp-2 text-[11px] leading-[1.7] text-[#999999]">
+                        <p className="mt-2 line-clamp-2 text-[13px] leading-[1.7] text-[#999999]">
                           {service.description}
                         </p>
 
-                        <span className="mt-2 inline-flex items-center gap-1 text-[10px] font-bold uppercase text-[#303030]">
+                        <span className="mt-2 inline-flex items-center gap-1 text-[13px] font-bold uppercase text-[#303030]">
                           {content.explore}
                           <ChevronRight
                             size={12}
@@ -246,21 +246,21 @@ export default function BlogDetailSec() {
 
                 <div className="relative z-10">
 
-                  <span className="text-[10px] font-bold uppercase tracking-[2px] text-[#fcca03]">
+                  <span className="text-[13px] font-bold uppercase tracking-[2px] text-[#0d73fc]">
                     {content.connect}
                   </span>
 
-                  <h3 className="mt-3 text-[18px] font-extrabold leading-snug text-white">
+                  <h3 className="mt-3 text-[18px] font-bold leading-snug text-white">
                     {content.ctaTitle}
                   </h3>
 
-                  <p className="mt-3 text-[11px] leading-[1.8] text-white/60">
+                  <p className="mt-3 text-[13px] leading-[1.8] text-white/60">
                     {content.ctaDescription}
                   </p>
 
                   <Link
                     href={routes.contact}
-                    className="group mt-5 inline-flex items-center gap-2 bg-[#fcca03] px-5 py-3 text-[11px] font-bold text-[#303030] transition-all hover:bg-white"
+                    className="group mt-5 inline-flex items-center gap-2 bg-[#0d73fc] px-5 py-3 text-[13px] font-bold text-[#fff] hover:text-[#303030] transition-all hover:bg-white"
                   >
                     {content.contact}
                     <ArrowUpRight

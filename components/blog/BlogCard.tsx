@@ -76,45 +76,15 @@ export default function BlogCard() {
   return (
     <section
       id="blog"
-      className="relative w-full overflow-hidden border-t-2 border-[#fcca03] bg-white py-8 sm:py-10 lg:py-12"
+      className="relative w-full overflow-hidden border-t-2 border-[#0d73fc] bg-white py-8 sm:py-10 lg:py-12"
     >
       {/* BACKGROUND DECORATIONS */}
 
-      <div className="pointer-events-none absolute -left-32 top-20 h-72 w-72 rounded-full bg-[#fcca03]/[0.06] blur-[100px]" />
+      <div className="pointer-events-none absolute -left-32 top-20 h-72 w-72 rounded-full bg-[#0d73fc]/[0.06] blur-[100px]" />
 
-      <div className="pointer-events-none absolute -right-32 bottom-0 h-72 w-72 rounded-full bg-[#fcca03]/[0.07] blur-[100px]" />
+      <div className="pointer-events-none absolute -right-32 bottom-0 h-72 w-72 rounded-full bg-[#0d73fc]/[0.07] blur-[100px]" />
 
       <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
-
-        {/* SECTION HEADING */}
-
-        <motion.div
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, amount: 0.3 }}
-          variants={cardVariants}
-          className="mx-auto mb-12 flex max-w-[650px] flex-col items-center text-center sm:mb-14"
-        >
-          <div className="relative px-8 py-3">
-
-            <span className="absolute left-0 top-0 h-[26px] w-[26px] border-l border-t border-[#fcca03]" />
-
-            <span className="absolute bottom-0 right-0 h-[26px] w-[26px] border-b border-r border-[#fcca03]" />
-
-            <span className="mb-3 block text-[11px] font-bold uppercase tracking-[3px] text-[#c49a00]">
-              {content.eyebrow}
-            </span>
-
-            <h2 className="text-[27px] font-extrabold uppercase leading-tight tracking-tight text-[#303030] sm:text-[32px] md:text-[36px]">
-              {content.heading}
-            </h2>
-
-            <p className="mt-6 max-w-[650px] text-[12px] italic leading-[25px] text-[#888888] sm:mt-9 sm:text-[13px] sm:leading-[27px]">
-              {content.description}
-            </p>
-
-          </div>
-        </motion.div>
 
         {/* BLOG GRID */}
 
@@ -127,7 +97,7 @@ export default function BlogCard() {
         >
           {currentPosts.map((post, index) => (
             <motion.article
-              key={post.id ?? index}
+              key={index}
               variants={cardVariants}
               whileHover={
                 shouldReduceMotion
@@ -137,7 +107,7 @@ export default function BlogCard() {
                       transition: { duration: 0.3 },
                     }
               }
-              className="group relative flex flex-col overflow-hidden border border-[#eeeeee] bg-white shadow-[0_5px_25px_rgba(0,0,0,0.045)] transition-all duration-500 hover:border-[#fcca03] hover:shadow-[0_18px_45px_rgba(0,0,0,0.12)]"
+              className="group relative flex flex-col overflow-hidden border border-[#eeeeee] bg-white shadow-[0_5px_25px_rgba(0,0,0,0.045)] transition-all duration-500 hover:border-[#0d73fc] hover:shadow-[0_18px_45px_rgba(0,0,0,0.12)]"
             >
 
               {/* BLOG IMAGE */}
@@ -165,15 +135,15 @@ export default function BlogCard() {
 
                 <div className="absolute inset-0 bg-black/0 transition-all duration-500 group-hover:bg-black/15" />
 
-                <span className="absolute left-4 top-4 z-10 bg-[#fcca03] px-3 py-2 text-[9px] font-extrabold uppercase tracking-[1px] text-[#303030]">
+                <span className="absolute left-4 top-4 z-10 bg-[#0d73fc] px-3 py-2 text-[11px] font-bold uppercase tracking-[1px] text-[#fff]">
                   {post.category}
                 </span>
 
-                <span className="absolute bottom-0 right-0 z-10 flex h-12 w-12 items-center justify-center bg-[#303030] text-[12px] font-bold text-white transition-colors duration-300 group-hover:bg-[#fcca03] group-hover:text-[#303030]">
-                  {post.id}
+                <span className="absolute bottom-0 right-0 z-10 flex h-12 w-12 items-center justify-center bg-[#303030] text-[15px] font-bold text-white transition-colors duration-300 group-hover:bg-[#0d73fc] group-hover:text-[#fff]">
+                  {index + 1}
                 </span>
 
-                <span className="absolute bottom-0 left-0 z-10 h-8 w-8 border-b-2 border-l-2 border-[#fcca03] opacity-0 transition-all duration-500 group-hover:opacity-100" />
+                <span className="absolute bottom-0 left-0 z-10 h-8 w-8 border-b-2 border-l-2 border-[#0d73fc] opacity-0 transition-all duration-500 group-hover:opacity-100" />
 
               </Link>
 
@@ -182,26 +152,26 @@ export default function BlogCard() {
               <div className="relative flex flex-1 flex-col px-5 pb-6 pt-6 sm:px-6">
 
                 <Link href={post.href}>
-                  <h3 className="text-[16px] font-extrabold leading-[1.5] text-[#303030] transition-colors duration-300 group-hover:text-[#b38d00] sm:text-[17px]">
+                  <h3 className="text-[16px] font-bold leading-[1.5] text-[#303030] transition-colors duration-300 group-hover:text-[#0d73fc] sm:text-[17px]">
                     {post.title}
                   </h3>
                 </Link>
 
-                <p className="mt-3 text-[12px] leading-[1.9] text-[#929292] sm:text-[13px]">
+                <p className="mt-3 text-[15px] leading-[1.9] text-[#929292] sm:text-[15px]">
                   {post.description}
                 </p>
 
                 <div className="mt-auto pt-6">
 
-                  <span className="mb-4 block h-[2px] w-10 bg-[#eeeeee] transition-all duration-500 group-hover:w-full group-hover:bg-[#fcca03]" />
+                  <span className="mb-4 block h-[2px] w-10 bg-[#eeeeee] transition-all duration-500 group-hover:w-full group-hover:bg-[#0d73fc]" />
 
                   <Link
                     href={post.href}
-                    className="group/link inline-flex items-center gap-3 text-[11px] font-extrabold uppercase tracking-[1px] text-[#303030] transition-colors duration-300 hover:text-[#b38d00]"
+                    className="group/link inline-flex items-center gap-3 text-[13px] font-bold uppercase tracking-[1px] text-[#303030] transition-colors duration-300 hover:text-[#0d73fc]"
                   >
                     {content.readArticle}
 
-                    <span className="flex h-7 w-7 items-center justify-center bg-[#fcca03] text-[#303030] transition-all duration-300 group-hover/link:bg-[#303030] group-hover/link:text-white">
+                    <span className="flex h-7 w-7 items-center justify-center bg-[#0d73fc] text-[#fff] transition-all duration-300 group-hover/link:bg-[#303030] group-hover/link:text-white">
                       <ArrowUpRight
                         size={15}
                         className="transition-transform duration-300 group-hover/link:translate-x-0.5 group-hover/link:-translate-y-0.5"
@@ -212,7 +182,7 @@ export default function BlogCard() {
 
                 </div>
 
-                <span className="absolute bottom-0 right-0 h-6 w-6 border-b border-r border-[#fcca03] transition-all duration-500 group-hover:h-10 group-hover:w-10" />
+                <span className="absolute bottom-0 right-0 h-6 w-6 border-b border-r border-[#0d73fc] transition-all duration-500 group-hover:h-10 group-hover:w-10" />
 
               </div>
 
@@ -227,7 +197,7 @@ export default function BlogCard() {
 
             {/* PAGE INFORMATION */}
 
-            <p className="text-[11px] font-semibold uppercase tracking-[2px] text-[#999999]">
+            <p className="text-[13px] font-semibold uppercase tracking-[2px] text-[#999999]">
               Showing{" "}
               <span className="text-[#303030]">
                 {startIndex + 1} -{" "}
@@ -251,7 +221,7 @@ export default function BlogCard() {
                 onClick={() => handlePageChange(currentPage - 1)}
                 disabled={currentPage === 1}
                 aria-label="Previous page"
-                className="flex h-11 w-11 items-center justify-center border border-[#eeeeee] bg-white text-[#303030] transition-all duration-300 hover:border-[#fcca03] hover:bg-[#fcca03] disabled:cursor-not-allowed disabled:opacity-30"
+                className="flex h-11 w-11 items-center justify-center border border-[#eeeeee] bg-white text-[#303030] transition-all duration-300 hover:border-[#0d73fc] hover:bg-[#0d73fc] disabled:cursor-not-allowed disabled:opacity-30"
               >
                 <ChevronLeft size={18} />
               </button>
@@ -266,10 +236,10 @@ export default function BlogCard() {
                     onClick={() => handlePageChange(page)}
                     aria-label={`Go to page ${page}`}
                     aria-current={currentPage === page ? "page" : undefined}
-                    className={`flex h-11 min-w-11 items-center justify-center border px-3 text-[12px] font-bold transition-all duration-300 ${
+                    className={`flex h-11 min-w-11 items-center justify-center border px-3 text-[15px] font-bold transition-all duration-300 ${
                       currentPage === page
-                        ? "border-[#fcca03] bg-[#fcca03] text-[#303030]"
-                        : "border-[#eeeeee] bg-white text-[#777777] hover:border-[#fcca03] hover:text-[#303030]"
+                        ? "border-[#0d73fc] bg-[#0d73fc] text-[#fff]"
+                        : "border-[#eeeeee] bg-white text-[#777777] hover:border-[#0d73fc] hover:text-[#303030]"
                     }`}
                   >
                     {page}
@@ -284,7 +254,7 @@ export default function BlogCard() {
                 onClick={() => handlePageChange(currentPage + 1)}
                 disabled={currentPage === totalPages}
                 aria-label="Next page"
-                className="flex h-11 w-11 items-center justify-center border border-[#eeeeee] bg-white text-[#303030] transition-all duration-300 hover:border-[#fcca03] hover:bg-[#fcca03] disabled:cursor-not-allowed disabled:opacity-30"
+                className="flex h-11 w-11 items-center justify-center border border-[#eeeeee] bg-white text-[#303030] transition-all duration-300 hover:border-[#0d73fc] hover:bg-[#0d73fc] disabled:cursor-not-allowed disabled:opacity-30"
               >
                 <ChevronRight size={18} />
               </button>
@@ -293,7 +263,7 @@ export default function BlogCard() {
 
             {/* CURRENT PAGE */}
 
-            <span className="text-[10px] font-bold uppercase tracking-[2px] text-[#aaaaaa]">
+            <span className="text-[13px] font-bold uppercase tracking-[2px] text-[#aaaaaa]">
               Page {currentPage} of {totalPages}
             </span>
 

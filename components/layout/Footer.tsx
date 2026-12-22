@@ -65,9 +65,9 @@ export default function Footer() {
 
         <div className="absolute inset-0 opacity-[0.07] bg-[linear-gradient(28deg,transparent_49.7%,#777_50%,transparent_50.3%),linear-gradient(145deg,transparent_49.7%,#777_50%,transparent_50.3%),linear-gradient(80deg,transparent_49.7%,#777_50%,transparent_50.3%)]" />
 
-        <div className="absolute -left-32 top-20 h-72 w-72 rounded-full bg-[#fcca03]/[0.025] blur-[120px]" />
+        <div className="absolute -left-32 top-20 h-72 w-72 rounded-full bg-[#0d73fc]/[0.025] blur-[120px]" />
 
-        <div className="absolute -right-32 bottom-0 h-80 w-80 rounded-full bg-[#fcca03]/[0.025] blur-[130px]" />
+        <div className="absolute -right-32 bottom-0 h-80 w-80 rounded-full bg-[#0d73fc]/[0.025] blur-[130px]" />
       </div>
 
       <div className="mx-auto max-w-[1600px] pb-8 pt-16 sm:pt-20 px-5 sm:px-8 lg:px-12 lg:pt-[65px]">
@@ -112,12 +112,12 @@ export default function Footer() {
                     whileHover={
                       shouldReduceMotion
                         ? {}
-                        : { y: -5, scale: 1.15, color: "#fcca03" }
+                        : { y: -5, scale: 1.15, color: "#0d73fc" }
                     }
                     whileTap={{ scale: 0.9 }}
-                    className="text-[17px] text-white transition-colors duration-300 hover:text-[#fcca03]"
+                    className="text-[17px] text-white transition-colors duration-300 hover:text-[#0d73fc]"
                   >
-                    <div className="flex h-10 w-10 shrink-0 items-center justify-center border border-[#fcca03]/30 bg-[#fcca03]/10 text-[#fcca03] transition-all duration-300 group-hover:bg-[#fcca03] group-hover:text-black">
+                    <div className="flex h-10 w-10 shrink-0 items-center justify-center border border-[#0d73fc]/30 bg-[#0d73fc]/10 text-[#0d73fc] transition-all duration-300 group-hover:bg-[#0d73fc] group-hover:text-black">
                     <Icon />
                     </div>
                   </motion.a>
@@ -136,7 +136,7 @@ export default function Footer() {
                 <li key={index}>
                   <Link
                     href={service.href}
-                    className="group flex w-fit items-center gap-2 text-[14px] text-white/55 transition-all duration-300 hover:translate-x-1 hover:text-[#fcca03]"
+                    className="group flex w-fit items-center gap-2 text-[14px] text-white/55 transition-all duration-300 hover:translate-x-1 hover:text-[#0d73fc]"
                   >
                     <span>{service.label}</span>
 
@@ -160,7 +160,7 @@ export default function Footer() {
                 <li key={index}>
                   <Link
                     href={link.href}
-                    className="group flex w-fit items-center gap-2 text-[14px] text-white/55 transition-all duration-300 hover:translate-x-1 hover:text-[#fcca03]"
+                    className="group flex w-fit items-center gap-2 text-[14px] text-white/55 transition-all duration-300 hover:translate-x-1 hover:text-[#0d73fc]"
                   >
                     <span>{link.label}</span>
 
@@ -186,11 +186,11 @@ export default function Footer() {
                 rel="noopener noreferrer"
                 className="group flex items-start gap-3"
               >
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center border border-[#fcca03]/30 bg-[#fcca03]/10 text-[#fcca03] transition-all duration-300 group-hover:bg-[#fcca03] group-hover:text-black">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center border border-[#0d73fc]/30 bg-[#0d73fc]/10 text-[#0d73fc] hover:text-[#fff] transition-all duration-300 group-hover:bg-[#0d73fc] group-hover:text-black">
                   <MapPin
                     size={19}
                     strokeWidth={2.8}
-                    className="mt-[2px] shrink-0 text-[#fcca03] transition-transform duration-300 group-hover:-translate-y-1"
+                    className="mt-[2px] shrink-0 text-[#0d73fc] group-hover:text-[#fff] transition-transform duration-300 group-hover:-translate-y-1"
                   />
                 </div>
 
@@ -203,11 +203,11 @@ export default function Footer() {
                 href={contactDetails[1].href}
                 className="group flex items-start gap-3"
               >
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center border border-[#fcca03]/30 bg-[#fcca03]/10 text-[#fcca03] transition-all duration-300 group-hover:bg-[#fcca03] group-hover:text-black">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center border border-[#0d73fc]/30 bg-[#0d73fc]/10 text-[#0d73fc] transition-all duration-300 group-hover:bg-[#0d73fc] group-hover:text-black">
                 <Phone
                   size={18}
                   strokeWidth={2.8}
-                  className="mt-[2px] shrink-0 text-[#fcca03] transition-transform duration-300 group-hover:rotate-12"
+                  className="mt-[2px] shrink-0 text-[#0d73fc] group-hover:text-[#fff] transition-transform duration-300 group-hover:rotate-12"
                 />
                 </div>
 
@@ -225,11 +225,11 @@ export default function Footer() {
                 href={contactDetails[2].href}
                 className="group flex items-start gap-3"
               >
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center border border-[#fcca03]/30 bg-[#fcca03]/10 text-[#fcca03] transition-all duration-300 group-hover:bg-[#fcca03] group-hover:text-black">
+                <div className="flex h-10 w-10 shrink-0 items-center justify-center border border-[#0d73fc]/30 bg-[#0d73fc]/10 text-[#0d73fc] transition-all duration-300 group-hover:bg-[#0d73fc] group-hover:text-black">
                 <Mail
                   size={18}
                   strokeWidth={2.8}
-                  className="mt-[3px] shrink-0 text-[#fcca03] transition-transform duration-300 group-hover:scale-110"
+                  className="mt-[3px] shrink-0 text-[#0d73fc] group-hover:text-[#fff] transition-transform duration-300 group-hover:scale-110"
                 />
                 </div>
 
@@ -262,8 +262,8 @@ export default function Footer() {
           <span className="inline-flex items-center gap-1 text-[13px] text-white/85">
             <Heart
               size={15}
-              fill="#fcca03"
-              stroke="#fcca03"
+              fill="#0d73fc"
+              stroke="#0d73fc"
               className="animate-pulse"
             />
             <a

@@ -41,12 +41,12 @@ export default function ServicesSection() {
   return (
     <section
       id="services"
-      className="relative overflow-hidden border-t-2 border-[#fcca03] bg-white py-8 sm:py-10 lg:py-12 w-full"
+      className="relative overflow-hidden border-t-2 border-[#0d73fc] bg-white py-8 sm:py-12 lg:py-16 w-full"
     >
       {/* Decorative Background Elements */}
-      <div className="pointer-events-none absolute -left-32 top-20 h-72 w-72 rounded-full bg-[#fcca03]/[0.06] blur-[100px]" />
+      <div className="pointer-events-none absolute -left-32 top-20 h-72 w-72 rounded-full bg-[#0d73fc]/[0.06] blur-[100px]" />
 
-      <div className="pointer-events-none absolute -right-32 bottom-0 h-72 w-72 rounded-full bg-[#fcca03]/[0.07] blur-[100px]" />
+      <div className="pointer-events-none absolute -right-32 bottom-0 h-72 w-72 rounded-full bg-[#0d73fc]/[0.07] blur-[100px]" />
 
       <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
         {/* SECTION HEADING */}
@@ -59,15 +59,15 @@ export default function ServicesSection() {
         >
           {/* Heading Corner Decoration */}
           <div className="relative px-8 py-3">
-            <span className="absolute left-0 top-0 h-[26px] w-[26px] border-l border-t border-[#fcca03]" />
+            <span className="absolute left-0 top-0 h-[26px] w-[26px] border-l border-t border-[#0d73fc]" />
 
-            <span className="absolute bottom-0 right-0 h-[26px] w-[26px] border-b border-r border-[#fcca03]" />
+            <span className="absolute bottom-0 right-0 h-[26px] w-[26px] border-b border-r border-[#0d73fc]" />
 
-            <h2 className="text-[27px] font-extrabold uppercase leading-tight tracking-tight text-[#303030] sm:text-[32px] md:text-[36px]">
+            <h2 className="text-[27px] font-bold uppercase leading-tight tracking-tight text-[#303030] sm:text-[32px] md:text-[36px]">
               {`${siteData.plans.title} ${siteData.plans.highlight}`}
             </h2>
             {/* Description */}
-            <p className="mt-6 max-w-[650px] italic text-[12px] leading-[25px] text-[#888888] sm:mt-9 sm:text-[13px] sm:leading-[27px]">
+            <p className="mt-6 max-w-[650px] italic text-[15px] leading-[25px] text-[#888888] sm:mt-9 sm:text-[15px] sm:leading-[27px]">
               {siteData.plans.text}
             </p>
           </div>
@@ -95,13 +95,13 @@ export default function ServicesSection() {
                 className="group relative flex min-h-[320px] flex-col items-center justify-center overflow-hidden border border-[#eeeeee] bg-white px-6 py-10 text-center shadow-[0_5px_25px_rgba(0,0,0,0.055)] transition-shadow duration-500 hover:shadow-[0_15px_45px_rgba(0,0,0,0.11)] sm:min-h-[330px] lg:min-h-[320px] lg:px-7"
               >
                 {/* TOP LEFT CORNER */}
-                <span className="absolute left-4 top-4 h-8 w-8 border-l border-t border-[#303030] transition-all duration-500 group-hover:left-0 group-hover:top-0 group-hover:h-12 group-hover:w-12 group-hover:border-[#fcca03]" />
+                <span className="absolute left-4 top-4 h-8 w-8 border-l border-t border-[#303030] transition-all duration-500 group-hover:left-0 group-hover:top-0 group-hover:h-12 group-hover:w-12 group-hover:border-[#0d73fc]" />
 
                 {/* BOTTOM RIGHT CORNER */}
-                <span className="absolute bottom-4 right-4 h-8 w-8 border-b border-r border-[#303030] transition-all duration-500 group-hover:bottom-0 group-hover:right-0 group-hover:h-12 group-hover:w-12 group-hover:border-[#fcca03]" />
+                <span className="absolute bottom-4 right-4 h-8 w-8 border-b border-r border-[#303030] transition-all duration-500 group-hover:bottom-0 group-hover:right-0 group-hover:h-12 group-hover:w-12 group-hover:border-[#0d73fc]" />
 
                 {/* HOVER BACKGROUND */}
-                <div className="absolute inset-x-0 bottom-0 h-0 bg-[#fcca03]/[0.045] transition-all duration-500 group-hover:h-full" />
+                <div className="absolute inset-x-0 bottom-0 h-0 bg-[#0d73fc]/[0.045] transition-all duration-500 group-hover:h-full" />
 
                 {/* CARD CONTENT */}
                 <div className="relative z-10 flex flex-col items-center">
@@ -112,7 +112,7 @@ export default function ServicesSection() {
                       rotate: -5,
                     }}
                     transition={{ duration: 0.3 }}
-                    className="mb-5 flex h-16 w-16 items-center justify-center text-[#303030] transition-colors duration-300 group-hover:text-[#d39f00]"
+                    className="mb-5 flex h-16 w-16 items-center justify-center text-[#303030] transition-colors duration-300 group-hover:text-[#0d73fc]"
                   >
                     <Icon size={49} strokeWidth={1.35} />
                   </motion.div>
@@ -123,17 +123,17 @@ export default function ServicesSection() {
                   </h3>
 
                   {/* SMALL UNDERLINE */}
-                  <span className="mt-3 h-[2px] w-8 bg-[#303030] transition-all duration-500 group-hover:w-16 group-hover:bg-[#fcca03]" />
+                  <span className="mt-3 h-[2px] w-8 bg-[#303030] transition-all duration-500 group-hover:w-16 group-hover:bg-[#0d73fc]" />
 
                   {/* DESCRIPTION */}
-                  <p className="mt-5 max-w-[270px] text-[12px] leading-[23px] text-[#929292] sm:text-[13px]">
+                  <p className="mt-5 max-w-[270px] text-[15px] leading-[23px] text-[#929292] sm:text-[15px]">
                     {service.description}
                   </p>
 
                   {/* BUTTON */}
                   <Link
                     href={service.href}
-                    className="group/button mt-7 inline-flex min-w-[113px] items-center justify-center gap-2 bg-[#fcca03] px-6 py-3 text-[12px] font-bold text-[#303030] transition-all duration-300 hover:bg-[#303030] hover:text-white"
+                    className="group/button mt-7 inline-flex min-w-[113px] items-center justify-center gap-2 bg-[#0d73fc] px-6 py-3 text-[15px] font-bold text-[#fff] transition-all duration-300 hover:bg-[#303030] hover:text-white"
                   >
                     {siteData.plans.learnMoreLabelTemplate}
                     <ArrowUpRight

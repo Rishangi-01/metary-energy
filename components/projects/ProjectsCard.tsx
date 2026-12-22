@@ -71,13 +71,13 @@ export default function ProjectsCard() {
   return (
     <section
       id="projects"
-      className="relative w-full overflow-hidden border-t-2 border-[#fcca03] bg-white py-8 sm:py-10 lg:py-12"
+      className="relative w-full overflow-hidden border-t-2 border-[#0d73fc] bg-white py-8 sm:py-12 lg:py-16"
     >
       {/* BACKGROUND DECORATIONS */}
 
-      <div className="pointer-events-none absolute -left-32 top-20 h-72 w-72 rounded-full bg-[#fcca03]/[0.06] blur-[100px]" />
+      <div className="pointer-events-none absolute -left-32 top-20 h-72 w-72 rounded-full bg-[#0d73fc]/[0.06] blur-[100px]" />
 
-      <div className="pointer-events-none absolute -right-32 bottom-0 h-72 w-72 rounded-full bg-[#fcca03]/[0.07] blur-[100px]" />
+      <div className="pointer-events-none absolute -right-32 bottom-0 h-72 w-72 rounded-full bg-[#0d73fc]/[0.07] blur-[100px]" />
 
       <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
 
@@ -122,7 +122,7 @@ export default function ProjectsCard() {
                   "{0}",
                   project.title
                 )}
-                className={`group relative isolate flex aspect-[1.12/1] cursor-pointer flex-col justify-between overflow-hidden bg-[#303030] shadow-[0_5px_25px_rgba(0,0,0,0.08)] outline-none transition-shadow duration-500 hover:shadow-[0_18px_40px_rgba(0,0,0,0.16)] focus-visible:ring-2 focus-visible:ring-[#fcca03] focus-visible:ring-offset-4 sm:aspect-[1.05/1] lg:aspect-[0.8/1] ${
+                className={`group relative isolate flex aspect-[1.12/1] cursor-pointer flex-col justify-between overflow-hidden bg-[#303030] shadow-[0_5px_25px_rgba(0,0,0,0.08)] outline-none transition-shadow duration-500 hover:shadow-[0_18px_40px_rgba(0,0,0,0.16)] focus-visible:ring-2 focus-visible:ring-[#0d73fc] focus-visible:ring-offset-4 sm:aspect-[1.05/1] lg:aspect-[0.8/1] ${
                   isActive ? "is-active" : ""
                 }`}
               >
@@ -150,7 +150,7 @@ export default function ProjectsCard() {
                 {/* PROJECT ICON */}
 
                 <div className="relative z-10 flex items-center justify-between p-5 sm:p-6">
-                  <span className="flex h-9 w-9 items-center justify-center border border-white/50 text-white transition-all duration-500 group-hover:border-[#fcca03] group-hover:bg-[#fcca03] group-hover:text-[#303030]">
+                  <span className="flex h-9 w-9 items-center justify-center border border-white/50 text-white transition-all duration-500 group-hover:border-[#0d73fc] group-hover:bg-[#0d73fc] group-hover:text-[#303030]">
                     <ArrowUpRight
                       size={18}
                       className="transition-transform duration-500 group-hover:rotate-45"
@@ -165,15 +165,15 @@ export default function ProjectsCard() {
                 {/* PROJECT TITLE */}
 
                 <div className="relative z-10 px-5 pb-7 transition-all duration-500 group-hover:-translate-y-2 sm:px-6 sm:pb-8">
-                  <span className="mb-2 block text-[10px] font-semibold uppercase tracking-[2px] text-[#fcca03]">
+                  <span className="mb-2 block text-[13px] font-semibold uppercase tracking-[2px] text-[#0d73fc]">
                     {project.category}
                   </span>
 
-                  <h3 className="max-w-[300px] text-[20px] font-extrabold uppercase leading-[1.3] tracking-[-0.4px] text-white sm:text-[21px] lg:text-[22px]">
+                  <h3 className="max-w-[300px] text-[20px] font-bold uppercase leading-[1.3] tracking-[-0.4px] text-white sm:text-[21px] lg:text-[22px]">
                     {project.title}
                   </h3>
 
-                  <span className="mt-3 block h-[2px] w-10 bg-[#fcca03] transition-all duration-500 group-hover:w-20" />
+                  <span className="mt-3 block h-[2px] w-10 bg-[#0d73fc] transition-all duration-500 group-hover:w-20" />
                 </div>
 
                 {/* PROJECT DESCRIPTION OVERLAY */}
@@ -185,18 +185,18 @@ export default function ProjectsCard() {
                       : "translate-y-full group-hover:translate-y-0 group-focus-within:translate-y-0"
                   }`}
                 >
-                  <span className="mb-2 text-[10px] font-bold uppercase tracking-[2px] text-[#fcca03]">
+                  <span className="mb-2 text-[13px] font-bold uppercase tracking-[2px] text-[#0d73fc]">
                     {project.category}
                   </span>
 
-                  <p className="line-clamp-3 text-[12px] leading-[1.8] text-[#fff]/85 sm:text-[13px]">
+                  <p className="line-clamp-3 text-[15px] leading-[1.8] text-[#fff]/85 sm:text-[15px]">
                     {project.description}
                   </p>
 
                   <Link
                     href={project.href}
                     onClick={(event) => event.stopPropagation()}
-                    className="group/link mt-4 inline-flex w-fit items-center gap-2 border-b border-[#303030]/60 pb-1 text-[11px] font-extrabold uppercase tracking-[1px] text-[#fff] transition-all duration-300 hover:gap-4"
+                    className="group/link mt-4 inline-flex w-fit items-center gap-2 border-b border-[#303030]/60 pb-1 text-[13px] font-bold uppercase tracking-[1px] text-[#fff] transition-all duration-300 hover:gap-4"
                   >
                     {projectContent.projectViewLabel}
                     <MoveUpRight
@@ -221,7 +221,7 @@ export default function ProjectsCard() {
               onClick={() => goToPage(currentPage - 1)}
               disabled={currentPage === 1}
               aria-label="Previous page"
-              className="flex h-11 w-11 items-center justify-center border border-[#303030]/20 text-[#303030] transition-all duration-300 hover:border-[#fcca03] hover:bg-[#fcca03] disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:border-[#303030]/20 disabled:hover:bg-transparent"
+              className="flex h-11 w-11 items-center justify-center border border-[#303030]/20 text-[#303030] transition-all duration-300 hover:border-[#0d73fc] hover:bg-[#0d73fc] disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:border-[#303030]/20 disabled:hover:bg-transparent"
             >
               <ChevronLeft size={19} />
             </button>
@@ -240,8 +240,8 @@ export default function ProjectsCard() {
                   aria-current={isCurrent ? "page" : undefined}
                   className={`flex h-11 min-w-11 items-center justify-center border px-3 text-[13px] font-bold transition-all duration-300 ${
                     isCurrent
-                      ? "border-[#fcca03] bg-[#fcca03] text-[#303030]"
-                      : "border-[#303030]/20 bg-white text-[#303030] hover:border-[#fcca03] hover:bg-[#fcca03]/10"
+                      ? "border-[#0d73fc] bg-[#0d73fc] text-[#fff]"
+                      : "border-[#303030]/20 bg-white text-[#303030] hover:border-[#0d73fc] hover:bg-[#0d73fc]/10"
                   }`}
                 >
                   {String(page).padStart(2, "0")}
@@ -255,7 +255,7 @@ export default function ProjectsCard() {
               onClick={() => goToPage(currentPage + 1)}
               disabled={currentPage === totalPages}
               aria-label="Next page"
-              className="flex h-11 w-11 items-center justify-center border border-[#303030]/20 text-[#303030] transition-all duration-300 hover:border-[#fcca03] hover:bg-[#fcca03] disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:border-[#303030]/20 disabled:hover:bg-transparent"
+              className="flex h-11 w-11 items-center justify-center border border-[#303030]/20 text-[#303030] transition-all duration-300 hover:border-[#0d73fc] hover:bg-[#0d73fc] disabled:cursor-not-allowed disabled:opacity-30 disabled:hover:border-[#303030]/20 disabled:hover:bg-transparent"
             >
               <ChevronRight size={19} />
             </button>
@@ -266,7 +266,7 @@ export default function ProjectsCard() {
         {/* PAGE INFORMATION */}
 
         {totalPages > 1 && (
-          <p className="mt-4 text-center text-[10px] font-semibold uppercase tracking-[2px] text-[#303030]/50">
+          <p className="mt-4 text-center text-[13px] font-semibold uppercase tracking-[2px] text-[#303030]/50">
             Page {currentPage} of {totalPages}
           </p>
         )}

@@ -53,11 +53,11 @@ export default function ServiceDetails() {
   return (
     <section
       id="service-details"
-      className="relative w-full border-t-2 border-[#fcca03] bg-white py-8 sm:py-10 lg:py-12"
+      className="relative w-full border-t-2 border-[#0d73fc] bg-white py-8 sm:py-12 lg:py-16"
     >
       {/* BACKGROUND DECORATION */}
 
-      <div className="pointer-events-none absolute -left-40 top-20 h-72 w-72 rounded-full bg-[#fcca03]/[0.06] blur-[100px]" />
+      <div className="pointer-events-none absolute -left-40 top-20 h-72 w-72 rounded-full bg-[#0d73fc]/[0.06] blur-[100px]" />
 
       <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
 
@@ -78,7 +78,7 @@ export default function ServiceDetails() {
               variants={fadeUp}
             >
 
-              <h1 className="mt-3 text-[28px] font-extrabold uppercase leading-[1.2] tracking-[-0.8px] text-[#303030] sm:text-[34px] lg:text-[39px]">
+              <h1 className="mt-3 text-[28px] font-bold uppercase leading-[1.2] tracking-[-0.8px] text-[#303030] sm:text-[34px] lg:text-[39px]">
                 {currentService.title}
               </h1>
 
@@ -86,7 +86,7 @@ export default function ServiceDetails() {
                 {currentService.subtitle}
               </h2>
 
-              <span className="mt-5 block h-[3px] w-14 bg-[#fcca03]" />
+              <span className="mt-5 block h-[3px] w-14 bg-[#0d73fc]" />
             </motion.div>
 
             {/* MAIN IMAGE */}
@@ -113,11 +113,11 @@ export default function ServiceDetails() {
 
               <div className="absolute inset-0 bg-gradient-to-t from-black/35 to-transparent" />
 
-              <span className="absolute bottom-5 left-5 border-l-[3px] border-[#fcca03] pl-4 text-[11px] font-bold uppercase tracking-[2px] text-white">
+              <span className="absolute bottom-5 left-5 border-l-[3px] border-[#0d73fc] pl-4 text-[13px] font-bold uppercase tracking-[2px] text-white">
                 {content.tagline}
               </span>
 
-              <span className="absolute right-0 top-0 h-10 w-10 border-r-2 border-t-2 border-[#fcca03]" />
+              <span className="absolute right-0 top-0 h-10 w-10 border-r-2 border-t-2 border-[#0d73fc]" />
             </motion.div>
 
             {/* DESCRIPTION */}
@@ -129,17 +129,17 @@ export default function ServiceDetails() {
               variants={fadeUp}
               className="mt-9"
             >
-              <h3 className="text-[21px] font-extrabold uppercase text-[#303030] sm:text-[23px]">
+              <h3 className="text-[21px] font-bold uppercase text-[#303030] sm:text-[23px]">
                 {content.overview}
               </h3>
 
-              <span className="mt-3 block h-[2px] w-10 bg-[#fcca03]" />
+              <span className="mt-3 block h-[2px] w-10 bg-[#0d73fc]" />
 
-              <p className="mt-5 text-[13px] leading-[2] text-[#858585] sm:text-[14px]">
+              <p className="mt-5 text-[13px] leading-[2] text-[#858585] sm:text-[17px]">
                 {currentService.description}
               </p>
 
-              <p className="mt-4 text-[13px] leading-[2] text-[#858585] sm:text-[14px]">
+              <p className="mt-4 text-[13px] leading-[2] text-[#858585] sm:text-[17px]">
                 {currentService.overview}
               </p>
             </motion.div>
@@ -153,11 +153,11 @@ export default function ServiceDetails() {
               variants={fadeUp}
               className="mt-10 border border-[#eeeeee] bg-[#fafafa] p-6 sm:p-8"
             >
-              <h3 className="text-[20px] font-extrabold uppercase text-[#303030]">
+              <h3 className="text-[20px] font-bold uppercase text-[#303030]">
                 {content.benefits}
               </h3>
 
-              <span className="mt-3 block h-[2px] w-10 bg-[#fcca03]" />
+              <span className="mt-3 block h-[2px] w-10 bg-[#0d73fc]" />
 
               <div className="mt-6 grid gap-4 sm:grid-cols-2">
 
@@ -168,10 +168,10 @@ export default function ServiceDetails() {
                   >
                     <CheckCircle2
                       size={18}
-                      className="mt-0.5 shrink-0 text-[#c49a00]"
+                      className="mt-0.5 shrink-0 text-[#0d73fc]"
                     />
 
-                    <span className="text-[12px] leading-6 text-[#777777]">
+                    <span className="text-[15px] leading-6 text-[#777777]">
                       {benefit}
                     </span>
                   </div>
@@ -190,18 +190,18 @@ export default function ServiceDetails() {
               className="mt-10 flex flex-col items-start justify-between gap-5 bg-[#303030] p-6 sm:flex-row sm:items-center sm:p-8"
             >
               <div>
-                <h3 className="text-[19px] font-extrabold uppercase text-white">
+                <h3 className="text-[19px] font-bold uppercase text-white">
                   {content.moreInfo}
                 </h3>
 
-                <p className="mt-2 text-[12px] leading-6 text-white/60">
+                <p className="mt-2 text-[15px] leading-6 text-white/60">
                   {content.moreInfoDescription}
                 </p>
               </div>
 
               <Link
                 href={routes.contact}
-                className="group inline-flex shrink-0 items-center gap-3 bg-[#fcca03] px-6 py-3 text-[12px] font-bold uppercase text-[#303030] transition-all duration-300 hover:bg-white"
+                className="group inline-flex shrink-0 items-center gap-3 bg-[#0d73fc] px-6 py-3 text-[15px] font-bold uppercase text-[#fff] transition-all duration-300 hover:bg-white hover:text-[#0d73fc]"
               >
                 {content.contact}
                 <ArrowUpRight
@@ -224,15 +224,15 @@ export default function ServiceDetails() {
               <div className="relative overflow-hidden bg-[#303030] px-6 py-6">
                 <span className="absolute -right-8 -top-10 h-28 w-28 rounded-full border-[15px] border-white/[0.04]" />
 
-                <span className="relative block text-[10px] font-bold uppercase tracking-[3px] text-[#fcca03]">
+                <span className="relative block text-[13px] font-bold uppercase tracking-[3px] text-[#0d73fc]">
                   {content.explore}
                 </span>
 
-                <h3 className="relative mt-2 text-[20px] font-extrabold uppercase text-white">
+                <h3 className="relative mt-2 text-[20px] font-bold uppercase text-white">
                   {content.services}
                 </h3>
 
-                <span className="relative mt-3 block h-[2px] w-10 bg-[#fcca03]" />
+                <span className="relative mt-3 block h-[2px] w-10 bg-[#0d73fc]" />
               </div>
 
               {/* SERVICE LIST */}
@@ -249,7 +249,7 @@ export default function ServiceDetails() {
                       aria-current={isActive ? "page" : undefined}
                       className={`group relative flex gap-4 overflow-hidden p-4 transition-all duration-300 sm:p-5 ${
                         isActive
-                          ? "bg-[#fcca03]/10"
+                          ? "bg-[#0d73fc]/10"
                           : "hover:bg-[#fafafa]"
                       }`}
                     >
@@ -257,7 +257,7 @@ export default function ServiceDetails() {
                       {/* ACTIVE INDICATOR */}
 
                       <span
-                        className={`absolute bottom-0 left-0 top-0 w-[3px] bg-[#fcca03] transition-transform duration-300 ${
+                        className={`absolute bottom-0 left-0 top-0 w-[3px] bg-[#0d73fc] transition-transform duration-300 ${
                           isActive
                             ? "scale-y-100"
                             : "scale-y-0 group-hover:scale-y-100"
@@ -282,19 +282,19 @@ export default function ServiceDetails() {
 
                       <div className="flex min-w-0 flex-1 flex-col justify-center">
 
-                        <span className="text-[10px] font-bold tracking-[1px] text-[#b38d00]">
-                          {content.serviceLabel} {service.id}
+                        <span className="text-[13px] font-bold tracking-[1px] text-[#0d73fc]">
+                          {content.serviceLabel} {index + 1}
                         </span>
 
-                        <h4 className={`mt-1 text-[12px] font-extrabold uppercase leading-snug sm:text-[13px] ${
+                        <h4 className={`mt-1 text-[15px] font-bold uppercase leading-snug sm:text-[15px] ${
                           isActive
-                            ? "text-[#a27e00]"
+                            ? "text-[#303030]"
                             : "text-[#303030]"
                         }`}>
                           {service.title}
                         </h4>
 
-                        <p className="mt-2 line-clamp-2 text-[10px] leading-[1.7] text-[#999999]">
+                        <p className="mt-2 line-clamp-2 text-[13px] leading-[1.7] text-[#999999]">
                           {service.description}
                         </p>
 
@@ -306,8 +306,8 @@ export default function ServiceDetails() {
                         size={17}
                         className={`mt-auto shrink-0 transition-all duration-300 ${
                           isActive
-                            ? "translate-x-1 text-[#c49a00]"
-                            : "text-[#aaaaaa] group-hover:translate-x-1 group-hover:text-[#c49a00]"
+                            ? "translate-x-1 text-[#0d73fc]"
+                            : "text-[#aaaaaa] group-hover:translate-x-1 group-hover:text-[#0d73fc]"
                         }`}
                       />
 
@@ -323,18 +323,18 @@ export default function ServiceDetails() {
 
                 <div className="flex items-center gap-3">
 
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center bg-[#fcca03] text-[#303030]">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center bg-[#0d73fc] text-[#fff]">
                     <Phone size={19} />
                   </div>
 
                   <div>
-                    <span className="block text-[10px] font-semibold uppercase tracking-[1px] text-[#999999]">
+                    <span className="block text-[13px] font-semibold uppercase tracking-[1px] text-[#999999]">
                       {content.assistance}
                     </span>
 
                     <Link
                       href={routes.contact}
-                      className="mt-1 block text-[12px] font-bold text-[#303030] hover:text-[#b38d00]"
+                      className="mt-1 block text-[15px] font-bold text-[#303030] hover:text-[#0d73fc]"
                     >
                       {content.experts}
                     </Link>
@@ -344,7 +344,7 @@ export default function ServiceDetails() {
 
                 <Link
                   href={routes.contact}
-                  className="group mt-5 flex w-full items-center justify-center gap-2 bg-[#303030] px-4 py-3 text-[11px] font-bold uppercase tracking-[1px] text-white transition-colors duration-300 hover:bg-[#fcca03] hover:text-[#303030]"
+                  className="group mt-5 flex w-full items-center justify-center gap-2 bg-[#303030] px-4 py-3 text-[13px] font-bold uppercase tracking-[1px] text-white transition-colors duration-300 hover:bg-[#0d73fc] hover:text-[#303030]"
                 >
                   {content.contactExperts}
 

@@ -109,8 +109,8 @@ export default function Navbar() {
         }}
         className={`fixed top-0 left-0 z-[100] w-full transition-all duration-300 ${
           isScrolled
-            ? "bg-[#fcca03]/95 shadow-lg backdrop-blur-xl"
-            : "bg-[#fcca03]"
+            ? "bg-[#0d73fc]/95 shadow-lg backdrop-blur-xl"
+            : "bg-[#0d73fc]"
         }`}
       >
         <nav
@@ -161,10 +161,10 @@ export default function Navbar() {
                     onClick={(e) =>
                       handleNavigation(e, item.href)
                     }
-                    className={`relative flex items-center gap-1.5 py-3 text-[13px] xl:text-[14px] font-extrabold uppercase tracking-wide transition-colors duration-300 ${
+                    className={`relative flex items-center gap-1.5 py-3 text-[14px] xl:text-[15px] font-[500] tracking-wide transition-colors duration-300 ${
                       isActive
                         ? "text-white"
-                        : "text-[#181818] hover:text-white"
+                        : "text-[#fff] hover:text-white"
                     }`}
                   >
                     {item.label}
@@ -220,7 +220,7 @@ export default function Navbar() {
                               onClick={(e) =>
                                 handleNavigation(e, sub.href)
                               }
-                              className="group/item flex items-center justify-between rounded-lg px-4 py-3 text-[13px] font-semibold text-[#303030] transition-all duration-300 hover:bg-[#fcca03] hover:pl-5"
+                              className="group/item flex items-center justify-between rounded-lg px-4 py-3 text-[13px] font-semibold text-[#303030] transition-all duration-300 hover:bg-[#0d73fc] hover:text-[#fff] hover:pl-5"
                             >
                               {sub.name}
                               <ArrowUpRight
@@ -242,7 +242,7 @@ export default function Navbar() {
 
             <Link
               href={siteData.nav.button.href}
-              className="group relative flex items-center gap-3 overflow-hidden rounded-md bg-[#303030] px-5 xl:px-7 py-3.5 text-[12px] font-extrabold uppercase tracking-wide text-white transition-all duration-300 hover:bg-white hover:text-black hover:shadow-xl"
+              className="group relative flex items-center gap-3 overflow-hidden bg-[#fff] px-5 xl:px-7 py-3.5 text-[15px] font-bold tracking-wide text-[#303030] transition-all duration-300 hover:bg-[#303030] hover:text-white hover:shadow-xl"
             >
               <span className="relative z-10">{siteData.nav.button.label}</span>
               <ArrowUpRight
@@ -290,7 +290,7 @@ export default function Navbar() {
               initial={{ opacity: 0, height: 0 }}
               animate={{ opacity: 1, height: "auto" }}
               exit={{ opacity: 0, height: 0 }}
-              className="overflow-hidden border-t border-black/10 bg-[#fcca03]"
+              className="overflow-hidden border-t border-black/10 bg-[#0d73fc]"
             >
               <form
                 onSubmit={(e) => {
@@ -307,7 +307,7 @@ export default function Navbar() {
                 />
                 <button
                   type="submit"
-                  className="rounded-md bg-[#303030] px-5 py-3 text-xs font-bold uppercase text-white hover:bg-white hover:text-black"
+                  className="rounded-md bg-[#303030] px-5 py-3 text-xs font-bold text-white hover:bg-white hover:text-black"
                 >
                   {siteData.site.searchLabel}
                 </button>
@@ -336,10 +336,10 @@ export default function Navbar() {
                   duration: 0.4,
                   ease: [0.22, 1, 0.36, 1],
                 }}
-                className="absolute right-0 top-0 z-[105] flex h-dvh w-[85%] max-w-[400px] flex-col overflow-y-auto bg-[#fcca03] px-6 pb-8 pt-28 shadow-2xl lg:hidden"
+                className="absolute right-0 top-0 z-[105] flex h-dvh w-[85%] max-w-[400px] flex-col overflow-y-auto bg-[#0d73fc] px-6 pb-8 pt-28 shadow-2xl lg:hidden"
               >
                 <div className="mb-7 flex items-center justify-between border-b border-black/15 pb-4">
-                  <span className="text-xs font-extrabold uppercase tracking-[3px] text-[#303030]">
+                  <span className="text-xs font-bold tracking-[3px] text-[#303030]">
                     {siteData.site.mobileHeaderLabel}
                   </span>
                   <span className="text-xs font-semibold text-black/50">
@@ -359,14 +359,14 @@ export default function Navbar() {
                           onClick={(e) =>
                             handleNavigation(e, item.href)
                           }
-                          className={`flex-1 py-4 text-[15px] font-extrabold uppercase tracking-wide transition-colors ${
+                          className={`flex-1 py-4 text-[15px] font-bold tracking-wide transition-colors ${
                             activeSection ===
                             item.href.replace("#", "")
                               ? "text-white"
                               : "text-[#303030]"
                           }`}
                         >
-                          <span className="mr-3 text-[10px] text-black/40">
+                          <span className="mr-3 text-[13px] text-black/40">
                             0{index + 1}
                           </span>
                           {item.label}
@@ -447,13 +447,13 @@ export default function Navbar() {
                   <Link
                     href={siteData.site.mobileMenu.contactHref}
                     onClick={closeMobileMenu}
-                    className="flex w-full items-center justify-center gap-3 rounded-lg bg-[#303030] py-4 text-sm font-extrabold uppercase tracking-wider text-white transition-all hover:bg-white hover:text-black"
+                    className="flex w-full items-center justify-center gap-3 rounded-lg bg-[#303030] py-4 text-sm font-bold tracking-wider text-white transition-all hover:bg-white hover:text-black"
                   >
                     {siteData.site.quoteLabel}
                     <ArrowUpRight size={18} />
                   </Link>
 
-                  <p className="mt-6 text-center text-[10px] font-bold uppercase tracking-[2px] text-black/40">
+                  <p className="mt-6 text-center text-[13px] font-bold tracking-[2px] text-black/40">
                     {siteData.site.copyright}
                   </p>
                 </div>

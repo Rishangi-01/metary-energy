@@ -123,13 +123,13 @@ export default function ProjectDetailSec() {
   return (
     <section
       id="project-details"
-      className="relative w-full overflow-hidden border-t-2 border-[#fcca03] bg-white py-8 sm:py-10 lg:py-12 w-full"
+      className="relative w-full overflow-hidden border-t-2 border-[#0d73fc] bg-white py-8 sm:py-12 lg:py-16 w-full"
     >
       {/* BACKGROUND DECORATIONS */}
 
-      <div className="pointer-events-none absolute -left-40 top-20 h-72 w-72 rounded-full bg-[#fcca03]/[0.07] blur-[100px]" />
+      <div className="pointer-events-none absolute -left-40 top-20 h-72 w-72 rounded-full bg-[#0d73fc]/[0.07] blur-[100px]" />
 
-      <div className="pointer-events-none absolute -right-40 bottom-20 h-72 w-72 rounded-full bg-[#fcca03]/[0.05] blur-[100px]" />
+      <div className="pointer-events-none absolute -right-40 bottom-20 h-72 w-72 rounded-full bg-[#0d73fc]/[0.05] blur-[100px]" />
 
       <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
 
@@ -150,12 +150,12 @@ export default function ProjectDetailSec() {
               variants={fadeUp}
             >
               <div className="flex flex-wrap items-center gap-3">
-                <span className="bg-[#fcca03]/15 px-3 py-2 text-[10px] font-bold uppercase tracking-[2px] text-[#927000]">
+                <span className="bg-[#0d73fc]/15 px-3 py-2 text-[13px] font-bold uppercase tracking-[2px] text-[#927000]">
                   {currentProject.category}
                 </span>
               </div>
 
-              <h1 className="mt-5 text-[28px] font-extrabold uppercase leading-[1.2] tracking-[-0.8px] text-[#303030] sm:text-[36px] lg:text-[42px]">
+              <h1 className="mt-5 text-[28px] font-bold uppercase leading-[1.2] tracking-[-0.8px] text-[#303030] sm:text-[36px] lg:text-[42px]">
                 {currentProject.title}
               </h1>
 
@@ -163,7 +163,7 @@ export default function ProjectDetailSec() {
                 {details.subtitle}
               </h2>
 
-              <span className="mt-5 block h-[3px] w-14 bg-[#fcca03]" />
+              <span className="mt-5 block h-[3px] w-14 bg-[#0d73fc]" />
             </motion.div>
 
             {/* MAIN PROJECT IMAGE */}
@@ -193,24 +193,24 @@ export default function ProjectDetailSec() {
               {/* IMAGE LABEL */}
 
               <div className="absolute bottom-5 left-5 right-5 sm:bottom-8 sm:left-8">
-                <span className="text-[10px] font-bold uppercase tracking-[3px] text-[#fcca03]">
+                <span className="text-[13px] font-bold uppercase tracking-[3px] text-[#0d73fc]">
                   {content.featured}
                 </span>
 
-                <h3 className="mt-2 text-xl font-extrabold uppercase text-white sm:text-2xl">
+                <h3 className="mt-2 text-xl font-bold uppercase text-white sm:text-2xl">
                   {currentProject.title}
                 </h3>
 
-                <p className="mt-2 text-[11px] font-medium text-white/70 sm:text-xs">
+                <p className="mt-2 text-[13px] font-medium text-white/70 sm:text-xs">
                   {content.tagline}
                 </p>
               </div>
 
               {/* CORNER DECORATION */}
 
-              <span className="absolute right-0 top-0 h-12 w-12 border-r-[3px] border-t-[3px] border-[#fcca03]" />
+              <span className="absolute right-0 top-0 h-12 w-12 border-r-[3px] border-t-[3px] border-[#0d73fc]" />
 
-              <span className="absolute bottom-0 left-0 h-12 w-12 border-b-[3px] border-l-[3px] border-[#fcca03]" />
+              <span className="absolute bottom-0 left-0 h-12 w-12 border-b-[3px] border-l-[3px] border-[#0d73fc]" />
 
             </motion.div>
 
@@ -224,22 +224,22 @@ export default function ProjectDetailSec() {
               className="mt-10"
             >
               <div className="flex items-center gap-3">
-                <span className="h-7 w-[3px] bg-[#fcca03]" />
+                <span className="h-7 w-[3px] bg-[#0d73fc]" />
 
-                <h3 className="text-[21px] font-extrabold uppercase text-[#303030] sm:text-[24px]">
+                <h3 className="text-[21px] font-bold uppercase text-[#303030] sm:text-[24px]">
                   {content.overview}
                 </h3>
               </div>
 
-              <p className="mt-5 text-[13px] leading-[2] text-[#858585] sm:text-[14px]">
+              <p className="mt-5 text-[13px] leading-[2] text-[#858585] sm:text-[17px]">
                 {currentProject.description}
               </p>
 
-              <p className="mt-4 text-[13px] leading-[2] text-[#858585] sm:text-[14px]">
+              <p className="mt-4 text-[13px] leading-[2] text-[#858585] sm:text-[17px]">
                 {details.overview}
               </p>
 
-              <p className="mt-4 text-[13px] leading-[2] text-[#858585] sm:text-[14px]">
+              <p className="mt-4 text-[13px] leading-[2] text-[#858585] sm:text-[17px]">
                 {details.details}
               </p>
             </motion.div>
@@ -255,13 +255,13 @@ export default function ProjectDetailSec() {
             >
               {/* CARD 1 */}
 
-              <div className="group flex items-center gap-4 border border-[#eeeeee] bg-white p-5 transition-all duration-500 hover:-translate-y-1 hover:border-[#fcca03] hover:shadow-[0_12px_30px_rgba(0,0,0,0.07)]">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center bg-[#fcca03]/15 text-[#303030] transition-colors duration-300 group-hover:bg-[#fcca03]">
+              <div className="group flex items-center gap-4 border border-[#eeeeee] bg-white p-5 transition-all duration-500 hover:-translate-y-1 hover:border-[#0d73fc] hover:shadow-[0_12px_30px_rgba(0,0,0,0.07)]">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center bg-[#0d73fc]/15 text-[#303030] transition-colors duration-300 group-hover:bg-[#0d73fc]">
                   <Layers3 size={23} strokeWidth={1.6} />
                 </div>
 
                 <div className="min-w-0">
-                  <span className="text-[10px] font-bold uppercase tracking-[1px] text-[#999999]">
+                  <span className="text-[13px] font-bold uppercase tracking-[1px] text-[#999999]">
                     {content.category}
                   </span>
 
@@ -273,13 +273,13 @@ export default function ProjectDetailSec() {
 
               {/* CARD 2 */}
 
-              <div className="group flex items-center gap-4 border border-[#eeeeee] bg-white p-5 transition-all duration-500 hover:-translate-y-1 hover:border-[#fcca03] hover:shadow-[0_12px_30px_rgba(0,0,0,0.07)]">
-                <div className="flex h-12 w-12 shrink-0 items-center justify-center bg-[#fcca03]/15 text-[#303030] transition-colors duration-300 group-hover:bg-[#fcca03]">
+              <div className="group flex items-center gap-4 border border-[#eeeeee] bg-white p-5 transition-all duration-500 hover:-translate-y-1 hover:border-[#0d73fc] hover:shadow-[0_12px_30px_rgba(0,0,0,0.07)]">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center bg-[#0d73fc]/15 text-[#303030] transition-colors duration-300 group-hover:bg-[#0d73fc]">
                   <BriefcaseBusiness size={23} strokeWidth={1.6} />
                 </div>
 
                 <div className="min-w-0">
-                  <span className="text-[10px] font-bold uppercase tracking-[1px] text-[#999999]">
+                  <span className="text-[13px] font-bold uppercase tracking-[1px] text-[#999999]">
                     {content.scope}
                   </span>
 
@@ -301,18 +301,18 @@ export default function ProjectDetailSec() {
             >
               <div className="flex flex-wrap items-center justify-between gap-4">
                 <div>
-                  <span className="text-[10px] font-bold uppercase tracking-[2px] text-[#b38d00]">
+                  <span className="text-[13px] font-bold uppercase tracking-[2px] text-[#0d73fc]">
                     {content.highlightsEyebrow}
                   </span>
 
-                  <h3 className="mt-2 text-[20px] font-extrabold uppercase text-[#303030] sm:text-[23px]">
+                  <h3 className="mt-2 text-[20px] font-bold uppercase text-[#303030] sm:text-[23px]">
                     {content.highlightsTitle}
                   </h3>
 
-                  <span className="mt-3 block h-[2px] w-10 bg-[#fcca03]" />
+                  <span className="mt-3 block h-[2px] w-10 bg-[#0d73fc]" />
                 </div>
 
-                <div className="flex h-12 w-12 items-center justify-center border border-[#fcca03] bg-[#fcca03]/10 text-[#303030]">
+                <div className="flex h-12 w-12 items-center justify-center border border-[#0d73fc] bg-[#0d73fc]/10 text-[#303030]">
                   <TrendingUp size={24} />
                 </div>
               </div>
@@ -332,10 +332,10 @@ export default function ProjectDetailSec() {
                   >
                     <CheckCircle2
                       size={19}
-                      className="mt-0.5 shrink-0 text-[#c49a00] transition-transform duration-300 group-hover:scale-125"
+                      className="mt-0.5 shrink-0 text-[#0d73fc] transition-transform duration-300 group-hover:scale-125"
                     />
 
-                    <span className="text-[12px] leading-6 text-[#777777] transition-colors duration-300 group-hover:text-[#303030]">
+                    <span className="text-[15px] leading-6 text-[#777777] transition-colors duration-300 group-hover:text-[#303030]">
                       {item}
                     </span>
                   </motion.div>
@@ -356,26 +356,26 @@ export default function ProjectDetailSec() {
 
               <div className="pointer-events-none absolute -right-12 -top-16 h-48 w-48 rounded-full border-[25px] border-white/[0.04]" />
 
-              <div className="pointer-events-none absolute -bottom-20 right-32 h-40 w-40 rounded-full bg-[#fcca03]/10 blur-[60px]" />
+              <div className="pointer-events-none absolute -bottom-20 right-32 h-40 w-40 rounded-full bg-[#0d73fc]/10 blur-[60px]" />
 
               <div className="relative flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center">
                 <div>
-                  <span className="text-[10px] font-bold uppercase tracking-[2px] text-[#fcca03]">
+                  <span className="text-[13px] font-bold uppercase tracking-[2px] text-[#0d73fc]">
                     {content.ctaHeading}
                   </span>
 
-                  <h3 className="mt-3 text-[20px] font-extrabold uppercase leading-snug text-white sm:text-[23px]">
+                  <h3 className="mt-3 text-[20px] font-bold uppercase leading-snug text-white sm:text-[23px]">
                     {content.similarProject}
                   </h3>
 
-                  <p className="mt-3 max-w-[450px] text-[12px] leading-6 text-white/60">
+                  <p className="mt-3 max-w-[450px] text-[15px] leading-6 text-white/60">
                     {content.ctaDescription}
                   </p>
                 </div>
 
                 <Link
                   href={routes.contact}
-                  className="group inline-flex shrink-0 items-center gap-3 bg-[#fcca03] px-6 py-4 text-[11px] font-bold uppercase tracking-wide text-[#303030] transition-all duration-300 hover:bg-white"
+                  className="group inline-flex shrink-0 items-center gap-3 bg-[#0d73fc] px-6 py-4 text-[13px] font-bold uppercase tracking-wide text-[#303030] transition-all duration-300 hover:bg-white"
                 >
                   {content.startProject}
 
@@ -402,15 +402,15 @@ export default function ProjectDetailSec() {
               <div className="relative overflow-hidden bg-[#303030] px-6 py-7">
                 <span className="absolute -right-8 -top-10 h-28 w-28 rounded-full border-[15px] border-white/[0.04]" />
 
-                <span className="relative block text-[10px] font-bold uppercase tracking-[3px] text-[#fcca03]">
+                <span className="relative block text-[13px] font-bold uppercase tracking-[3px] text-[#0d73fc]">
                   {content.portfolio}
                 </span>
 
-                <h3 className="relative mt-2 text-[21px] font-extrabold uppercase text-white">
+                <h3 className="relative mt-2 text-[21px] font-bold uppercase text-white">
                   {content.exploreProjects}
                 </h3>
 
-                <span className="relative mt-3 block h-[2px] w-10 bg-[#fcca03]" />
+                <span className="relative mt-3 block h-[2px] w-10 bg-[#0d73fc]" />
 
               </div>
 
@@ -427,14 +427,14 @@ export default function ProjectDetailSec() {
                       aria-current={isActive ? "page" : undefined}
                       className={`group relative flex gap-4 overflow-hidden p-4 transition-all duration-300 sm:p-5 ${
                         isActive
-                          ? "bg-[#fcca03]/10"
+                          ? "bg-[#0d73fc]/10"
                           : "hover:bg-[#fafafa]"
                       }`}
                     >
                       {/* ACTIVE INDICATOR */}
 
                       <span
-                        className={`absolute bottom-0 left-0 top-0 w-[3px] bg-[#fcca03] transition-transform duration-300 ${
+                        className={`absolute bottom-0 left-0 top-0 w-[3px] bg-[#0d73fc] transition-transform duration-300 ${
                           isActive
                             ? "scale-y-100"
                             : "scale-y-0 group-hover:scale-y-100"
@@ -458,12 +458,12 @@ export default function ProjectDetailSec() {
                       {/* PROJECT CONTENT */}
 
                       <div className="flex min-w-0 flex-1 flex-col justify-center">
-                        <span className="text-[10px] font-bold tracking-[1px] text-[#b38d00]">
+                        <span className="text-[13px] font-bold tracking-[1px] text-[#0d73fc]">
                           {content.projectLabel} {project.id}
                         </span>
 
                         <h4
-                          className={`mt-1 text-[12px] font-extrabold uppercase leading-snug sm:text-[13px] ${
+                          className={`mt-1 text-[15px] font-bold uppercase leading-snug sm:text-[15px] ${
                             isActive
                               ? "text-[#a27e00]"
                               : "text-[#303030]"
@@ -472,7 +472,7 @@ export default function ProjectDetailSec() {
                           {project.title}
                         </h4>
 
-                        <p className="mt-2 line-clamp-2 text-[10px] leading-[1.7] text-[#999999]">
+                        <p className="mt-2 line-clamp-2 text-[13px] leading-[1.7] text-[#999999]">
                           {project.category}
                         </p>
                       </div>
@@ -483,8 +483,8 @@ export default function ProjectDetailSec() {
                         size={17}
                         className={`mt-auto shrink-0 transition-all duration-300 ${
                           isActive
-                            ? "translate-x-1 text-[#c49a00]"
-                            : "text-[#aaaaaa] group-hover:translate-x-1 group-hover:text-[#c49a00]"
+                            ? "translate-x-1 text-[#0d73fc]"
+                            : "text-[#aaaaaa] group-hover:translate-x-1 group-hover:text-[#0d73fc]"
                         }`}
                       />
                     </Link>
@@ -496,18 +496,18 @@ export default function ProjectDetailSec() {
 
               <div className="border-t border-[#eeeeee] bg-[#fafafa] p-5">
                 <div className="flex items-center gap-3">
-                  <div className="flex h-10 w-10 shrink-0 items-center justify-center bg-[#fcca03] text-[#303030]">
+                  <div className="flex h-10 w-10 shrink-0 items-center justify-center bg-[#0d73fc] text-[#303030]">
                     <Phone size={19} />
                   </div>
 
                   <div>
-                    <span className="block text-[10px] font-semibold uppercase tracking-[1px] text-[#999999]">
+                    <span className="block text-[13px] font-semibold uppercase tracking-[1px] text-[#999999]">
                       {content.assistance}
                     </span>
 
                     <Link
                       href={routes.contact}
-                      className="mt-1 block text-[12px] font-bold text-[#303030] transition-colors hover:text-[#b38d00]"
+                      className="mt-1 block text-[15px] font-bold text-[#303030] transition-colors hover:text-[#0d73fc]"
                     >
                       {content.experts}
                     </Link>
@@ -516,7 +516,7 @@ export default function ProjectDetailSec() {
 
                 <Link
                   href={routes.contact}
-                  className="group mt-5 flex w-full items-center justify-center gap-2 bg-[#303030] px-4 py-3 text-[11px] font-bold uppercase tracking-[1px] text-white transition-colors duration-300 hover:bg-[#fcca03] hover:text-[#303030]"
+                  className="group mt-5 flex w-full items-center justify-center gap-2 bg-[#303030] px-4 py-3 text-[13px] font-bold uppercase tracking-[1px] text-white transition-colors duration-300 hover:bg-[#0d73fc] hover:text-[#303030]"
                 >
                   {content.contact}
 

@@ -37,13 +37,13 @@ export default function OurClientSec() {
   return (
     <section
       id="clients"
-      className="relative w-full overflow-hidden border-t-2 border-[#fcca03] bg-white py-8 sm:py-10 lg:py-12"
+      className="relative w-full overflow-hidden border-t-2 border-[#0d73fc] bg-white py-8 sm:py-12 lg:py-16"
     >
       {/* BACKGROUND DECORATIONS */}
 
-      <div className="pointer-events-none absolute -left-32 top-10 h-64 w-64 rounded-full bg-[#fcca03]/[0.06] blur-[100px]" />
+      <div className="pointer-events-none absolute -left-32 top-10 h-64 w-64 rounded-full bg-[#0d73fc]/[0.06] blur-[100px]" />
 
-      <div className="pointer-events-none absolute -right-32 bottom-0 h-64 w-64 rounded-full bg-[#fcca03]/[0.06] blur-[100px]" />
+      <div className="pointer-events-none absolute -right-32 bottom-0 h-64 w-64 rounded-full bg-[#0d73fc]/[0.06] blur-[100px]" />
 
       <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
 
@@ -70,14 +70,14 @@ export default function OurClientSec() {
                       transition: { duration: 0.3 },
                     }
               }
-              className="group relative flex h-[115px] items-center justify-center overflow-hidden border border-[#eeeeee] bg-white px-5 py-6 shadow-[0_4px_20px_rgba(0,0,0,0.025)] transition-all duration-500 hover:border-[#fcca03] hover:shadow-[0_12px_30px_rgba(0,0,0,0.08)] sm:h-[130px] lg:h-[140px]"
+              className="group relative flex h-[115px] items-center justify-center overflow-hidden border border-[#eeeeee] bg-white px-5 py-6 shadow-[0_4px_20px_rgba(0,0,0,0.025)] transition-all duration-500 hover:border-[#0d73fc] hover:shadow-[0_12px_30px_rgba(0,0,0,0.08)] sm:h-[130px] lg:h-[140px]"
             >
 
               {/* CORNER DECORATIONS */}
 
-              <span className="absolute left-0 top-0 h-0 w-0 border-l border-t border-[#fcca03] transition-all duration-500 group-hover:h-6 group-hover:w-6" />
+              <span className="absolute left-0 top-0 h-0 w-0 border-l border-t border-[#0d73fc] transition-all duration-500 group-hover:h-6 group-hover:w-6" />
 
-              <span className="absolute bottom-0 right-0 h-0 w-0 border-b border-r border-[#fcca03] transition-all duration-500 group-hover:h-6 group-hover:w-6" />
+              <span className="absolute bottom-0 right-0 h-0 w-0 border-b border-r border-[#0d73fc] transition-all duration-500 group-hover:h-6 group-hover:w-6" />
 
               {/* CLIENT LOGO */}
 
@@ -99,7 +99,7 @@ export default function OurClientSec() {
 
               {/* BOTTOM ACCENT */}
 
-              <span className="absolute bottom-0 left-1/2 h-[2px] w-0 -translate-x-1/2 bg-[#fcca03] transition-all duration-500 group-hover:w-1/2" />
+              <span className="absolute bottom-0 left-1/2 h-[2px] w-0 -translate-x-1/2 bg-[#0d73fc] transition-all duration-500 group-hover:w-1/2" />
 
             </motion.div>
           ))}

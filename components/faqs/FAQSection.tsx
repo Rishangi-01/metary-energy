@@ -17,7 +17,7 @@ export default function FAQSection() {
   return (
     <section
       id="faq"
-      className="relative overflow-hidden bg-white py-8 sm:py-10 lg:py-12 w-full"
+      className="relative overflow-hidden bg-white py-8 sm:py-12 lg:py-16 w-full"
     >
       <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
 
@@ -59,11 +59,11 @@ export default function FAQSection() {
                     aria-controls={`faq-answer-${faq.id}`}
                     className={`flex min-h-[54px] w-full items-center justify-between gap-4 px-5 py-4 text-left transition-colors duration-300 sm:px-7 ${
                       isOpen
-                        ? "bg-[#fcca03] text-[#303030]"
+                        ? "bg-[#0d73fc] text-[#303030]"
                         : "bg-white text-[#303030] hover:bg-[#fffdf5]"
                     }`}
                   >
-                    <span className="text-[12px] font-bold leading-[20px] sm:text-[14px] sm:leading-[22px]">
+                    <span className="text-[15px] font-bold leading-[20px] sm:text-[17px] sm:leading-[22px]">
                       {faq.question}
                     </span>
 
@@ -103,7 +103,7 @@ export default function FAQSection() {
                         className="overflow-hidden"
                       >
                         <div className="px-5 py-5 sm:px-7 sm:py-6">
-                          <p className="text-[12px] leading-[24px] text-[#999999] sm:text-[13px] sm:leading-[25px]">
+                          <p className="text-[15px] leading-[24px] text-[#999999] sm:text-[15px] sm:leading-[25px]">
                             {faq.answer}
                           </p>
                         </div>
@@ -144,14 +144,14 @@ export default function FAQSection() {
             <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent opacity-70 transition-opacity duration-500 group-hover:opacity-40" />
 
             {/* YELLOW CORNER DECORATIONS */}
-            <span className="absolute left-5 top-5 h-12 w-12 border-l-2 border-t-2 border-[#fcca03] transition-all duration-500 group-hover:left-7 group-hover:top-7 sm:left-7 sm:top-7" />
+            <span className="absolute left-5 top-5 h-12 w-12 border-l-2 border-t-2 border-[#0d73fc] transition-all duration-500 group-hover:left-7 group-hover:top-7 sm:left-7 sm:top-7" />
 
-            <span className="absolute bottom-5 right-5 h-12 w-12 border-b-2 border-r-2 border-[#fcca03] transition-all duration-500 group-hover:bottom-7 group-hover:right-7 sm:bottom-7 sm:right-7" />
+            <span className="absolute bottom-5 right-5 h-12 w-12 border-b-2 border-r-2 border-[#0d73fc] transition-all duration-500 group-hover:bottom-7 group-hover:right-7 sm:bottom-7 sm:right-7" />
 
             {/* BOTTOM IMAGE LABEL */}
             {/* BOTTOM IMAGE LABEL */}
             <div className="absolute bottom-0 left-0 right-0 p-6 transition-all duration-500 group-hover:translate-y-0 group-hover:opacity-100 sm:p-8">
-              <p className="text-[10px] font-semibold uppercase tracking-[2px] text-[#fcca03]">
+              <p className="text-[13px] font-semibold uppercase tracking-[2px] text-[#0d73fc]">
                 {content.imageEyebrow}
               </p>
               <h3 className="mt-2 text-xl font-bold uppercase text-white sm:text-2xl">

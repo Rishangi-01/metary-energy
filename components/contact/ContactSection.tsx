@@ -5,7 +5,7 @@ import { motion, type Variants } from "framer-motion";
 import { MapPin, Mail, PhoneCall, Send, Check } from "lucide-react";
 
 /* ------------------------------------------------------------------ */
-/*  Theme: #fcca03 (accent) · #303030 (text) · #000000 · #ffffff       */
+/*  Theme: #0d73fc (accent) · #303030 (text) · #000000 · #ffffff       */
 /* ------------------------------------------------------------------ */
 
 /* Fonts (add once in app/layout.tsx):
@@ -73,7 +73,7 @@ function NetworkBackground() {
 
 /* Input styles: 36px high, 1px light border, italic light placeholder */
 const fieldBase =
-  "peer w-full border border-[#dcdcdc] bg-white/80 px-[17px] font-[family-name:var(--font-open-sans)] text-[13px] font-light italic text-[#303030] outline-none backdrop-blur-sm transition-all duration-300 placeholder:text-[#9a9a9a] hover:border-[#bdbdbd] focus:border-[#fcca03] focus:bg-white focus:shadow-[0_6px_20px_-8px_rgba(252,202,3,0.55)]";
+  "peer w-full border border-[#dcdcdc] bg-white/80 px-[17px] font-[family-name:var(--font-open-sans)] text-[13px] font-light italic text-[#303030] outline-none backdrop-blur-sm transition-all duration-300 placeholder:text-[#9a9a9a] hover:border-[#bdbdbd] focus:border-[#0d73fc] focus:bg-white focus:shadow-[0_6px_20px_-8px_rgba(252,202,3,0.55)]";
 
 function Field({
   children,
@@ -86,7 +86,7 @@ function Field({
     <motion.div variants={fadeUp} className={`relative ${className}`}>
       {children}
       {/* animated accent underline */}
-      <span className="pointer-events-none absolute bottom-0 left-0 h-[2px] w-full origin-left scale-x-0 bg-[#fcca03] transition-transform duration-500 peer-focus:scale-x-100" />
+      <span className="pointer-events-none absolute bottom-0 left-0 h-[2px] w-full origin-left scale-x-0 bg-[#0d73fc] transition-transform duration-500 peer-focus:scale-x-100" />
     </motion.div>
   );
 }
@@ -118,10 +118,10 @@ export default function ContactSection() {
   };
 
   return (
-    <section className="relative isolate overflow-hidden bg-white py-8 sm:py-10 lg:py-12 w-full">
+    <section className="relative isolate overflow-hidden bg-white py-8 sm:py-12 lg:py-16 w-full">
       <NetworkBackground />
       {/* soft yellow glow */}
-      <div className="pointer-events-none absolute -left-24 top-1/3 -z-10 h-72 w-72 rounded-full bg-[#fcca03]/10 blur-3xl" />
+      <div className="pointer-events-none absolute -left-24 top-1/3 -z-10 h-72 w-72 rounded-full bg-[#0d73fc]/10 blur-3xl" />
 
       <div className="relative mx-auto grid w-full max-w-[1600px] grid-cols-1 gap-16 lg:grid-cols-[1fr_1fr] lg:gap-0 px-5 sm:px-8 lg:px-12">
         {/* ============================ FORM ============================ */}
@@ -145,7 +145,7 @@ export default function ContactSection() {
                   whileInView={{ scaleX: 1 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.8, delay: 0.5 }}
-                  className="absolute -bottom-1 left-0 h-[3px] w-full origin-left bg-[#fcca03]"
+                  className="absolute -bottom-1 left-0 h-[3px] w-full origin-left bg-[#0d73fc]"
                 />
               </span>
             </h2>
@@ -203,13 +203,13 @@ export default function ContactSection() {
                   disabled={status !== "idle"}
                   whileHover={{ y: -3 }}
                   whileTap={{ scale: 0.96 }}
-                  className="group relative inline-flex h-[41px] min-w-[155px] items-center justify-center gap-2 overflow-hidden bg-[#fcca03] px-6 font-[family-name:var(--font-raleway)] text-[14px] font-bold text-[#000] shadow-[0_10px_25px_-10px_rgba(252,202,3,0.9)] transition-shadow duration-300 hover:shadow-[0_16px_30px_-10px_rgba(252,202,3,1)] disabled:cursor-not-allowed disabled:opacity-90"
+                  className="group relative inline-flex h-[41px] min-w-[155px] items-center justify-center gap-2 overflow-hidden bg-[#0d73fc] px-6 font-[family-name:var(--font-raleway)] text-[14px] font-bold text-[#fff] transition-shadow duration-300 disabled:cursor-not-allowed disabled:opacity-90"
                 >
                   {/* dark fill sweep */}
                   <span className="absolute inset-0 -translate-x-full bg-[#303030] transition-transform duration-500 ease-out group-hover:translate-x-0" />
                   {/* shine */}
                   <span className="absolute -left-10 top-0 h-full w-8 -skew-x-12 bg-white/40 opacity-0 transition-all duration-700 group-hover:left-[120%] group-hover:opacity-100" />
-                  <span className="relative z-10 flex items-center gap-2 transition-colors duration-300 group-hover:text-[#fcca03]">
+                  <span className="relative z-10 flex items-center gap-2 transition-colors duration-300 group-hover:text-[#fff]">
                     {status === "idle" && (
                       <>
                         {content.send}
@@ -255,7 +255,7 @@ export default function ContactSection() {
                   whileInView={{ scaleX: 1 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.8, delay: 0.6 }}
-                  className="absolute -bottom-1 left-0 h-[3px] w-full origin-left bg-[#fcca03]"
+                  className="absolute -bottom-1 left-0 h-[3px] w-full origin-left bg-[#0d73fc]"
                 />
               </span>
             </h2>
@@ -271,12 +271,12 @@ export default function ContactSection() {
               >
                 <motion.div
                   variants={{ hover: { y: -5, rotate: [0, -8, 8, 0], transition: { duration: 0.5 } } }}
-                  className="relative flex h-[44px] w-[44px] items-center justify-center rounded-full text-[#303030] transition-colors duration-300 group-hover:bg-[#fcca03]"
+                  className="relative flex h-[44px] w-[44px] items-center justify-center rounded-full text-[#303030] transition-colors duration-300 group-hover:bg-[#0d73fc]"
                 >
                   <Icon size={36} strokeWidth={1.4} className="transition-all duration-300 group-hover:scale-75" />
                 </motion.div>
 
-                <h3 className="mt-[8px] font-[family-name:var(--font-raleway)] text-[16px] font-bold uppercase text-[#303030]">
+                <h3 className="mt-[8px] font-[family-name:var(--font-raleway)] text-[17px] font-bold uppercase text-[#303030]">
                   {title}
                 </h3>
 
@@ -286,7 +286,7 @@ export default function ContactSection() {
                       <a
                         key={index}
                         href={href(l)}
-                        className="text-[13px] font-light leading-[22px] transition-colors duration-300 hover:text-[#fcca03]"
+                        className="text-[15px] font-light leading-[22px] transition-colors duration-300 hover:text-[#0d73fc]"
                       >
                         {l}
                       </a>

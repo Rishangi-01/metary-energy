@@ -76,14 +76,14 @@ export default function OurTeam() {
   return (
     <section
       id="team"
-      className="relative w-full overflow-hidden border-t-2 border-[#fcca03] bg-white py-8 sm:py-10 lg:py-12"
+      className="relative w-full overflow-hidden border-t-2 border-[#0d73fc] bg-white py-8 sm:py-12 lg:py-16"
     >
 
       {/* BACKGROUND DECORATIONS */}
 
-      <div className="pointer-events-none absolute -left-32 top-20 h-72 w-72 rounded-full bg-[#fcca03]/[0.06] blur-[100px]" />
+      <div className="pointer-events-none absolute -left-32 top-20 h-72 w-72 rounded-full bg-[#0d73fc]/[0.06] blur-[100px]" />
 
-      <div className="pointer-events-none absolute -right-32 bottom-0 h-72 w-72 rounded-full bg-[#fcca03]/[0.07] blur-[100px]" />
+      <div className="pointer-events-none absolute -right-32 bottom-0 h-72 w-72 rounded-full bg-[#0d73fc]/[0.07] blur-[100px]" />
 
       <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
 
@@ -97,9 +97,9 @@ export default function OurTeam() {
           className="grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 lg:gap-6"
         >
 
-          {currentMembers.map((member) => (
+          {currentMembers.map((member, index) => (
             <motion.article
-              key={member.id}
+              key={index}
               variants={cardVariants}
               whileHover={
                 shouldReduceMotion
@@ -138,8 +138,8 @@ export default function OurTeam() {
 
                 {/* MEMBER NUMBER */}
 
-                <span className="absolute left-4 top-4 z-10 bg-[#fcca03] px-3 py-1.5 text-[10px] font-bold tracking-[1px] text-[#303030]">
-                  {member.id}
+                <span className="absolute left-4 top-4 z-10 bg-[#0d73fc] px-3 py-1.5 text-[13px] font-bold tracking-[1px] text-[#fff]">
+                  {index + 1}
                 </span>
 
                 {/* SOCIAL ICONS */}
@@ -174,7 +174,7 @@ export default function OurTeam() {
 
                 {/* BOTTOM IMAGE ACCENT */}
 
-                <span className="absolute bottom-0 left-0 z-10 h-[3px] w-0 bg-[#fcca03] transition-all duration-700 group-hover:w-full" />
+                <span className="absolute bottom-0 left-0 z-10 h-[3px] w-0 bg-[#0d73fc] transition-all duration-700 group-hover:w-full" />
 
               </div>
 
@@ -185,13 +185,13 @@ export default function OurTeam() {
                 className="relative block px-5 pb-6 pt-6 text-center"
               >
 
-                <span className="absolute left-0 top-0 h-5 w-5 border-l border-t border-[#fcca03] transition-all duration-500 group-hover:h-8 group-hover:w-8" />
+                <span className="absolute left-0 top-0 h-5 w-5 border-l border-t border-[#0d73fc] transition-all duration-500 group-hover:h-8 group-hover:w-8" />
 
-                <span className="mb-2 block text-[10px] font-bold uppercase tracking-[2px] text-[#c49a00]">
+                <span className="mb-2 block text-[13px] font-bold uppercase tracking-[2px] text-[#0d73fc]">
                   {member.role}
                 </span>
 
-                <h3 className="text-[17px] font-extrabold uppercase tracking-[-0.3px] text-[#303030] transition-colors duration-300 group-hover:text-[#b38d00]">
+                <h3 className="text-[17px] font-bold uppercase tracking-[-0.3px] text-[#303030] transition-colors duration-300 group-hover:text-[#0d73fc]">
                   {member.name}
                 </h3>
 
@@ -213,7 +213,7 @@ export default function OurTeam() {
               onClick={() => handlePageChange(currentPage - 1)}
               disabled={currentPage === 1}
               aria-label="Previous page"
-              className="flex h-11 w-11 items-center justify-center border border-[#eeeeee] text-[#303030] transition-all duration-300 hover:border-[#fcca03] hover:bg-[#fcca03] disabled:cursor-not-allowed disabled:opacity-30"
+              className="flex h-11 w-11 items-center justify-center border border-[#eeeeee] text-[#303030] transition-all duration-300 hover:border-[#0d73fc] hover:bg-[#0d73fc] disabled:cursor-not-allowed disabled:opacity-30"
             >
               <ChevronLeft size={20} />
             </button>
@@ -233,8 +233,8 @@ export default function OurTeam() {
                 }
                 className={`flex h-11 min-w-11 items-center justify-center border px-3 text-sm font-bold transition-all duration-300 ${
                   currentPage === page
-                    ? "border-[#fcca03] bg-[#fcca03] text-[#303030]"
-                    : "border-[#eeeeee] bg-white text-[#303030] hover:border-[#fcca03] hover:bg-[#fcca03]"
+                    ? "border-[#0d73fc] bg-[#0d73fc] text-[#fff]"
+                    : "border-[#eeeeee] bg-white text-[#303030] hover:border-[#0d73fc] hover:bg-[#0d73fc]"
                 }`}
               >
                 {page}
@@ -247,7 +247,7 @@ export default function OurTeam() {
               onClick={() => handlePageChange(currentPage + 1)}
               disabled={currentPage === totalPages}
               aria-label="Next page"
-              className="flex h-11 w-11 items-center justify-center border border-[#eeeeee] text-[#303030] transition-all duration-300 hover:border-[#fcca03] hover:bg-[#fcca03] disabled:cursor-not-allowed disabled:opacity-30"
+              className="flex h-11 w-11 items-center justify-center border border-[#eeeeee] text-[#303030] transition-all duration-300 hover:border-[#0d73fc] hover:bg-[#0d73fc] disabled:cursor-not-allowed disabled:opacity-30"
             >
               <ChevronRight size={20} />
             </button>
@@ -293,7 +293,7 @@ function SocialButton({
         reducedMotion ? {} : { y: -5, scale: 1.12 }
       }
       whileTap={{ scale: 0.9 }}
-      className="flex h-10 w-10 items-center justify-center bg-[#fcca03] text-[#303030] transition-colors duration-300 hover:bg-white"
+      className="flex h-10 w-10 items-center justify-center bg-[#0d73fc] text-[#fff] transition-colors duration-300 hover:bg-white"
     >
       {children}
     </motion.a>

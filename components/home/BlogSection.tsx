@@ -1,14 +1,9 @@
-
 "use client";
 
 import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
-import {
-  motion,
-  AnimatePresence,
-  useReducedMotion,
-} from "framer-motion";
+import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 import {
   UserRound,
   MessageCircle,
@@ -29,10 +24,9 @@ export default function BlogSection() {
   return (
     <section
       id="blog"
-      className="relative overflow-hidden border-t-2 border-[#fcca03] bg-white py-8 sm:py-10 lg:py-12 w-full"
+      className="relative overflow-hidden bg-white py-8 sm:py-12 lg:py-16 w-full"
     >
       <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
-
         {/* SECTION HEADER */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -42,26 +36,23 @@ export default function BlogSection() {
           className="mb-10 flex flex-col items-center text-center sm:mb-12"
         >
           <div className="relative px-8 py-3">
-
             {/* TOP LEFT CORNER */}
-            <span className="absolute left-0 top-0 h-[26px] w-[26px] border-l border-t border-[#fcca03]" />
+            <span className="absolute left-0 top-0 h-[26px] w-[26px] border-l border-t border-[#0d73fc]" />
 
             {/* BOTTOM RIGHT CORNER */}
-            <span className="absolute bottom-0 right-0 h-[26px] w-[26px] border-b border-r border-[#fcca03]" />
+            <span className="absolute bottom-0 right-0 h-[26px] w-[26px] border-b border-r border-[#0d73fc]" />
 
-            <h2 className="text-[27px] font-extrabold uppercase tracking-tight text-[#303030] sm:text-[32px] md:text-[36px]">
+            <h2 className="text-[27px] font-bold uppercase tracking-tight text-[#303030] sm:text-[32px] md:text-[36px]">
               {siteData.blogs.homeHeading}
             </h2>
-          <p className="mt-7 max-w-[650px] text-[12px] italic leading-[24px] text-[#999999] sm:text-[13px] sm:leading-[25px]">
-            {siteData.blogs.homeDescription}
-          </p>
+            <p className="mt-7 max-w-[650px] text-[15px] italic leading-[24px] text-[#999999] sm:text-[15px] sm:leading-[25px]">
+              {siteData.blogs.homeDescription}
+            </p>
           </div>
-
         </motion.div>
 
         {/* BLOG CONTENT */}
         <div className="grid grid-cols-1 items-stretch gap-6 lg:grid-cols-2 lg:gap-7">
-
           {/* LEFT FEATURED IMAGE */}
           <motion.div
             initial={{
@@ -111,11 +102,11 @@ export default function BlogSection() {
             <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/10 to-black/15" />
 
             {/* DATE BADGE */}
-            <div className="absolute left-0 top-0 z-20 flex h-[58px] w-[58px] flex-col items-center justify-center bg-[#fcca03] text-[#303030] sm:h-[64px] sm:w-[64px]">
-              <span className="text-[24px] font-extrabold leading-none">
+            <div className="absolute left-0 top-0 z-20 flex h-[58px] w-[58px] flex-col items-center justify-center bg-[#0d73fc] text-[#fff] sm:h-[64px] sm:w-[64px]">
+              <span className="text-[24px] font-bold leading-none">
                 {selectedBlog.date}
               </span>
-              <span className="mt-0.5 text-[11px] font-bold">
+              <span className="mt-0.5 text-[13px] font-bold">
                 {selectedBlog.month}
               </span>
             </div>
@@ -130,12 +121,12 @@ export default function BlogSection() {
                 transition={{ duration: 0.4 }}
                 className="absolute bottom-0 left-0 right-0 z-10 p-5 sm:p-7"
               >
-                <span className="mb-2 inline-block text-[10px] font-bold uppercase tracking-[1.5px] text-[#fcca03]">
+                <span className="mb-2 inline-block text-[13px] font-bold uppercase tracking-[1.5px] text-[#fff]">
                   {selectedBlog.category}
                 </span>
 
                 <Link href={selectedBlog.href}>
-                  <h3 className="max-w-[550px] text-[16px] font-extrabold uppercase leading-snug text-white transition-colors hover:text-[#fcca03] sm:text-[19px]">
+                  <h3 className="max-w-[550px] text-[16px] font-bold uppercase leading-snug text-white transition-colors hover:text-[#0d73fc] sm:text-[19px]">
                     {selectedBlog.title}
                   </h3>
                 </Link>
@@ -183,29 +174,28 @@ export default function BlogSection() {
                   className={`group relative flex w-full cursor-pointer items-start gap-4 overflow-hidden border text-left transition-all duration-500 sm:gap-5 ${
                     isActive
                       ? "border-[#eeeeee] bg-white shadow-[0_5px_22px_rgba(0,0,0,0.07)]"
-                      : "border-transparent bg-[#f5f5f5] hover:border-[#fcca03]/50 hover:bg-white hover:shadow-md"
+                      : "border-transparent bg-[#f5f5f5] hover:border-[#0d73fc]/50 hover:bg-white hover:shadow-md"
                   }`}
                 >
                   {/* DATE BOX */}
-                  <div className="flex h-[55px] w-[55px] shrink-0 flex-col items-center justify-center bg-[#fcca03] text-[#303030] sm:h-[57px] sm:w-[57px]">
-                    <span className="text-[23px] font-extrabold leading-none">
+                  <div className="flex h-[55px] w-[55px] shrink-0 flex-col items-center justify-center bg-[#0d73fc] text-[#fff] sm:h-[57px] sm:w-[57px]">
+                    <span className="text-[23px] font-bold leading-none">
                       {blog.date}
                     </span>
-                    <span className="mt-0.5 text-[10px] font-bold">
+                    <span className="mt-0.5 text-[13px] font-bold">
                       {blog.month}
                     </span>
                   </div>
 
                   {/* CARD DETAILS */}
                   <div className="min-w-0 flex-1 py-3 pr-3 sm:py-3.5 sm:pr-4">
-
                     {/* TITLE AND META */}
                     <div className="flex flex-col justify-between gap-2 xl:flex-row xl:items-center">
                       <h3
-                        className={`line-clamp-1 text-[12px] font-bold uppercase leading-snug transition-colors duration-300 sm:text-[14px] ${
+                        className={`line-clamp-1 text-[15px] font-bold uppercase leading-snug transition-colors duration-300 sm:text-[17px] ${
                           isActive
                             ? "text-[#303030]"
-                            : "text-[#303030] group-hover:text-[#a47d00]"
+                            : "text-[#303030] group-hover:text-[#0d73fc]"
                         }`}
                       >
                         {blog.title}
@@ -236,18 +226,17 @@ export default function BlogSection() {
                           }}
                           className="overflow-hidden"
                         >
-                          <p className="line-clamp-3 text-[11px] leading-[21px] text-[#888888] sm:text-[12px] sm:leading-[22px]">
+                          <p className="line-clamp-3 text-[13px] leading-[21px] text-[#888888] sm:text-[15px] sm:leading-[22px]">
                             {blog.description}
                           </p>
                         </motion.div>
                       )}
                     </AnimatePresence>
-
                   </div>
 
                   {/* ACTIVE INDICATOR */}
                   <span
-                    className={`absolute bottom-0 left-0 h-[3px] bg-[#fcca03] transition-all duration-500 ${
+                    className={`absolute bottom-0 left-0 h-[3px] bg-[#0d73fc] transition-all duration-500 ${
                       isActive ? "w-full" : "w-0"
                     }`}
                   />
@@ -267,7 +256,7 @@ export default function BlogSection() {
         >
           <Link
             href={siteData.blogs.homeButtonHref}
-            className="group inline-flex items-center gap-3 bg-[#fcca03] px-7 py-3.5 text-[12px] font-bold uppercase tracking-wide text-[#303030] transition-all duration-300 hover:-translate-y-1 hover:bg-[#303030] hover:text-white hover:shadow-lg"
+            className="group inline-flex items-center gap-3 bg-[#0d73fc] px-7 py-3.5 text-[15px] font-bold uppercase tracking-wide text-[#fff] transition-all duration-300 hover:-translate-y-1 hover:bg-[#303030] hover:text-white hover:shadow-lg"
           >
             {siteData.blogs.homeButtonLabel}
 
@@ -277,7 +266,6 @@ export default function BlogSection() {
             />
           </Link>
         </motion.div>
-
       </div>
     </section>
   );

@@ -61,7 +61,7 @@ export default function TestimonialsBanner({
         whileInView={{ scaleX: 1 }}
         viewport={{ once: true }}
         transition={{ duration: 1, delay: 0.3 }}
-        className="absolute bottom-0 left-0 h-[3px] w-full origin-left bg-[#fcca03]"
+        className="absolute bottom-0 left-0 h-[3px] w-full origin-left bg-[#0d73fc]"
       />
 
       {/* CONTENT */}
@@ -86,7 +86,7 @@ export default function TestimonialsBanner({
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.3 }}
-            className="absolute left-0 top-0 h-[34px] w-[34px] border-l-2 border-t-2 border-[#fcca03]"
+            className="absolute left-0 top-0 h-[34px] w-[34px] border-l-2 border-t-2 border-[#0d73fc]"
           />
 
           {/* BOTTOM RIGHT CORNER */}
@@ -95,10 +95,10 @@ export default function TestimonialsBanner({
             whileInView={{ opacity: 1, scale: 1 }}
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: 0.4 }}
-            className="absolute bottom-0 right-0 h-[34px] w-[34px] border-b-2 border-r-2 border-[#fcca03]"
+            className="absolute bottom-0 right-0 h-[34px] w-[34px] border-b-2 border-r-2 border-[#0d73fc]"
           />
 
-          <h1 className="relative text-[25px] font-extrabold uppercase leading-tight tracking-[-0.5px] text-white sm:text-[28px] lg:text-[30px]">
+          <h1 className="relative text-[25px] font-bold uppercase leading-tight tracking-[-0.5px] text-white sm:text-[28px] lg:text-[30px]">
             {title}
           </h1>
 
@@ -115,7 +115,7 @@ export default function TestimonialsBanner({
           whileInView={{ opacity: 1, x: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8, ease: "easeOut", delay: 0.2 }}
-          className="flex flex-wrap items-center gap-2 text-[13px] sm:gap-3 sm:text-[14px]"
+          className="flex flex-wrap items-center gap-2 text-[13px] sm:gap-3 sm:text-[17px]"
         >
 
           {breadcrumbs.map((item, index) => {
@@ -130,7 +130,7 @@ export default function TestimonialsBanner({
                 {item.href && !isLast ? (
                   <Link
                     href={item.href}
-                    className="text-white/75 transition-colors duration-300 hover:text-[#fcca03]"
+                    className="text-white/75 transition-colors duration-300 hover:text-[#0d73fc]"
                   >
                     {item.label}
                   </Link>
@@ -151,7 +151,7 @@ export default function TestimonialsBanner({
                   <ChevronRight
                     size={14}
                     strokeWidth={1.8}
-                    className="text-[#fcca03]"
+                    className="text-[#0d73fc]"
                   />
                 )}
 

@@ -1,7 +1,7 @@
 
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { ArrowUpRight, ChevronUp } from "lucide-react";
 import { siteData } from "@/data";
@@ -38,35 +38,61 @@ export default function HeroSection() {
     },
   };
 
+  useEffect(() => {
+  const interval = setInterval(() => {
+    setActiveSlide((prev) => (prev + 1) % slides.length);
+  }, 5000);
+
+  return () => clearInterval(interval);
+}, []);
+
   return (
     <section
       id="home"
       className="relative isolate flex min-h-[650px] w-full items-center justify-center overflow-hidden bg-[#303030] text-white md:min-h-[700px] lg:min-h-[calc(100svh-88px)]"
     >
-      {/* BACKGROUND IMAGE */}
-      <motion.div
-        className="absolute inset-0 -z-20"
-        initial={shouldReduceMotion ? false : { scale: 1.12 }}
-        animate={{ scale: 1 }}
-        transition={{ duration: 1.8, ease: "easeOut" }}
-      >
-        <div
-          className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-          style={{
-            backgroundImage: `url('${slides[0].image}')`,
-          }}
-        />
-      </motion.div>
+      
+{/* ANIMATED BACKGROUND IMAGE SLIDER */}
+<AnimatePresence mode="sync">
+  <motion.div
+    key={activeSlide}
+    className="absolute inset-0 -z-20"
+    initial={{
+      opacity: 0,
+      scale: 1.08,
+    }}
+    animate={{
+      opacity: 1,
+      scale: 1,
+    }}
+    exit={{
+      opacity: 0,
+      scale: 1.03,
+    }}
+    transition={{
+      opacity: { duration: 0.8, ease: "easeInOut" },
+      scale: { duration: 1.5, ease: "easeOut" },
+    }}
+  >
+    <div
+      className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+      style={{
+        backgroundImage: `url('${currentSlide.image}')`,
+      }}
+    />
+  </motion.div>
+</AnimatePresence>
+
 
       {/* DARK OVERLAY */}
-      <div className="absolute inset-0 -z-10 bg-black/35" />
+      <div className="absolute inset-0 -z-10 bg-black/25" />
 
-      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black/40 via-black/20 to-black/45" />
+      {/* <div className="absolute inset-0 -z-10 bg-gradient-to-r from-black/40 via-black/20 to-black/45" />
 
-      <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/35 via-transparent to-black/15" />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-t from-black/35 via-transparent to-black/15" /> */}
 
       {/* SUBTLE AMBIENT LIGHT */}
-      <div className="pointer-events-none absolute left-1/2 top-1/2 -z-10 h-[450px] w-[450px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#fcca03]/[0.06] blur-[120px]" />
+      <div className="pointer-events-none absolute left-1/2 top-1/2 -z-10 h-[450px] w-[450px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#0d73fc]/[0.06] blur-[120px]" />
 
       {/* HERO CONTENT */}
       <div className="relative mx-auto flex w-full max-w-[1450px] items-center justify-center px-6 py-28 sm:px-10 lg:px-24">
@@ -125,21 +151,21 @@ export default function HeroSection() {
               {/* SUBTITLE */}
               <motion.div
                 variants={fadeUp}
-                className="mb-6 flex items-center gap-3"
+                className="mb-4 flex items-center gap-3"
               >
-                <span className="h-[2px] w-7 bg-[#fcca03]" />
+                <span className="h-[2px] w-7 bg-[#0d73fc]" />
 
-                <span className="text-xs font-medium tracking-[2px] text-white/90 sm:text-base sm:tracking-[3px]">
+                <span className="text-xs font-medium text-white/90 sm:text-base sm:tracking-[3px]">
                   {currentSlide.subtitle}
                 </span>
 
-                <span className="h-[2px] w-7 bg-[#fcca03]" />
+                <span className="h-[2px] w-7 bg-[#0d73fc]" />
               </motion.div>
 
               {/* MAIN HEADING */}
               <motion.h1
                 variants={fadeUp}
-                className="max-w-[1000px] text-[36px] font-extrabold uppercase leading-[1.12] tracking-tight text-white sm:text-5xl md:text-6xl lg:text-[50px] xl:text-[55px]"
+                className="max-w-[1000px] text-[36px] font-bold text-white sm:text-5xl md:text-6xl lg:text-[50px] xl:text-[55px]"
               >
                 {currentSlide.title.split(" ").map((word, index) => (
                   <span
@@ -154,7 +180,7 @@ export default function HeroSection() {
               {/* DESCRIPTION */}
               <motion.p
                 variants={fadeUp}
-                className="mt-6 max-w-[760px] text-sm font-normal leading-7 text-white/85 sm:mt-7 sm:text-base sm:leading-[30px] md:text-[17px]"
+                className="mt-4 max-w-[760px] text-sm font-normal leading-7 text-white/85 sm:mt-4 sm:text-base sm:leading-[30px] md:text-[17px]"
               >
                 {currentSlide.description}
               </motion.p>
@@ -163,7 +189,7 @@ export default function HeroSection() {
               <motion.a
                 variants={fadeUp}
                 href={currentSlide.target}
-                className="group relative mt-9 inline-flex min-h-[48px] items-center justify-center gap-3 overflow-hidden bg-[#fcca03] px-8 py-3.5 text-sm font-bold text-[#303030] shadow-lg shadow-black/10 transition-all duration-300 hover:-translate-y-1 hover:bg-white hover:shadow-xl sm:mt-12 sm:min-h-[52px] sm:px-9"
+                className="group relative mt-6 inline-flex min-h-[48px] items-center justify-center gap-3 overflow-hidden bg-[#fff] px-8 py-3.5 text-sm font-bold text-[#303030] shadow-lg shadow-black/10 transition-all duration-300 hover:bg-[#0d73fc] hover:shadow-xl sm:mt-6 sm:min-h-[52px] sm:px-9"
               >
                 <span className="relative z-10">
                   {currentSlide.button}
@@ -203,7 +229,7 @@ export default function HeroSection() {
                     ? "#ffffff"
                     : "rgba(255,255,255,0.8)",
               }}
-              className="block h-[10px] w-[10px] rounded-full border transition-colors duration-300 group-hover:border-[#fcca03]"
+              className="block h-[10px] w-[10px] rounded-full border transition-colors duration-300 group-hover:border-[#0d73fc]"
             />
           </button>
         ))}

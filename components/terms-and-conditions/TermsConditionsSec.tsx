@@ -39,13 +39,13 @@ export default function TermsConditionsSec() {
   return (
     <section
       id="terms-conditions"
-      className="relative w-full overflow-hidden border-t-2 border-[#fcca03] bg-white py-8 sm:py-10 lg:py-12"
+      className="relative w-full overflow-hidden border-t-2 border-[#0d73fc] bg-white py-8 sm:py-12 lg:py-16"
     >
       {/* BACKGROUND DECORATIONS */}
 
-      <div className="pointer-events-none absolute -left-32 top-20 h-72 w-72 rounded-full bg-[#fcca03]/[0.05] blur-[100px]" />
+      <div className="pointer-events-none absolute -left-32 top-20 h-72 w-72 rounded-full bg-[#0d73fc]/[0.05] blur-[100px]" />
 
-      <div className="pointer-events-none absolute -right-32 bottom-0 h-72 w-72 rounded-full bg-[#fcca03]/[0.06] blur-[100px]" />
+      <div className="pointer-events-none absolute -right-32 bottom-0 h-72 w-72 rounded-full bg-[#0d73fc]/[0.06] blur-[100px]" />
 
       <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
 
@@ -65,29 +65,29 @@ export default function TermsConditionsSec() {
 
           <div className="mb-5 flex items-center gap-3">
 
-            <div className="flex h-11 w-11 items-center justify-center bg-[#fcca03] text-[#303030]">
+            <div className="flex h-11 w-11 items-center justify-center bg-[#0d73fc] text-[#303030]">
               <FileCheck size={24} strokeWidth={1.6} />
             </div>
 
-            <span className="text-[11px] font-bold uppercase tracking-[2.5px] text-[#a98400]">
+            <span className="text-[13px] font-bold uppercase tracking-[2.5px] text-[#0d73fc]">
               {termsContent.header.eyebrow}
             </span>
 
           </div>
 
-          <h1 className="text-[30px] font-extrabold uppercase leading-tight tracking-[-1px] text-[#303030] sm:text-[38px] lg:text-[44px]">
+          <h1 className="text-[30px] font-bold uppercase leading-tight tracking-[-1px] text-[#303030] sm:text-[38px] lg:text-[44px]">
             {termsContent.header.title}
           </h1>
 
-          <span className="mt-4 block h-[3px] w-16 bg-[#fcca03]" />
+          <span className="mt-4 block h-[3px] w-16 bg-[#0d73fc]" />
 
-          <p className="mt-6 max-w-[850px] text-[13px] leading-[1.9] text-[#777777] sm:text-[14px]">
+          <p className="mt-6 max-w-[850px] text-[13px] leading-[1.9] text-[#777777] sm:text-[17px]">
             {termsContent.header.description}
           </p>
 
-          <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-[11px] font-medium text-[#999999]">
+          <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2 text-[13px] font-medium text-[#999999]">
             <span>{projectContentData.uiCopy.legal.lastUpdatedPrefix} {termsContent.header.lastUpdated}</span>
-            <span className="h-1 w-1 rounded-full bg-[#fcca03]" />
+            <span className="h-1 w-1 rounded-full bg-[#0d73fc]" />
             <span>{termsContent.header.category}</span>
           </div>
 
@@ -107,14 +107,14 @@ export default function TermsConditionsSec() {
             <motion.article
               key={index}
               variants={sectionVariants}
-              className="group relative border-b border-[#eeeeee] py-8 pl-0 transition-all duration-300 hover:border-[#fcca03] sm:py-9 sm:pl-3"
+              className="group relative border-b border-[#eeeeee] py-8 pl-0 transition-all duration-300 hover:border-[#0d73fc] sm:py-9 sm:pl-3"
             >
 
               {/* SECTION NUMBER */}
 
               <div className="flex items-start gap-4 sm:gap-6">
 
-                <span className="hidden pt-1 text-[13px] font-extrabold tracking-wide text-[#d6ae22] sm:block">
+                <span className="hidden pt-1 text-[13px] font-bold tracking-wide text-[#0d73fc] sm:block">
                   {section.id}
                 </span>
 
@@ -124,11 +124,11 @@ export default function TermsConditionsSec() {
 
                   <div className="flex items-center justify-between gap-3">
 
-                    <h2 className="text-[16px] font-extrabold uppercase tracking-[-0.2px] text-[#303030] transition-colors duration-300 group-hover:text-[#b38d00] sm:text-[18px]">
+                    <h2 className="text-[16px] font-bold uppercase tracking-[-0.2px] text-[#303030] transition-colors duration-300 group-hover:text-[#0d73fc] sm:text-[18px]">
                       {section.title}
                     </h2>
 
-                    <span className="shrink-0 text-[11px] font-bold text-[#cccccc] transition-colors duration-300 group-hover:text-[#fcca03] sm:hidden">
+                    <span className="shrink-0 text-[13px] font-bold text-[#cccccc] transition-colors duration-300 group-hover:text-[#0d73fc] sm:hidden">
                       {section.id}
                     </span>
 
@@ -136,7 +136,7 @@ export default function TermsConditionsSec() {
 
                   {/* YELLOW UNDERLINE */}
 
-                  <span className="mt-3 block h-[2px] w-8 bg-[#fcca03] transition-all duration-500 group-hover:w-16" />
+                  <span className="mt-3 block h-[2px] w-8 bg-[#0d73fc] transition-all duration-500 group-hover:w-16" />
 
                   {/* DESCRIPTION */}
 
@@ -145,7 +145,7 @@ export default function TermsConditionsSec() {
                     {section.description.map((paragraph, index) => (
                       <p
                         key={index}
-                        className="max-w-[950px] text-[12px] leading-[2] text-[#777777] transition-colors duration-300 group-hover:text-[#555555] sm:text-[13px] lg:text-[14px]"
+                        className="max-w-[950px] text-[15px] leading-[2] text-[#777777] transition-colors duration-300 group-hover:text-[#555555] sm:text-[15px] lg:text-[14px]"
                       >
                         {paragraph}
                       </p>
@@ -159,7 +159,7 @@ export default function TermsConditionsSec() {
 
               {/* LEFT ACCENT */}
 
-              <span className="absolute bottom-0 left-0 h-0 w-[2px] bg-[#fcca03] transition-all duration-500 group-hover:h-full" />
+              <span className="absolute bottom-0 left-0 h-0 w-[2px] bg-[#0d73fc] transition-all duration-500 group-hover:h-full" />
 
             </motion.article>
           ))}
@@ -177,20 +177,20 @@ export default function TermsConditionsSec() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="mt-12 border-l-[3px] border-[#fcca03] bg-[#fafafa] px-5 py-6 sm:px-7"
+          className="mt-12 border-l-[3px] border-[#0d73fc] bg-[#fafafa] px-5 py-6 sm:px-7"
         >
 
           <h3 className="text-[14px] font-bold uppercase tracking-wide text-[#303030]">
             {termsContent.bottomNote.title}
           </h3>
 
-          <p className="mt-3 text-[12px] leading-7 text-[#888888] sm:text-[13px]">
+          <p className="mt-3 text-[15px] leading-7 text-[#888888] sm:text-[15px]">
             {termsContent.bottomNote.description}
           </p>
 
           <a
             href={termsContent.bottomNote.href}
-            className="group mt-5 inline-flex items-center gap-2 text-[12px] font-bold uppercase tracking-wide text-[#303030] transition-colors duration-300 hover:text-[#b38d00]"
+            className="group mt-5 inline-flex items-center gap-2 text-[15px] font-bold uppercase tracking-wide text-[#303030] transition-colors duration-300 hover:text-[#0d73fc]"
           >
             {termsContent.bottomNote.linkLabel}
 

@@ -1387,7 +1387,7 @@
                   "title": "COMMERCIAL SOLAR",
                   "category": "Commercial Solutions",
                   "description": "Helping businesses reduce energy costs with high-performance solar installations and smart energy management.",
-                  "image": "/images/blog-3.webp",
+                  "image": "/images/about-us.webp",
                   "href": "/projects/project-details",
                   "homeHref": "/projects/commercial-solar"
                 },
@@ -1527,8 +1527,8 @@
             "scrollToTopLabel": "Scroll to top",
             "slides": [
               {
-                "eyebrow": "ENERGY AS CLEAN AS THE WIND",
-                "title": ["CLEAN, SAFE,", "RENEWABLE."],
+                "eyebrow": "Energy As Clean As The Wind",
+                "title": ["Clean, Safe,", "Renewable."],
                 "text": "Powering a sustainable tomorrow with innovative renewable energy solutions. Together, let's create a cleaner, greener and brighter future.",
                 "button": "Discover Now",
                 "target": "/about",
@@ -1536,17 +1536,17 @@
                 "imageAlt": "Renewable energy facility"
               },
               {
-                "eyebrow": "POWERING A BETTER TOMORROW",
-                "title": ["ENERGY FOR", "THE FUTURE."],
+                "eyebrow": "Powering A Better Tomorrow",
+                "title": ["Energy For", "The Future."],
                 "text": "Driving progress through advanced energy technologies and responsible solutions for a sustainable world.",
                 "button": "Explore More",
                 "target": "/services",
-                "image": "/images/hero.webp",
+                "image": "/images/about-us.webp",
                 "imageAlt": "Clean energy technology"
               },
               {
-                "eyebrow": "INNOVATION MEETS SUSTAINABILITY",
-                "title": ["BUILD A", "GREENER WORLD."],
+                "eyebrow": "Innovation Meets Sustainability",
+                "title": ["Build A", "Greener World."],
                 "text": "Delivering smarter energy solutions that help industries grow while protecting our planet for generations.",
                 "button": "Discover Now",
                 "target": "/about",
@@ -1554,12 +1554,12 @@
                 "imageAlt": "Sustainable energy solutions"
               },
               {
-                "eyebrow": "A NEW ERA OF CLEAN POWER",
-                "title": ["POWERING", "POSSIBILITIES."],
+                "eyebrow": "A New Era Of Clean Power",
+                "title": ["Powering", "Possibilities."],
                 "text": "Transforming the energy landscape with reliable, efficient and environmentally responsible technologies.",
                 "button": "Get Started",
                 "target": "/contact",
-                "image": "/images/hero.webp",
+                "image": "/images/about-us.webp",
                 "imageAlt": "Renewable energy facility"
               }
             ]
@@ -1629,13 +1629,13 @@
               },
               {
                 "id": 2,
-                "image": "/images/blog-3.webp",
+                "image": "/images/about-us.webp",
                 "alt": "Modern solar panels with wind turbines",
                 "title": "Renewable Energy Systems"
               },
               {
                 "id": 3,
-                "image": "/images/blog-3.webp",
+                "image": "/images/about-us.webp",
                 "alt": "Large solar installation under a golden sunset",
                 "title": "Sustainable Energy Projects"
               }
@@ -1732,6 +1732,7 @@
                 "subtitle": "Where Our Story Started",
                 "description": "Our journey began with a powerful vision to make innovative and sustainable energy solutions accessible to businesses and communities.",
                 "icon": "Lightbulb",
+                "image": "/images/about-us.webp",
                 "position": "left"
               },
               {
@@ -1741,6 +1742,7 @@
                 "subtitle": "Growing With Innovation",
                 "description": "We expanded our capabilities, strengthened our expertise and introduced advanced energy technologies to serve a wider range of customers.",
                 "icon": "Building2",
+                "image": "/images/blog-1.webp",
                 "position": "right"
               },
               {
@@ -1750,6 +1752,7 @@
                 "subtitle": "Taking Bigger Steps",
                 "description": "With growing trust and new opportunities, we expanded our operations and delivered reliable energy solutions across multiple industries.",
                 "icon": "Rocket",
+                "image": "/images/blog-2.webp",
                 "position": "left"
               },
               {
@@ -1759,6 +1762,7 @@
                 "subtitle": "Technology Meets Excellence",
                 "description": "We embraced modern technologies and sustainable practices to develop smarter, more efficient and future-ready energy solutions.",
                 "icon": "Zap",
+                "image": "/images/blog-3.webp",
                 "position": "right"
               },
               {
@@ -1768,6 +1772,7 @@
                 "subtitle": "Moving Forward Together",
                 "description": "Today, we continue working towards a cleaner future by focusing on innovation, customer satisfaction and responsible energy development.",
                 "icon": "Globe2",
+                "image": "/images/blog-4.webp",
                 "position": "left"
               }
             ]
@@ -1780,7 +1785,6 @@
             "eyebrow": "Why Choose Us",
             "title": "WHY CHOOSE US",
             "titleLine2": "WE OFFER DIFFERENT SERVICES",
-            "highlight": "modern serenity",
             "text": "Discover what makes us different. We combine industry expertise, advanced technology and innovative thinking to deliver reliable energy solutions. Our commitment to quality and sustainability drives everything we do.",
             "image": "/images/hero.webp",
             "imageAlt": "Renewable energy technology",
@@ -1999,8 +2003,8 @@
                   "",
                   ""
                 ],
-                "image": "/images/blog-3.webp",
-                "homeImage": "/images/blog-3.webp",
+                "image": "/images/about-us.webp",
+                "homeImage": "/images/about-us.webp",
                 "homeImageAlt": "Bridal Glow Package",
                 "relatedText": [
                   "Providing intelligent power management systems designed to optimize energy consumption and ensure reliable performance.",
@@ -2518,10 +2522,10 @@
                   ""
                 ],
                 "text": "Learn how advanced technologies and intelligent energy systems are helping build a more efficient and sustainable world.",
-                "image": "/images/blog-3.webp",
+                "image": "/images/about-us.webp",
                 "imageAlt": "Smart Energy Solutions for a Better Tomorrow",
                 "detail": {
-                  "image": "/images/blog-3.webp",
+                  "image": "/images/about-us.webp",
                   "imageAlt": "Travellers watching a plane from an airport terminal",
                   "comments": 2,
                   "intro": "A trip takes weeks of planning, but a missed flight, a lost bag, or a sudden illness abroad can change it in minutes. Travel insurance is a small addition to your budget that keeps those setbacks from becoming expensive problems.",
@@ -2705,7 +2709,7 @@
                 "month": "DEC",
                 "title": "SMART INDUSTRIAL POWER SOLUTIONS",
                 "description": "Learn how smart industrial technologies, automation and modern power management systems are improving operational efficiency across industries.",
-                "image": "/images/blog-3.webp",
+                "image": "/images/about-us.webp",
                 "author": "Admin",
                 "comments": 8,
                 "likes": 12,
@@ -4430,7 +4434,7 @@
           "duration": "20 mins",
           "description": "Revitalize Facial",
           "price": "$40",
-          "image": "/images/blog-3.webp"
+          "image": "/images/about-us.webp"
         },
         {
           "title": "Aroma therapy",
@@ -5339,7 +5343,7 @@
           "id": 9,
           "title": "VIP Couples Retreat",
           "category": "Massage",
-          "image": "/images/blog-3.webp",
+          "image": "/images/about-us.webp",
           "description": "Side-by-side bespoke massage in an intimate candlelit room."
         }
       ]
@@ -5533,7 +5537,7 @@
         "role": "Couples Retreat Guest",
         "treatment": "VIP Couples Massage",
         "rating": 5,
-        "image": "/images/blog-3.webp",
+        "image": "/images/about-us.webp",
         "quote": "Booked the couples suite for our anniversary and it exceeded every expectation. Tranquil music, warm ambiance, and world-class therapists."
       },
       {
@@ -6036,7 +6040,7 @@
           "id": 3,
           "title": "Industrial Profits Grow",
           "description": "Explore the latest industrial strategies, advanced machinery, and technologies driving business growth.",
-          "image": "/images/blog-3.webp",
+          "image": "/images/about-us.webp",
           "date": "05 June, 2026",
           "slug": "/blogs/blog-details",
           "category": "Industry"
@@ -6182,7 +6186,7 @@
           "id": 3,
           "title": "Industrial Innovation and Technology",
           "description": "Understand how advanced technologies are transforming modern industries.",
-          "image": "/images/blog-3.webp",
+          "image": "/images/about-us.webp",
           "date": "December 04, 2026",
           "href": "/blogs/blog-details"
         },
@@ -6738,7 +6742,7 @@
           "id": 3,
           "title": "Smart Energy Solutions for a Better Tomorrow",
           "description": "Learn how advanced technologies and intelligent energy systems are helping build a more efficient and sustainable world.",
-          "image": "/images/blog-3.webp",
+          "image": "/images/about-us.webp",
           "date": "02 DECEMBER 2026",
           "slug": "/blogs/blog-details",
           "category": "ENERGY INNOVATION",
@@ -8410,7 +8414,7 @@
           "author": "Admin",
           "title": "Smart Energy Solutions for a Better Tomorrow",
           "description": "Learn how advanced technologies and intelligent energy systems are helping build a more efficient and sustainable world.",
-          "image": "/images/blog-3.webp",
+          "image": "/images/blog-7.webp",
           "href": "/blog/blog-details"
         },
         {
@@ -8430,7 +8434,7 @@
           "author": "Admin",
           "title": "Innovations Shaping the Next Generation of Power",
           "description": "Take a closer look at emerging technologies that are improving energy generation, distribution and management.",
-          "image": "/images/testimonials-bg.webp",
+          "image": "/images/blog-5.webp",
           "href": "/blog/blog-details"
         },
         {
@@ -8450,7 +8454,7 @@
           "author": "Admin",
           "title": "Building Efficient Energy Systems for Industries",
           "description": "Explore practical approaches to improving industrial energy performance through reliable equipment and modern solutions.",
-          "image": "/images/about-us.webp",
+          "image": "/images/blog-6.webp",
           "href": "/blog/blog-details"
         }
       ]
@@ -8507,7 +8511,7 @@
           "id": "03",
           "title": "Military Products",
           "description": "Specialized products designed for demanding environments.",
-          "image": "/images/blog-3.webp",
+          "image": "/images/about-us.webp",
           "href": "/blog/blog-details"
         },
         {
@@ -8537,7 +8541,7 @@
         {
           "icon": "PhoneCall",
           "title": "Call Us",
-          "lines": ["Support: +10 000000000", "Office: +10 000000000"]
+          "lines": ["Support: +10 000000000"]
         }
       ]
     },
@@ -8941,7 +8945,7 @@
           "title": "COMMERCIAL SOLAR",
           "category": "Commercial Solutions",
           "description": "Helping businesses reduce energy costs with high-performance solar installations and smart energy management.",
-          "image": "/images/blog-3.webp",
+          "image": "/images/about-us.webp",
           "href": "/projects/commercial-solar"
         },
         {
@@ -9105,7 +9109,7 @@
           "id": "03",
           "title": "MILITARY PRODUCTS",
           "description": "Specialized equipment and dependable solutions for demanding environments.",
-          "image": "/images/blog-3.webp",
+          "image": "/images/about-us.webp",
           "href": "/services/service-details"
         },
         {
@@ -9200,7 +9204,7 @@
           "title": "POWER MANAGEMENT",
           "description": "Providing intelligent power management systems designed to optimize energy consumption and ensure reliable performance.",
           "icon": "BatteryCharging",
-          "image": "/images/blog-3.webp"
+          "image": "/images/about-us.webp"
         }
       ]
     },
