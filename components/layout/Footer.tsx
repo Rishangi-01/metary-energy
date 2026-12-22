@@ -118,7 +118,7 @@ export default function Footer() {
                     className="text-[17px] text-white transition-colors duration-300 hover:text-[#0d73fc]"
                   >
                     <div className="flex h-10 w-10 shrink-0 items-center justify-center border border-[#0d73fc]/30 bg-[#0d73fc]/10 text-[#0d73fc] transition-all duration-300 group-hover:bg-[#0d73fc] group-hover:text-black">
-                    <Icon />
+                      <Icon />
                     </div>
                   </motion.a>
                 );
@@ -204,11 +204,11 @@ export default function Footer() {
                 className="group flex items-start gap-3"
               >
                 <div className="flex h-10 w-10 shrink-0 items-center justify-center border border-[#0d73fc]/30 bg-[#0d73fc]/10 text-[#0d73fc] transition-all duration-300 group-hover:bg-[#0d73fc] group-hover:text-black">
-                <Phone
-                  size={18}
-                  strokeWidth={2.8}
-                  className="mt-[2px] shrink-0 text-[#0d73fc] group-hover:text-[#fff] transition-transform duration-300 group-hover:rotate-12"
-                />
+                  <Phone
+                    size={18}
+                    strokeWidth={2.8}
+                    className="mt-[2px] shrink-0 text-[#0d73fc] group-hover:text-[#fff] transition-transform duration-300 group-hover:rotate-12"
+                  />
                 </div>
 
                 <span className="text-[14px] leading-[1.8] text-white/55 transition-colors duration-300 group-hover:text-white">
@@ -226,11 +226,11 @@ export default function Footer() {
                 className="group flex items-start gap-3"
               >
                 <div className="flex h-10 w-10 shrink-0 items-center justify-center border border-[#0d73fc]/30 bg-[#0d73fc]/10 text-[#0d73fc] transition-all duration-300 group-hover:bg-[#0d73fc] group-hover:text-black">
-                <Mail
-                  size={18}
-                  strokeWidth={2.8}
-                  className="mt-[3px] shrink-0 text-[#0d73fc] group-hover:text-[#fff] transition-transform duration-300 group-hover:scale-110"
-                />
+                  <Mail
+                    size={18}
+                    strokeWidth={2.8}
+                    className="mt-[3px] shrink-0 text-[#0d73fc] group-hover:text-[#fff] transition-transform duration-300 group-hover:scale-110"
+                  />
                 </div>
 
                 <span className="text-[14px] leading-[1.8] text-white/55 transition-colors duration-300 group-hover:text-white">
@@ -253,28 +253,57 @@ export default function Footer() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.7 }}
-          className="flex flex-col items-center justify-center gap-3 text-center sm:flex-row sm:gap-1"
+          className="flex flex-col items-center justify-between gap-3 text-center sm:flex-row sm:gap-4"
         >
-          <p className="text-[13px] text-white/50">
-            {siteData.footer.copyright}
-          </p>
+          <div className="flex flex-col items-center gap-2 sm:flex-row sm:gap-4">
+            <p className="text-[13px] text-white/50">
+              {siteData.footer.copyright}
+            </p>
 
-          <span className="inline-flex items-center gap-1 text-[13px] text-white/85">
-            <Heart
-              size={15}
-              fill="#0d73fc"
-              stroke="#0d73fc"
-              className="animate-pulse"
-            />
+            <span className="inline-flex items-center gap-1 text-[13px] text-white/85">
+              <Heart
+                size={15}
+                fill="#0d73fc"
+                stroke="#0d73fc"
+                className="animate-pulse"
+              />
+              <a
+                href={siteData.footer.designedByLink}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-white"
+              >
+                {siteData.footer.designedBy}
+              </a>
+            </span>
+          </div>
+
+          <nav className="flex items-center gap-3 text-[13px] text-white/50">
             <a
-              href={siteData.footer.designedByLink}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="font-semibold text-white"
+              href="/privacy-policy"
+              className="transition-colors hover:text-white"
             >
-              {siteData.footer.designedBy}
+              Privacy Policy
             </a>
-          </span>
+
+            <span className="text-white/20">|</span>
+
+            <a
+              href="/terms-and-conditions"
+              className="transition-colors hover:text-white"
+            >
+              Terms & Conditions
+            </a>
+
+            <span className="text-white/20">|</span>
+
+            <a
+              href="/disclaimers"
+              className="transition-colors hover:text-white"
+            >
+              Disclaimers
+            </a>
+          </nav>
         </motion.div>
       </div>
     </footer>
